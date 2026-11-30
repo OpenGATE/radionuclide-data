@@ -15,4 +15,13 @@ Sources:
 For each source: the raw downloads (`raw/<source>/`, gzipped), the scripts that
 download and convert them (`scripts/`), and the database (`data/<source>/`).
 
+Python:
+
+```python
+import radionuclide_data as rd
+g = rd.lines("Lu177", "gamma", ["ddep", "ensdf"])  # DDEP, else ENSDF
+```
+
+See [readme 005](docs/readme_005_api.md).
+
 Documentation: [docs/readme_000_overview.md](docs/readme_000_overview.md).
