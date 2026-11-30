@@ -1,0 +1,13 @@
+Nuclide ; Pd-107 
+Element ; Palladium
+Z ; 46
+Daughter(s) ; (B-) ; Ag-107 ; 100 ; 
+Q- ; 37.46 ; 0.19
+Possible parent(s) ; (I.T.) ; Pd-107m ; 100
+Half-life (a) ; 5.97E6 ; 0.07E6
+Half-life (s) ; 188.4E12 ; 2.2E12
+Decay constant (1/s) ; 3.679E-15 ; 0.043E-15
+Specific activity (Bq/g) ; 20.71E6 ; 0.24E6
+Reference ; CEA/LNE-LNHB - 2026
+No emissions
+==================================================================================================================

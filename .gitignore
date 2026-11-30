@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv_*/
+docs_dev/
+raw/*/cache/
+.DS_Store

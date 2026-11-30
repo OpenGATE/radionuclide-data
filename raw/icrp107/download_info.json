@@ -1,0 +1,16 @@
+{
+ "source": "ICRP Publication 107 (2008), Nuclear Decay Data for Dosimetric Calculations, data files ICRP-07 by A. Endo and K.F. Eckerman",
+ "url": "https://journals.sagepub.com/doi/suppl/10.1177/ANIB_38_3/suppl_file/P107JAICRP_38_3_Nuclear_Decay_Data_suppl_data.zip",
+ "origin": "ICRP_2017_Nuclear_Data",
+ "import_date": "2026-11-30",
+ "ndx_header": "21253 Copyright \u00a9 2008 A. Endo and K.F. ... Build on: 06-16-2008",
+ "sha256_original_files": {
+  "ICRP-07.NDX": "ac84a9cf1da890031c2ab81a33cba858ff637d701fca3bc33fb07c5a1d6cf2b9",
+  "ICRP-07.RAD": "530fde519dd062949e79439415ac7611b8b4e07ab78ce2913ffc61b5b23d4d5f",
+  "ICRP-07.BET": "5749d7557dd22df6067c7c8d8c648ed24bf751a63ff14be42c051fe55e9dc9dd",
+  "ICRP-07.ACK": "43ca740827d5becb6c935b914c7c4456193a4026744babbdeb8e18366be15e76",
+  "ICRP-07.NSF": "1ab049b39a3a9787daf38ddf2237b61092138eb7fde70222a85089cbc36f552f",
+  "LICENSE.TXT": "0af56d30782f5b46c8a4b7c04752297022135bf739775e57f48a07d2bba8a544"
+ },
+ "license": "LICENSE.TXT: use, copy and distribute for educational, research and not-for-profit purposes; LICENSE.TXT must go with every copy"
+}

@@ -1,0 +1,18 @@
+# radionuclide-data
+
+Decay data of radionuclides (gamma and X-ray lines, electrons, beta spectra) from
+several evaluations, with their provenance, for Monte Carlo simulations
+(opengate). It will replace `icrp107-database`.
+
+Sources:
+
+| source | what | readme |
+| --- | --- | --- |
+| ICRP 107 (2008) | 1252 nuclides, all emissions | [readme 003](docs/readme_003_icrp107.md) |
+| ENSDF (IAEA LiveChart API) | lines and binned beta spectra | [readme 001](docs/readme_001_ensdf.md) |
+| DDEP (LNHB, Laraweb) | lines | [readme 002](docs/readme_002_ddep.md) |
+
+For each source: the raw downloads (`raw/<source>/`, gzipped), the scripts that
+download and convert them (`scripts/`), and the database (`data/<source>/`).
+
+Documentation: [docs/readme_000_overview.md](docs/readme_000_overview.md).

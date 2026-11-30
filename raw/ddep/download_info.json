@@ -1,0 +1,1627 @@
+{
+ "source": "DDEP, LNHB Laraweb (Table de Radionucleides)",
+ "url": "https://www.lnhb.fr/nuclides/{}.lara.txt",
+ "download_date": "2026-11-30",
+ "n_candidates": 1529,
+ "n_found": 231,
+ "nuclides": {
+  "Ac-225": {
+   "reference": "CEA/LNE-LNHB, CNDC - 2023",
+   "half_life_s": [
+    "856.85E3",
+    "0.18E3"
+   ]
+  },
+  "Ac-227": {
+   "reference": "KRI - 2008",
+   "half_life_s": [
+    "687.06E6",
+    "0.09E6"
+   ]
+  },
+  "Ac-228": {
+   "reference": "NPL - 2009",
+   "half_life_s": [
+    "22.14E3",
+    "0.11E3"
+   ]
+  },
+  "Ag-108": {
+   "reference": "CEA/LNE-LNHB - 2006",
+   "half_life_s": [
+    "142.9",
+    "0.7"
+   ]
+  },
+  "Ag-108m": {
+   "reference": "CEA/LNE-LNHB - 2005",
+   "half_life_s": [
+    "13.82E9",
+    "0.28E9"
+   ]
+  },
+  "Ag-110": {
+   "reference": "INEEL - 2002",
+   "half_life_s": [
+    "24.56",
+    "0.11"
+   ]
+  },
+  "Ag-110m": {
+   "reference": "INEEL - 2002",
+   "half_life_s": [
+    "21.5810E6",
+    "0.0017E6"
+   ]
+  },
+  "Al-26": {
+   "reference": "CEA/LNE-LNHB - 2022",
+   "half_life_s": [
+    "22.6E12",
+    "0.8E12"
+   ]
+  },
+  "Am-241": {
+   "reference": "KRI - 2009",
+   "half_life_s": [
+    "13.652E9",
+    "0.019E9"
+   ]
+  },
+  "Am-242": {
+   "reference": "IAEA, CEA/LNE-LNHB - 2025",
+   "half_life_s": [
+    "57.64E3",
+    "0.07E3"
+   ]
+  },
+  "Am-242m": {
+   "reference": "IAEA - 2010",
+   "half_life_s": [
+    "4.51E9",
+    "0.06E9"
+   ]
+  },
+  "Am-243": {
+   "reference": "LBNL, CEA/LNE-LNHB, INEEL - 2009",
+   "half_life_s": [
+    "232.5E9",
+    "0.7E9"
+   ]
+  },
+  "Am-244": {
+   "reference": "IAEA - 2009",
+   "half_life_s": [
+    "36.36E3",
+    "0.36E3"
+   ]
+  },
+  "Am-244m": {
+   "reference": "IAEA - 2010",
+   "half_life_s": [
+    "1.56E3",
+    "0.18E3"
+   ]
+  },
+  "Ar-37": {
+   "reference": "KRI - 2012",
+   "half_life_s": [
+    "3.0249E6",
+    "0.0017E6"
+   ]
+  },
+  "Ar-41": {
+   "reference": "CEA/LNE-LNHB - 2010",
+   "half_life_s": [
+    "6.5765E3",
+    "0.0022E3"
+   ]
+  },
+  "At-211": {
+   "reference": "Surrey Univ. - 2010",
+   "half_life_s": [
+    "25.978E3",
+    "0.025E3"
+   ]
+  },
+  "At-215": {
+   "reference": "KRI - 2010",
+   "half_life_s": [
+    "100E-6",
+    "20E-6"
+   ]
+  },
+  "At-217": {
+   "reference": "CNDC - 2009",
+   "half_life_s": [
+    "32.30E-3",
+    "0.40E-3"
+   ]
+  },
+  "At-218": {
+   "reference": "CEA/LNE-LNHB - 2007",
+   "half_life_s": [
+    "1.4",
+    "0.2"
+   ]
+  },
+  "At-219": {
+   "reference": "Surrey Univ. - 2010",
+   "half_life_s": [
+    "56",
+    "4"
+   ]
+  },
+  "Au-195": {
+   "reference": "CEA/LNE-LNHB - 2012",
+   "half_life_s": [
+    "15.96E6",
+    "0.12E6"
+   ]
+  },
+  "Au-198": {
+   "reference": "KRI - 2014",
+   "half_life_s": [
+    "232.788E3",
+    "0.026E3"
+   ]
+  },
+  "Ba-133": {
+   "reference": "KRI - 2015",
+   "half_life_s": [
+    "332.58E6",
+    "0.19E6"
+   ]
+  },
+  "Ba-137m": {
+   "reference": "CEA/LNE-LNHB - 2023",
+   "half_life_s": [
+    "153.27",
+    "0.08"
+   ]
+  },
+  "Ba-140": {
+   "reference": "KRI - 2015",
+   "half_life_s": [
+    "1.10186E6",
+    "0.00043E6"
+   ]
+  },
+  "Be-7": {
+   "reference": "INEEL, PTB - 2001",
+   "half_life_s": [
+    "4.598E6",
+    "0.005E6"
+   ]
+  },
+  "Bi-207": {
+   "reference": "CEA/LNE-LNHB - 2009",
+   "half_life_s": [
+    "1.038E9",
+    "0.044E9"
+   ]
+  },
+  "Bi-210": {
+   "reference": "CEA/LNE-LNHB - 2014",
+   "half_life_s": [
+    "433.04E3",
+    "0.43E3"
+   ]
+  },
+  "Bi-211": {
+   "reference": "IFIN-HH - 2009",
+   "half_life_s": [
+    "129.0",
+    "1.2"
+   ]
+  },
+  "Bi-212": {
+   "reference": "Surrey Univ. - 2010",
+   "half_life_s": [
+    "3.6324E3",
+    "0.0036E3"
+   ]
+  },
+  "Bi-213": {
+   "reference": "CNDC - 2011",
+   "half_life_s": [
+    "2.7354E3",
+    "0.0036E3"
+   ]
+  },
+  "Bi-214": {
+   "reference": "CEA/LNE-LNHB - 2007",
+   "half_life_s": [
+    "1.188E3",
+    "0.006E3"
+   ]
+  },
+  "Bi-215": {
+   "reference": "Surrey Univ., ANL - 2011",
+   "half_life_s": [
+    "456",
+    "12"
+   ]
+  },
+  "Br-76": {
+   "reference": "Surrey Univ. & Manipal Univ. - 2016",
+   "half_life_s": [
+    "58.0E3",
+    "0.7E3"
+   ]
+  },
+  "C-11": {
+   "reference": "CEA/LNE-LNHB - 2011",
+   "half_life_s": [
+    "1.2217E3",
+    "0.0014E3"
+   ]
+  },
+  "C-14": {
+   "reference": "KRI, CEA/LNE-LNHB - 2012",
+   "half_life_s": [
+    "179.9E9",
+    "0.9E9"
+   ]
+  },
+  "Ca-41": {
+   "reference": "CEA/LNE-LNHB - 2012",
+   "half_life_s": [
+    "3.16E12",
+    "0.05E12"
+   ]
+  },
+  "Ca-45": {
+   "reference": "CEA/LNE-LNHB - 2012",
+   "half_life_s": [
+    "14.052E6",
+    "0.010E6"
+   ]
+  },
+  "Cd-109": {
+   "reference": "CEA/LNE-LNHB, PTB - 2014",
+   "half_life_s": [
+    "39.908E6",
+    "0.035E6"
+   ]
+  },
+  "Ce-139": {
+   "reference": "CEA/LNE-LNHB, INEEL - 2008",
+   "half_life_s": [
+    "11.8922E6",
+    "0.0017E6"
+   ]
+  },
+  "Ce-141": {
+   "reference": "KRI - 2012",
+   "half_life_s": [
+    "2.8083E6",
+    "0.0010E6"
+   ]
+  },
+  "Ce-144": {
+   "reference": "Surrey Univ. & Manipal Univ. - 2014",
+   "half_life_s": [
+    "24.614E6",
+    "0.005E6"
+   ]
+  },
+  "Cf-252": {
+   "reference": "CEA/LNE-LNHB - 2007",
+   "half_life_s": [
+    "83.53E6",
+    "0.08E6"
+   ]
+  },
+  "Cl-36": {
+   "reference": "CEA/LNE-LNHB, KRI - 2012",
+   "half_life_s": [
+    "9.53E12",
+    "0.13E12"
+   ]
+  },
+  "Cm-242": {
+   "reference": "KRI - 2009",
+   "half_life_s": [
+    "14.071E6",
+    "0.007E6"
+   ]
+  },
+  "Cm-243": {
+   "reference": "KRI - 2010",
+   "half_life_s": [
+    "912E6",
+    "13E6"
+   ]
+  },
+  "Cm-244": {
+   "reference": "KRI - 2009",
+   "half_life_s": [
+    "571.5E6",
+    "0.9E6"
+   ]
+  },
+  "Cm-245": {
+   "reference": "KRI - 2010",
+   "half_life_s": [
+    "260.3E9",
+    "2.2E9"
+   ]
+  },
+  "Cm-246": {
+   "reference": "ANL - 2006",
+   "half_life_s": [
+    "149.0E9",
+    "0.9E9"
+   ]
+  },
+  "Co-55": {
+   "reference": "CNDC, KRI - 2024",
+   "half_life_s": [
+    "63.14E3",
+    "0.14E3"
+   ]
+  },
+  "Co-56": {
+   "reference": "CNDC - 2025",
+   "half_life_s": [
+    "6.6740E6",
+    "0.0017E6"
+   ]
+  },
+  "Co-57": {
+   "reference": "KRI - 2014",
+   "half_life_s": [
+    "23.4844E6",
+    "0.0035E6"
+   ]
+  },
+  "Co-58": {
+   "reference": "CEA/LNE-LNHB - 2013",
+   "half_life_s": [
+    "6.1214E6",
+    "0.0026E6"
+   ]
+  },
+  "Co-60": {
+   "reference": "INEEL - 2006",
+   "half_life_s": [
+    "166.340E6",
+    "0.025E6"
+   ]
+  },
+  "Cr-51": {
+   "reference": "KRI - 2014",
+   "half_life_s": [
+    "2.39363E6",
+    "0.00035E6"
+   ]
+  },
+  "Cs-131": {
+   "reference": "Surrey Univ. & Manipal Univ. - 2021",
+   "half_life_s": [
+    "836.4E3",
+    "1.4E3"
+   ]
+  },
+  "Cs-134": {
+   "reference": "CEA/LNE-LNHB - 2012",
+   "half_life_s": [
+    "65.146E6",
+    "0.044E6"
+   ]
+  },
+  "Cs-137": {
+   "reference": "CEA/LNE-LNHB - 2023",
+   "half_life_s": [
+    "947.3E6",
+    "0.7E6"
+   ]
+  },
+  "Cu-61": {
+   "reference": "CEA/LNE-LNHB - 2013",
+   "half_life_s": [
+    "12.12E3",
+    "0.12E3"
+   ]
+  },
+  "Cu-64": {
+   "reference": "CEA/LNE-LNHB, INEEL - 2011",
+   "half_life_s": [
+    "45.721E3",
+    "0.007E3"
+   ]
+  },
+  "Cu-67": {
+   "reference": "CEA/LNE-LNHB - 2026",
+   "half_life_s": [
+    "222.55E3",
+    "0.18E3"
+   ]
+  },
+  "Er-169": {
+   "reference": "CEA/LNE-LNHB, ANU - 2015",
+   "half_life_s": [
+    "810.4E3",
+    "1.7E3"
+   ]
+  },
+  "Eu-152": {
+   "reference": "USP, LBNL - 2004",
+   "half_life_s": [
+    "426.7E6",
+    "0.5E6"
+   ]
+  },
+  "Eu-154": {
+   "reference": "KRI - 2005",
+   "half_life_s": [
+    "271.42E6",
+    "0.13E6"
+   ]
+  },
+  "Eu-155": {
+   "reference": "KRI - 2003",
+   "half_life_s": [
+    "149.99E6",
+    "0.44E6"
+   ]
+  },
+  "F-18": {
+   "reference": "CEA/LNE-LNHB, KRI - 2014",
+   "half_life_s": [
+    "6.5840E3",
+    "0.0008E3"
+   ]
+  },
+  "Fe-52": {
+   "reference": "IFIN-HH - 2014",
+   "half_life_s": [
+    "29.783E3",
+    "0.029E3"
+   ]
+  },
+  "Fe-55": {
+   "reference": "Sofia University - 2024",
+   "half_life_s": [
+    "86.975E6",
+    "0.013E6"
+   ]
+  },
+  "Fe-59": {
+   "reference": "CEA/LNE-LNHB, KRI - 2014",
+   "half_life_s": [
+    "3.8443E6",
+    "0.0010E6"
+   ]
+  },
+  "Fr-221": {
+   "reference": "CNDC - 2008",
+   "half_life_s": [
+    "287.4",
+    "1.2"
+   ]
+  },
+  "Fr-223": {
+   "reference": "CNDC - 2010",
+   "half_life_s": [
+    "1.3200E3",
+    "0.0042E3"
+   ]
+  },
+  "Ga-66": {
+   "reference": "LBNL - 2003",
+   "half_life_s": [
+    "34.16E3",
+    "0.25E3"
+   ]
+  },
+  "Ga-67": {
+   "reference": "CEA/LNE-LNHB, KRI - 2011",
+   "half_life_s": [
+    "281.776E3",
+    "0.043E3"
+   ]
+  },
+  "Ga-68": {
+   "reference": "CEA/LNE-LNHB, PTB - 2011",
+   "half_life_s": [
+    "4.070E3",
+    "0.012E3"
+   ]
+  },
+  "Gd-153": {
+   "reference": "INEEL - 2011",
+   "half_life_s": [
+    "20.77E6",
+    "0.09E6"
+   ]
+  },
+  "Gd-159": {
+   "reference": "INEEL - 2004",
+   "half_life_s": [
+    "66.524E3",
+    "0.025E3"
+   ]
+  },
+  "Ge-68": {
+   "reference": "CEA/LNE-LNHB, PTB - 2011",
+   "half_life_s": [
+    "23.410E6",
+    "0.022E6"
+   ]
+  },
+  "H-3": {
+   "reference": "KRI - 2006",
+   "half_life_s": [
+    "388.5E6",
+    "0.8E6"
+   ]
+  },
+  "Hg-203": {
+   "reference": "IAEA - 2004",
+   "half_life_s": [
+    "4.0257E6",
+    "0.0010E6"
+   ]
+  },
+  "Hg-206": {
+   "reference": "ANL - 2011",
+   "half_life_s": [
+    "499.2",
+    "4.2"
+   ]
+  },
+  "Ho-166": {
+   "reference": "NIST - 2024",
+   "half_life_s": [
+    "96.51E3",
+    "0.07E3"
+   ]
+  },
+  "Ho-166m": {
+   "reference": "PTB - 2012",
+   "half_life_s": [
+    "35.75E9",
+    "0.25E9"
+   ]
+  },
+  "I-123": {
+   "reference": "CEA/LNE-LNHB - 2003",
+   "half_life_s": [
+    "47.604E3",
+    "0.013E3"
+   ]
+  },
+  "I-124": {
+   "reference": "NIST - 2021",
+   "half_life_s": [
+    "360.806E3",
+    "0.025E3"
+   ]
+  },
+  "I-125": {
+   "reference": "CEA/LNE-LNHB - 2010",
+   "half_life_s": [
+    "5.1311E6",
+    "0.0024E6"
+   ]
+  },
+  "I-129": {
+   "reference": "KRI - 2003",
+   "half_life_s": [
+    "508E12",
+    "22E12"
+   ]
+  },
+  "I-131": {
+   "reference": "CEA/LNE-LNHB - 2014",
+   "half_life_s": [
+    "693.21E3",
+    "0.16E3"
+   ]
+  },
+  "I-133": {
+   "reference": "CIEMAT - 2007",
+   "half_life_s": [
+    "75.13E3",
+    "0.29E3"
+   ]
+  },
+  "In-111": {
+   "reference": "KRI - 2006",
+   "half_life_s": [
+    "242.343E3",
+    "0.035E3"
+   ]
+  },
+  "Ir-192": {
+   "reference": "LBNL - 2003",
+   "half_life_s": [
+    "6.3787E6",
+    "0.0011E6"
+   ]
+  },
+  "Ir-194": {
+   "reference": "LBNL - 1998",
+   "half_life_s": [
+    "69.48E3",
+    "0.36E3"
+   ]
+  },
+  "K-40": {
+   "reference": "CEA/LNE-LNHB - 2025",
+   "half_life_s": [
+    "39.52E15",
+    "0.09E15"
+   ]
+  },
+  "Kr-85": {
+   "reference": "CEA/LNE-LNHB - 2003",
+   "half_life_s": [
+    "339.3E6",
+    "0.7E6"
+   ]
+  },
+  "La-138": {
+   "reference": "CEA/LNE-LNHB - 2016",
+   "half_life_s": [
+    "3.27E18",
+    "0.06E18"
+   ]
+  },
+  "La-140": {
+   "reference": "KRI - 2015",
+   "half_life_s": [
+    "145.029E3",
+    "0.018E3"
+   ]
+  },
+  "Lu-177": {
+   "reference": "CEA/LNE-LNHB - 2025",
+   "half_life_s": [
+    "574.07E3",
+    "0.08E3"
+   ]
+  },
+  "Mn-52": {
+   "reference": "IFIN-HH - 2020",
+   "half_life_s": [
+    "483.15E3",
+    "0.26E3"
+   ]
+  },
+  "Mn-52m": {
+   "reference": "IFIN-HH - 2020",
+   "half_life_s": [
+    "1.266E3",
+    "0.012E3"
+   ]
+  },
+  "Mn-54": {
+   "reference": "KRI - 2014",
+   "half_life_s": [
+    "26.9732E6",
+    "0.0026E6"
+   ]
+  },
+  "Mn-56": {
+   "reference": "IAEA - 2004",
+   "half_life_s": [
+    "9.2836E3",
+    "0.0017E3"
+   ]
+  },
+  "Mo-99": {
+   "reference": "CEA/LNE-LNHB, KRI - 2004",
+   "half_life_s": [
+    "237.42E3",
+    "0.05E3"
+   ]
+  },
+  "N-13": {
+   "reference": "CEA/LNE-LNHB - 2026",
+   "half_life_s": [
+    "597.53",
+    "0.22"
+   ]
+  },
+  "Na-22": {
+   "reference": "CIEMAT - 2009",
+   "half_life_s": [
+    "82.140E6",
+    "0.025E6"
+   ]
+  },
+  "Na-24": {
+   "reference": "KRI - 2014",
+   "half_life_s": [
+    "53.849E3",
+    "0.007E3"
+   ]
+  },
+  "Nb-93m": {
+   "reference": "KRI - 2013",
+   "half_life_s": [
+    "508.7E6",
+    "4.7E6"
+   ]
+  },
+  "Nb-95": {
+   "reference": "CNDC - 2026",
+   "half_life_s": [
+    "3.02304E6",
+    "0.00041E6"
+   ]
+  },
+  "Nb-95m": {
+   "reference": "CNDC - 2026",
+   "half_life_s": [
+    "311.8E3",
+    "2.9E3"
+   ]
+  },
+  "Nd-147": {
+   "reference": "CEA/LNE-LNHB - 2011",
+   "half_life_s": [
+    "949.3E3",
+    "1.0E3"
+   ]
+  },
+  "Ni-57": {
+   "reference": "Tsing Hua Univ. - 2002",
+   "half_life_s": [
+    "129.3E3",
+    "2.0E3"
+   ]
+  },
+  "Ni-59": {
+   "reference": "CIEMAT - 2010",
+   "half_life_s": [
+    "2.40E12",
+    "0.16E12"
+   ]
+  },
+  "Ni-63": {
+   "reference": "KRISS - 2005",
+   "half_life_s": [
+    "3.11E9",
+    "0.08E9"
+   ]
+  },
+  "Np-236": {
+   "reference": "KRI - 2009",
+   "half_life_s": [
+    "4.89E12",
+    "0.25E12"
+   ]
+  },
+  "Np-236m": {
+   "reference": "KRI - 2006",
+   "half_life_s": [
+    "81.0E3",
+    "1.4E3"
+   ]
+  },
+  "Np-237": {
+   "reference": "KRI - 2009",
+   "half_life_s": [
+    "67.66E12",
+    "0.22E12"
+   ]
+  },
+  "Np-238": {
+   "reference": "KRI - 2007",
+   "half_life_s": [
+    "181.61E3",
+    "0.43E3"
+   ]
+  },
+  "Np-239": {
+   "reference": "KRI - 2006",
+   "half_life_s": [
+    "203.56E3",
+    "0.26E3"
+   ]
+  },
+  "O-15": {
+   "reference": "CEA/LNE-LNHB - 2026",
+   "half_life_s": [
+    "122.268",
+    "0.048"
+   ]
+  },
+  "P-32": {
+   "reference": "CEA/LNE-LNHB - 2026",
+   "half_life_s": [
+    "1.2332E6",
+    "0.0006E6"
+   ]
+  },
+  "P-33": {
+   "reference": "CEA/LNE-LNHB - 2026",
+   "half_life_s": [
+    "2.1928E6",
+    "0.0043E6"
+   ]
+  },
+  "Pa-231": {
+   "reference": "NPL - 2010",
+   "half_life_s": [
+    "1.031E12",
+    "0.008E12"
+   ]
+  },
+  "Pa-233": {
+   "reference": "KRI - 2009",
+   "half_life_s": [
+    "2.3311E6",
+    "0.0017E6"
+   ]
+  },
+  "Pa-234": {
+   "reference": "CNDC - 2010",
+   "half_life_s": [
+    "24.12E3",
+    "0.18E3"
+   ]
+  },
+  "Pa-234m": {
+   "reference": "CNDC - 2010",
+   "half_life_s": [
+    "69.5",
+    "0.7"
+   ]
+  },
+  "Pb-203": {
+   "reference": "CEA/LNE-LNHB - 2006",
+   "half_life_s": [
+    "186.944E3",
+    "0.036E3"
+   ]
+  },
+  "Pb-209": {
+   "reference": "ANL - 2011",
+   "half_life_s": [
+    "11.80E3",
+    "0.05E3"
+   ]
+  },
+  "Pb-210": {
+   "reference": "CEA/LNE-LNHB - 2007",
+   "half_life_s": [
+    "701.5E6",
+    "3.8E6"
+   ]
+  },
+  "Pb-211": {
+   "reference": "ANL - 2011",
+   "half_life_s": [
+    "2.166E3",
+    "0.012E3"
+   ]
+  },
+  "Pb-212": {
+   "reference": "NIST - 2025",
+   "half_life_s": [
+    "38.268E3",
+    "0.025E3"
+   ]
+  },
+  "Pb-214": {
+   "reference": "CEA/LNE-LNHB - 2007",
+   "half_life_s": [
+    "1.6150E3",
+    "0.0026E3"
+   ]
+  },
+  "Pd-103": {
+   "reference": "Surrey Univ., UK & ANU, Australia - 2024",
+   "half_life_s": [
+    "1.4688E6",
+    "0.0043E6"
+   ]
+  },
+  "Pd-107": {
+   "reference": "CEA/LNE-LNHB - 2026",
+   "half_life_s": [
+    "188.4E12",
+    "2.2E12"
+   ]
+  },
+  "Pd-109": {
+   "reference": "IAEA - 2009",
+   "half_life_s": [
+    "48.89E3",
+    "0.43E3"
+   ]
+  },
+  "Pm-147": {
+   "reference": "CEA/LNE-LNHB - 2011",
+   "half_life_s": [
+    "82.786E6",
+    "0.013E6"
+   ]
+  },
+  "Pm-148": {
+   "reference": "CEA/LNE-LNHB - 2013",
+   "half_life_s": [
+    "464.0E3",
+    "1.3E3"
+   ]
+  },
+  "Pm-148m": {
+   "reference": "CEA/LNE-LNHB - 2013",
+   "half_life_s": [
+    "3.567E6",
+    "0.011E6"
+   ]
+  },
+  "Po-209": {
+   "reference": "CEA/LNE-LNHB - 2009",
+   "half_life_s": [
+    "3.63E9",
+    "0.41E9"
+   ]
+  },
+  "Po-210": {
+   "reference": "CEA/LNE-LNHB - 2014",
+   "half_life_s": [
+    "11.95571E6",
+    "0.00015E6"
+   ]
+  },
+  "Po-211": {
+   "reference": "IFIN-HH - 2009",
+   "half_life_s": [
+    "516E-3",
+    "3E-3"
+   ]
+  },
+  "Po-212": {
+   "reference": "Surrey Univ. - 2010",
+   "half_life_s": [
+    "300E-9",
+    "2E-9"
+   ]
+  },
+  "Po-213": {
+   "reference": "CNDC - 2007",
+   "half_life_s": [
+    "3.70E-6",
+    "0.05E-6"
+   ]
+  },
+  "Po-214": {
+   "reference": "CEA/LNE-LNHB - 2007",
+   "half_life_s": [
+    "162.3E-6",
+    "1.2E-6"
+   ]
+  },
+  "Po-215": {
+   "reference": "KRI - 2010",
+   "half_life_s": [
+    "1.7810E-3",
+    "0.0040E-3"
+   ]
+  },
+  "Po-216": {
+   "reference": "Surrey Univ. - 2010",
+   "half_life_s": [
+    "148E-3",
+    "4E-3"
+   ]
+  },
+  "Po-218": {
+   "reference": "CEA/LNE-LNHB - 2007",
+   "half_life_s": [
+    "184.3",
+    "1.3"
+   ]
+  },
+  "Pr-142": {
+   "reference": "Surrey Univ. & Manipal Univ. - 2017",
+   "half_life_s": [
+    "68.90E3",
+    "0.14E3"
+   ]
+  },
+  "Pr-144": {
+   "reference": "Surrey Univ. & Manipal Univ. - 2014",
+   "half_life_s": [
+    "1.0374E3",
+    "0.0024E3"
+   ]
+  },
+  "Pr-144m": {
+   "reference": "Surrey Univ. & Manipal Univ. - 2014",
+   "half_life_s": [
+    "432",
+    "12"
+   ]
+  },
+  "Pu-238": {
+   "reference": "KRI - 2009",
+   "half_life_s": [
+    "2.7688E9",
+    "0.0009E9"
+   ]
+  },
+  "Pu-239": {
+   "reference": "KRI - 2007",
+   "half_life_s": [
+    "760.52E9",
+    "0.35E9"
+   ]
+  },
+  "Pu-240": {
+   "reference": "KRI - 2009",
+   "half_life_s": [
+    "207.04E9",
+    "0.22E9"
+   ]
+  },
+  "Pu-241": {
+   "reference": "KRI - 2006",
+   "half_life_s": [
+    "452.2E6",
+    "1.3E6"
+   ]
+  },
+  "Pu-242": {
+   "reference": "KRI - 2009",
+   "half_life_s": [
+    "11.77E12",
+    "0.09E12"
+   ]
+  },
+  "Ra-223": {
+   "reference": "KRI - 2010",
+   "half_life_s": [
+    "987.6E3",
+    "2.6E3"
+   ]
+  },
+  "Ra-224": {
+   "reference": "Surrey Univ. - 2011",
+   "half_life_s": [
+    "313.72E3",
+    "0.17E3"
+   ]
+  },
+  "Ra-225": {
+   "reference": "CNDC - 2008",
+   "half_life_s": [
+    "1.280E6",
+    "0.016E6"
+   ]
+  },
+  "Ra-226": {
+   "reference": "CEA/LNE-LNHB - 2006",
+   "half_life_s": [
+    "50.49E9",
+    "0.22E9"
+   ]
+  },
+  "Ra-228": {
+   "reference": "IFIN-HH - 2009",
+   "half_life_s": [
+    "181.5E6",
+    "1.3E6"
+   ]
+  },
+  "Rb-82": {
+   "reference": "CEA/LNE-LNHB - 2014",
+   "half_life_s": [
+    "75.91",
+    "0.27"
+   ]
+  },
+  "Rb-87": {
+   "reference": "CEA/LNE-LNHB - 2022",
+   "half_life_s": [
+    "1.5668E18",
+    "0.0013E18"
+   ]
+  },
+  "Re-186": {
+   "reference": "PTB - 2004",
+   "half_life_s": [
+    "321.29E3",
+    "0.15E3"
+   ]
+  },
+  "Re-188": {
+   "reference": "LBNL - 1998",
+   "half_life_s": [
+    "61.218E3",
+    "0.014E3"
+   ]
+  },
+  "Rh-103m": {
+   "reference": "Surrey Univ., UK & ANU, Australia - 2024",
+   "half_life_s": [
+    "3.3669E3",
+    "0.0010E3"
+   ]
+  },
+  "Rh-106": {
+   "reference": "NPL - 2013",
+   "half_life_s": [
+    "30.1",
+    "0.3"
+   ]
+  },
+  "Rn-217": {
+   "reference": "CNDC - 2008",
+   "half_life_s": [
+    "540E-6",
+    "50E-6"
+   ]
+  },
+  "Rn-218": {
+   "reference": "CEA/LNE-LNHB - 2007",
+   "half_life_s": [
+    "36.0E-3",
+    "1.9E-3"
+   ]
+  },
+  "Rn-219": {
+   "reference": "Surrey Univ. - 2010",
+   "half_life_s": [
+    "3.98",
+    "0.03"
+   ]
+  },
+  "Rn-220": {
+   "reference": "Surrey Univ. - 2011",
+   "half_life_s": [
+    "55.8",
+    "0.3"
+   ]
+  },
+  "Rn-222": {
+   "reference": "CEA/LNE-LNHB - 2007",
+   "half_life_s": [
+    "330.32E3",
+    "0.07E3"
+   ]
+  },
+  "Ru-106": {
+   "reference": "NPL - 2013",
+   "half_life_s": [
+    "32.10E6",
+    "0.18E6"
+   ]
+  },
+  "S-35": {
+   "reference": "KRI, CEA/LNE-LNHB - 2012",
+   "half_life_s": [
+    "7.538E6",
+    "0.013E6"
+   ]
+  },
+  "Sb-124": {
+   "reference": "CEA/LNE-LNHB - 2008",
+   "half_life_s": [
+    "5.2020E6",
+    "0.0010E6"
+   ]
+  },
+  "Sb-125": {
+   "reference": "INEEL, LBNL - 2004",
+   "half_life_s": [
+    "87.051E6",
+    "0.008E6"
+   ]
+  },
+  "Sb-127": {
+   "reference": "Surrey Univ. & Manipal Univ. - 2012",
+   "half_life_s": [
+    "333E3",
+    "6E3"
+   ]
+  },
+  "Sc-44": {
+   "reference": "LBNL - 2001",
+   "half_life_s": [
+    "14.29E3",
+    "0.14E3"
+   ]
+  },
+  "Sc-46": {
+   "reference": "INEEL, KRI - 2014",
+   "half_life_s": [
+    "7.2392E6",
+    "0.0014E6"
+   ]
+  },
+  "Sc-47": {
+   "reference": "CEA/LNE-LNHB - 2013",
+   "half_life_s": [
+    "289.31E3",
+    "0.08E3"
+   ]
+  },
+  "Se-73": {
+   "reference": "Surrey Univ. - 2014",
+   "half_life_s": [
+    "25.56E3",
+    "0.32E3"
+   ]
+  },
+  "Se-75": {
+   "reference": "CEA/LNE-LNHB - 2013",
+   "half_life_s": [
+    "10.3491E6",
+    "0.0021E6"
+   ]
+  },
+  "Se-79": {
+   "reference": "CEA/LNE-LNHB - 2026",
+   "half_life_s": [
+    "10.54E12",
+    "0.25E12"
+   ]
+  },
+  "Sm-151": {
+   "reference": "CEA/LNE-LNHB - 2023",
+   "half_life_s": [
+    "2.988E9",
+    "0.019E9"
+   ]
+  },
+  "Sm-153": {
+   "reference": "CEA/LNE-LNHB, INEEL - 2006",
+   "half_life_s": [
+    "166.6267E3",
+    "0.0043E3"
+   ]
+  },
+  "Sn-113": {
+   "reference": "INEEL - 2004",
+   "half_life_s": [
+    "9.9438E6",
+    "0.0026E6"
+   ]
+  },
+  "Sr-82": {
+   "reference": "CEA/LNE-LNHB - 2014",
+   "half_life_s": [
+    "2.1900E6",
+    "0.0015E6"
+   ]
+  },
+  "Sr-85": {
+   "reference": "PTB - 1998",
+   "half_life_s": [
+    "5.6030E6",
+    "0.0006E6"
+   ]
+  },
+  "Sr-89": {
+   "reference": "PTB - 2002",
+   "half_life_s": [
+    "4.3692E6",
+    "0.0026E6"
+   ]
+  },
+  "Sr-90": {
+   "reference": "CEA/LNE-LNHB - 2005",
+   "half_life_s": [
+    "908.8E6",
+    "2.2E6"
+   ]
+  },
+  "Ta-182": {
+   "reference": "CEA/LNE-LNHB - 2009",
+   "half_life_s": [
+    "9.902E6",
+    "0.011E6"
+   ]
+  },
+  "Tc-94m": {
+   "reference": "Surrey Univ. & Manipal Univ. - 2014",
+   "half_life_s": [
+    "3.11E3",
+    "0.06E3"
+   ]
+  },
+  "Tc-99": {
+   "reference": "CEA/LNE-LNHB - 2025",
+   "half_life_s": [
+    "6.674E12",
+    "0.038E12"
+   ]
+  },
+  "Tc-99m": {
+   "reference": "CEA/LNE-LNHB, KRI - 2004",
+   "half_life_s": [
+    "21.6241E3",
+    "0.0036E3"
+   ]
+  },
+  "Te-123m": {
+   "reference": "CEA/LNE-LNHB - 2002",
+   "half_life_s": [
+    "10.308E6",
+    "0.009E6"
+   ]
+  },
+  "Te-127": {
+   "reference": "Surrey Univ. & Manipal Univ. - 2012",
+   "half_life_s": [
+    "33.66E3",
+    "0.36E3"
+   ]
+  },
+  "Te-127m": {
+   "reference": "Surrey Univ. & Manipal Univ. - 2012",
+   "half_life_s": [
+    "9.17E6",
+    "0.06E6"
+   ]
+  },
+  "Te-132": {
+   "reference": "IAEA - 2009",
+   "half_life_s": [
+    "279.1E3",
+    "1.1E3"
+   ]
+  },
+  "Th-228": {
+   "reference": "Surrey Univ. - 2011",
+   "half_life_s": [
+    "60.356E6",
+    "0.028E6"
+   ]
+  },
+  "Th-231": {
+   "reference": "CNDC - 2008",
+   "half_life_s": [
+    "91.879E3",
+    "0.036E3"
+   ]
+  },
+  "Th-232": {
+   "reference": "NPL - 2009",
+   "half_life_s": [
+    "442.4E15",
+    "1.9E15"
+   ]
+  },
+  "Th-233": {
+   "reference": "KRI - 2009",
+   "half_life_s": [
+    "1.3290E3",
+    "0.0048E3"
+   ]
+  },
+  "Th-234": {
+   "reference": "IFIN-HH - 2009",
+   "half_life_s": [
+    "2.0822E6",
+    "0.0026E6"
+   ]
+  },
+  "Ti-44": {
+   "reference": "LBNL - 2004",
+   "half_life_s": [
+    "1.893E9",
+    "0.035E9"
+   ]
+  },
+  "Ti-45": {
+   "reference": "KRI, CNDC - 2025",
+   "half_life_s": [
+    "11.102E3",
+    "0.036E3"
+   ]
+  },
+  "Tl-201": {
+   "reference": "PTB - 2004",
+   "half_life_s": [
+    "262.84E3",
+    "0.15E3"
+   ]
+  },
+  "Tl-204": {
+   "reference": "CEA/LNE-LNHB - 2003",
+   "half_life_s": [
+    "119.54E6",
+    "0.47E6"
+   ]
+  },
+  "Tl-206": {
+   "reference": "ANL - 2006",
+   "half_life_s": [
+    "252.1",
+    "0.7"
+   ]
+  },
+  "Tl-207": {
+   "reference": "ANL - 2011",
+   "half_life_s": [
+    "286.4",
+    "0.7"
+   ]
+  },
+  "Tl-208": {
+   "reference": "Surrey Univ. - 2010",
+   "half_life_s": [
+    "183.48",
+    "0.36"
+   ]
+  },
+  "Tl-209": {
+   "reference": "ANL - 2011",
+   "half_life_s": [
+    "129.66",
+    "0.42"
+   ]
+  },
+  "Tl-210": {
+   "reference": "CEA/LNE-LNHB - 2008",
+   "half_life_s": [
+    "78.0",
+    "1.8"
+   ]
+  },
+  "Tm-170": {
+   "reference": "KRI - 2000",
+   "half_life_s": [
+    "11.04E6",
+    "0.05E6"
+   ]
+  },
+  "U-232": {
+   "reference": "NPL - 2008",
+   "half_life_s": [
+    "2.228E9",
+    "0.035E9"
+   ]
+  },
+  "U-234": {
+   "reference": "CEA/LNE-LNHB - 2005",
+   "half_life_s": [
+    "7.747E12",
+    "0.019E12"
+   ]
+  },
+  "U-235": {
+   "reference": "CNDC - 2014",
+   "half_life_s": [
+    "22.216E15",
+    "0.032E15"
+   ]
+  },
+  "U-236": {
+   "reference": "IFIN-HH - 2008",
+   "half_life_s": [
+    "739.4E12",
+    "1.9E12"
+   ]
+  },
+  "U-237": {
+   "reference": "KRI - 2009",
+   "half_life_s": [
+    "583.1E3",
+    "1.4E3"
+   ]
+  },
+  "U-238": {
+   "reference": "CEA/LNE-LNHB - 2006",
+   "half_life_s": [
+    "141.00E15",
+    "0.16E15"
+   ]
+  },
+  "U-239": {
+   "reference": "KRI - 2009",
+   "half_life_s": [
+    "1.4076E3",
+    "0.0030E3"
+   ]
+  },
+  "Xe-127": {
+   "reference": "CEA/LNE-LNHB - 2013",
+   "half_life_s": [
+    "3.1413E6",
+    "0.0027E6"
+   ]
+  },
+  "Xe-131m": {
+   "reference": "CEA/LNE-LNHB - 2013",
+   "half_life_s": [
+    "1.0335E6",
+    "0.0017E6"
+   ]
+  },
+  "Xe-133": {
+   "reference": "CIEMAT - 2007",
+   "half_life_s": [
+    "453.09E3",
+    "0.32E3"
+   ]
+  },
+  "Xe-133m": {
+   "reference": "CTBTO - 2017",
+   "half_life_s": [
+    "189.9E3",
+    "1.1E3"
+   ]
+  },
+  "Xe-135m": {
+   "reference": "CIEMAT - 2008",
+   "half_life_s": [
+    "918.0",
+    "1.8"
+   ]
+  },
+  "Y-88": {
+   "reference": "KRI - 2015",
+   "half_life_s": [
+    "9.2128E6",
+    "0.0043E6"
+   ]
+  },
+  "Y-90": {
+   "reference": "CEA/LNE-LNHB - 2015",
+   "half_life_s": [
+    "230.55E3",
+    "0.11E3"
+   ]
+  },
+  "Y-90m": {
+   "reference": "CEA/LNE-LNHB - 2005",
+   "half_life_s": [
+    "11.48E3",
+    "0.22E3"
+   ]
+  },
+  "Yb-169": {
+   "reference": "CEA/LNE-LNHB, PTB - 2001",
+   "half_life_s": [
+    "2.76636E6",
+    "0.00043E6"
+   ]
+  },
+  "Zn-63": {
+   "reference": "Surrey Univ. - 2013",
+   "half_life_s": [
+    "2.300E3",
+    "0.006E3"
+   ]
+  },
+  "Zn-65": {
+   "reference": "CEA/LNE-LNHB, INEEL - 2005",
+   "half_life_s": [
+    "21.082E6",
+    "0.008E6"
+   ]
+  },
+  "Zr-89": {
+   "reference": "Surrey Univ. - 2014",
+   "half_life_s": [
+    "282.31E3",
+    "0.47E3"
+   ]
+  },
+  "Zr-93": {
+   "reference": "CEA/LNE-LNHB - 2013",
+   "half_life_s": [
+    "50.8E12",
+    "1.9E12"
+   ]
+  },
+  "Zr-95": {
+   "reference": "INEEL - 1998",
+   "half_life_s": [
+    "5.5324E6",
+    "0.0005E6"
+   ]
+  }
+ },
+ "errors": {}
+}
