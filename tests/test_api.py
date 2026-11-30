@@ -35,7 +35,12 @@ def test_not_provided_and_fallback():
     with pytest.raises(rd.NotInDatabase):
         rd.lines("Tb161", "gamma", "ddep")  # not evaluated by DDEP
     assert rd.lines("Tb161", "gamma", ["ddep", "ensdf"])["database"] == "ensdf"
-    assert len(rd.lines("Lu177", "annihilation", "ddep")["energy_keV"]) == 0  # none
+    with pytest.raises(rd.NotInDatabase, match="no annihilation lines"):
+        rd.lines("Lu177", "annihilation", "ddep")  # given by DDEP, but none for Lu-177
+    with pytest.raises(rd.NotInDatabase):
+        rd.spectrum("Lu177", "beta+", "ensdf")
+    # the fallback also moves on when the nuclide has no such spectrum
+    assert rd.spectrum("Cu64", "beta-", ["icrp107", "ensdf"])["database"] == "ensdf"
 
 
 def test_aliases():

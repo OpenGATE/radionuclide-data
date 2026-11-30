@@ -42,13 +42,17 @@ Units are those of the files: keV, per decay of the parent, s.
 
 - `database` is a name or a list, tried in order: `["ddep", "ensdf"]`
   gives the DDEP lines when DDEP has the nuclide and the type, else ENSDF.
-- `NotInDatabase` (a `KeyError`) is raised when the nuclide is not in the
-  database, or when the database does not give this type at all (not in
-  `provides`, readme 004: e.g. electrons in DDEP), or when it gives the
-  lines but none has an intensity: ENSDF evaluations without absolute
-  normalisation (179 nuclides, e.g. Ba-129m, Tb-154, In-108).
-- A type that the database gives but the nuclide does not emit gives
-  empty arrays.
+- Nothing found always raises `NotInDatabase` (a `KeyError`), never
+  empty arrays. Its message gives the reason for each database tried:
+  - the nuclide is not in the database;
+  - the database does not give this type at all (not in `provides`,
+    readme 004: e.g. electrons in DDEP);
+  - the nuclide has no line (or no spectrum) of this type;
+  - the lines have no intensity: ENSDF evaluations without absolute
+    normalisation (179 nuclides, e.g. Ba-129m, Tb-154, In-108).
+- With a list of databases, each of these reasons moves on to the next
+  one: `spectrum("Cu64", "beta-", ["icrp107", "ensdf"])` gives ENSDF,
+  since ICRP 107 has only the summed `beta` spectrum for Cu-64.
 - Lines with an unknown energy or intensity are left out of the arrays
   (they are kept with `columns=True`).
 
