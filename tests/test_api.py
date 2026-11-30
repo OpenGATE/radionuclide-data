@@ -64,3 +64,10 @@ def test_half_life_and_info():
     fr = {m["mode"]: m["fraction"] for m in i["decay_modes"]}
     assert fr["A"] == pytest.approx(0.3593)  # recomputed (readme 002)
     assert "Lu-177" in rd.nuclides("icrp107")
+
+
+def test_lines_without_intensity():
+    # ENSDF gives the Ba-129m gamma lines without absolute intensities
+    with pytest.raises(rd.NotInDatabase, match="without intensities"):
+        rd.lines("Ba129m", "gamma", "ensdf")
+    assert rd.lines("Ba129m", "gamma", ["ensdf", "icrp107"])["database"] == "icrp107"

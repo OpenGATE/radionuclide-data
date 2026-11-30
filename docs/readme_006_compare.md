@@ -18,7 +18,7 @@ Two lines match when their energies differ by less than 0.3 keV + 0.2 %
 of the energy; the closest pairs are matched first, each line once. The
 reference energies are those of ENSDF, then the lines of DDEP and ICRP
 107 that match nothing. In `gamma_lines.csv`, an intensity is empty when
-the source does not have the nuclide, and 0 when it has the nuclide but
+the source does not have the nuclide (or gives no intensity, readme 005), and 0 when it has the nuclide but
 not the line. `dE_<source>` is the energy of the source minus the
 reference energy.
 

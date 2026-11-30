@@ -88,9 +88,15 @@ def _first(name, database, need):
         except NotInDatabase:
             tried.append(f"{db}: no {nuclide_name(name)}")
             continue
-        if need is None or need in d["source"]["provides"]:
-            return _database(db), d
-        tried.append(f"{db}: does not give {need}")
+        if need is not None and need not in d["source"]["provides"]:
+            tried.append(f"{db}: does not give {need}")
+            continue
+        t = d["emissions"].get(need) if need in EMISSIONS else None
+        if t and t["data"] and all(r[2] is None for r in t["data"]):
+            # ENSDF datasets without absolute normalisation: lines, but no intensity
+            tried.append(f"{db}: {need} lines without intensities")
+            continue
+        return _database(db), d
     raise NotInDatabase(f"{name}: " + "; ".join(tried))
 
 
@@ -112,8 +118,9 @@ def lines(name, kind="gamma", database="ensdf", columns=False):
     arrays, 'database' (the one used, when a list is given), and if columns is True
     all the columns of the table (lists). Empty arrays if the database gives this type
     but the nuclide has none. Raise NotInDatabase if the database does not give this
-    type at all (readme 004, 'provides'). Lines with an unknown intensity are dropped
-    from the arrays (but kept in the columns).
+    type at all (readme 004, 'provides'), or if it gives lines but none has an
+    intensity (ENSDF without normalisation, e.g. Ba-129m). Lines with an unknown
+    intensity are dropped from the arrays (but kept in the columns).
     """
     kind = _kind(kind, EMISSIONS)
     db, d = _first(name, database, kind)

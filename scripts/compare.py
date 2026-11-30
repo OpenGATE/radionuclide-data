@@ -37,6 +37,14 @@ NUCLEAR_MEDICINE = ["F-18", "Ga-68", "Cu-64", "Zr-89", "Y-90", "Tc-99m", "In-111
 E_TOL_ABS, E_TOL_REL = 0.3, 2e-3
 
 
+def lines_or_none(n, kind, db):
+    """rd.lines, or None when the source has no intensity for this type (readme 005)."""
+    try:
+        return rd.lines(n, kind, db)
+    except rd.NotInDatabase:
+        return None
+
+
 def write(path, header, rows):
     with open(path, "w", newline="") as f:
         w = csv.writer(f)
@@ -83,8 +91,8 @@ def totals_table(names):
             for kind in rd.EMISSIONS:
                 if kind not in o["source"]["provides"]:
                     continue
-                t = rd.lines(n, kind, db)
-                if len(t["energy_keV"]) == 0:
+                t = lines_or_none(n, kind, db)
+                if t is None or len(t["energy_keV"]) == 0:
                     continue
                 rows.append([n, kind, db, len(t["energy_keV"]), fmt(t["intensity"].sum()),
                              fmt((t["energy_keV"] * t["intensity"]).sum())])
@@ -113,8 +121,8 @@ def gamma_lines(names, nuclides):
     for n in nuclides:
         lines = {}
         for db in rd.DATABASES:
-            if n in names[db]:
-                t = rd.lines(n, "gamma", db)
+            t = lines_or_none(n, "gamma", db) if n in names[db] else None
+            if t is not None:
                 lines[db] = (list(t["energy_keV"]), list(t["intensity"]))
         if len(lines) < 2:
             continue
@@ -158,7 +166,7 @@ def beta_table(names):
                 end = s["energy_keV"][nz[-1] + 1] if len(nz) and nz[-1] + 1 < len(s["energy_keV"]) \
                     else s["energy_keV"][-1]
                 kinds = ["beta-", "beta+"] if kind == "beta" else [kind]
-                lines = sum(rd.lines(n, k, db)["intensity"].sum() for k in kinds)
+                lines = sum(t["intensity"].sum() for k in kinds if (t := lines_or_none(n, k, db)))
                 rows.append([n, kind, db, fmt(total), fmt(mean), fmt(end), fmt(lines)])
     return rows
 

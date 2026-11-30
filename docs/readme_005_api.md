@@ -44,7 +44,9 @@ Units are those of the files: keV, per decay of the parent, s.
   gives the DDEP lines when DDEP has the nuclide and the type, else ENSDF.
 - `NotInDatabase` (a `KeyError`) is raised when the nuclide is not in the
   database, or when the database does not give this type at all (not in
-  `provides`, readme 004: e.g. electrons in DDEP).
+  `provides`, readme 004: e.g. electrons in DDEP), or when it gives the
+  lines but none has an intensity: ENSDF evaluations without absolute
+  normalisation (179 nuclides, e.g. Ba-129m, Tb-154, In-108).
 - A type that the database gives but the nuclide does not emit gives
   empty arrays.
 - Lines with an unknown energy or intensity are left out of the arrays
