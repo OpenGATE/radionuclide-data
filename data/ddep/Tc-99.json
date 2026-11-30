@@ -1,0 +1,47 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Tc-99",
+  "Z": 43,
+  "A": 99,
+  "level_keV": 0,
+  "half_life_s": 6.674E+12,
+  "half_life_unc_s": 3.8E+10,
+  "name_in_source": "Tc-99"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB - 2025",
+  "evaluation_date": "2025",
+  "url": "https://www.lnhb.fr/nuclides/Tc-99.lara.txt",
+  "raw": "raw/ddep/Tc-99.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Ru-99"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [89.52, 0.15, 0.0000058, 0.0000015, "g", "Ru-99", 1, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [2.71815, null, 3.9E-7, 6E-8, "XL", "Ru", null, null, null],
+    [19.1506, null, 0.0000016, 4E-7, "XKa2", "Ru", null, null, null],
+    [19.2794, null, 0.0000029, 8E-7, "XKa1", "Ru", null, null, null],
+    [21.7078, null, 7.9E-7, 2.1E-7, "XK'b1", "Ru", null, null, null],
+    [22.089, null, 1.3E-7, 4E-8, "XK'b2", "Ru", null, null, null]
+   ]
+  }
+ }
+}

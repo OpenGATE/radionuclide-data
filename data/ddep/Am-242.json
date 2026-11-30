@@ -1,0 +1,55 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Am-242",
+  "Z": 95,
+  "A": 242,
+  "level_keV": 0,
+  "half_life_s": 5.764E+4,
+  "half_life_unc_s": 7E+1,
+  "name_in_source": "Am-242"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, IAEA, CEA/LNE-LNHB - 2025",
+  "evaluation_date": "2025",
+  "url": "https://www.lnhb.fr/nuclides/Am-242.lara.txt",
+  "raw": "raw/ddep/Am-242.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 0.171,
+   "fraction_unc": null,
+   "daughter": "Pu-242"
+  },
+  {
+   "mode": "B-",
+   "fraction": 0.829,
+   "fraction_unc": null,
+   "daughter": "Cm-242"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [42.13, 0.05, 0.0003954, 5E-7, "g", "Cm-242", 1, 0],
+    [44.54, 0.02, 0.0001418, 5E-7, "g", "Pu-242", 1, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [17.1385, null, 0.1072, 0.0015, "XL", "Pu", null, null, null],
+    [18.08, null, 0.1808, 0.0024, "XL", "Cm", null, null, null],
+    [99.525, null, 0.0358, 0.0004, "XKa2", "Pu", null, null, null],
+    [103.734, null, 0.0567, 0.0005, "XKa1", "Pu", null, null, null],
+    [117.13, null, 0.0208, 0.0004, "XK'b1", "Pu", null, null, null],
+    [121.0173, null, 0.00722, 0.00017, "XK'b2", "Pu", null, null, null]
+   ]
+  }
+ }
+}

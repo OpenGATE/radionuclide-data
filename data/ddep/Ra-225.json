@@ -1,0 +1,43 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ra-225",
+  "Z": 88,
+  "A": 225,
+  "level_keV": 0,
+  "half_life_s": 1.280E+6,
+  "half_life_unc_s": 1.6E+4,
+  "name_in_source": "Ra-225"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CNDC - 2008",
+  "evaluation_date": "2008",
+  "url": "https://www.lnhb.fr/nuclides/Ra-225.lara.txt",
+  "raw": "raw/ddep/Ra-225.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Ac-225"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [40.09, 0.05, 0.300, 0.007, "g", "Ac-225", 1, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [14.89645, null, 0.136, 0.006, "XL", "Ac", null, null, null]
+   ]
+  }
+ }
+}

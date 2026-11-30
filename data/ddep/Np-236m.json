@@ -1,0 +1,59 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Np-236m",
+  "Z": 93,
+  "A": 236,
+  "level_keV": 57,
+  "half_life_s": 8.10E+4,
+  "half_life_unc_s": 1.4E+3,
+  "name_in_source": "Np-236m"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, KRI - 2006",
+  "evaluation_date": "2006",
+  "url": "https://www.lnhb.fr/nuclides/Np-236m.lara.txt",
+  "raw": "raw/ddep/Np-236m.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 0.53,
+   "fraction_unc": null,
+   "daughter": "U-236"
+  },
+  {
+   "mode": "B-",
+   "fraction": 0.47,
+   "fraction_unc": null,
+   "daughter": "Pu-236"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [44.63, 0.10, 0.00015, 0.00005, "g", "Pu-236", 1, 0],
+    [45.242, 0.003, 0.00016, 0.00005, "g", "U-236", 1, 0],
+    [104.234, 0.006, 0.0000119, 0.0000014, "g", "U-236", 2, 1],
+    [538.11, 0.10, 0.000125, 0.000015, "g", "U-236", 4, 2],
+    [642.35, 0.09, 0.0108, 0.0006, "g", "U-236", 4, 1],
+    [687.60, 0.05, 0.00292, 0.00021, "g", "U-236", 4, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [16.166, null, 0.213, 0.018, "XL", "U", null, null, null],
+    [17.054, null, 0.042, 0.016, "XL", "Pu", null, null, null],
+    [94.666, null, 0.099, 0.010, "XKa2", "U", null, null, null],
+    [98.44, null, 0.158, 0.015, "XKa1", "U", null, null, null],
+    [111.2277, null, 0.057, 0.006, "XK'b1", "U", null, null, null],
+    [114.932, null, 0.0195, 0.0015, "XK'b2", "U", null, null, null]
+   ]
+  }
+ }
+}

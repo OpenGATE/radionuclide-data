@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Cs-134",
+  "Z": 55,
+  "A": 134,
+  "level_keV": 0,
+  "half_life_s": 6.5146E+7,
+  "half_life_unc_s": 4.4E+4,
+  "name_in_source": "Cs-134"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB - 2012",
+  "evaluation_date": "2012",
+  "url": "https://www.lnhb.fr/nuclides/Cs-134.lara.txt",
+  "raw": "raw/ddep/Cs-134.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 0.000003,
+   "fraction_unc": null,
+   "daughter": "Xe-134"
+  },
+  {
+   "mode": "B-",
+   "fraction": 0.999997,
+   "fraction_unc": null,
+   "daughter": "Ba-134"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [242.76, 0.05, 0.000241, 0.000031, "g", "Ba-134", 4, 3],
+    [326.585, 0.014, 0.000171, 0.000011, "g", "Ba-134", 5, 4],
+    [475.365, 0.002, 0.01479, 0.00007, "g", "Ba-134", 4, 2],
+    [563.246, 0.003, 0.08342, 0.00015, "g", "Ba-134", 2, 1],
+    [569.330, 0.002, 0.15368, 0.00021, "g", "Ba-134", 5, 3],
+    [604.720, 0.003, 0.9763, 0.0008, "g", "Ba-134", 1, 0],
+    [795.86, 0.01, 0.8547, 0.0009, "g", "Ba-134", 3, 1],
+    [801.950, 0.006, 0.08694, 0.00016, "g", "Ba-134", 5, 2],
+    [847.00, 0.02, 0.000003, 0.000001, "g", "Xe-134", 1, 0],
+    [1038.605, 0.008, 0.009909, 0.000033, "g", "Ba-134", 4, 1],
+    [1167.967, 0.004, 0.01791, 0.00005, "g", "Ba-134", 2, 0],
+    [1365.194, 0.004, 0.03019, 0.00008, "g", "Ba-134", 5, 1]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [4.8824, null, 0.001058, 0.000017, "XL", "Ba", null, null, null],
+    [31.8174, null, 0.002378, 0.000026, "XKa2", "Ba", null, null, null],
+    [32.1939, null, 0.00438, 0.00005, "XKa1", "Ba", null, null, null],
+    [36.4457, null, 0.001289, 0.000019, "XK'b1", "Ba", null, null, null],
+    [37.3317, null, 0.000325, 0.000008, "XK'b2", "Ba", null, null, null]
+   ]
+  }
+ }
+}

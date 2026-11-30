@@ -1,0 +1,49 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Tl-207",
+  "Z": 81,
+  "A": 207,
+  "level_keV": 0,
+  "half_life_s": 286.4,
+  "half_life_unc_s": 0.7,
+  "name_in_source": "Tl-207"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, ANL - 2011",
+  "evaluation_date": "2011",
+  "url": "https://www.lnhb.fr/nuclides/Tl-207.lara.txt",
+  "raw": "raw/ddep/Tl-207.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Pb-207"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [328.10, 0.12, 0.0000142, 0.0000014, "g", "Pb-207", 2, 1],
+    [569.698, 0.002, 0.0000185, 0.0000019, "g", "Pb-207", 1, 0],
+    [897.77, 0.12, 0.00263, 0.00009, "g", "Pb-207", 2, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [12.20145, null, 0.0000201, 6E-7, "XL", "Pb", null, null, null],
+    [72.8049, null, 0.0000154, 6E-7, "XKa2", "Pb", null, null, null],
+    [74.97, null, 0.0000258, 0.0000010, "XKa1", "Pb", null, null, null],
+    [84.9527, null, 0.0000088, 4E-7, "XK'b1", "Pb", null, null, null],
+    [87.5763, null, 0.00000266, 1.2E-7, "XK'b2", "Pb", null, null, null]
+   ]
+  }
+ }
+}

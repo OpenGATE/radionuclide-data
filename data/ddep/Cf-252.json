@@ -1,0 +1,58 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Cf-252",
+  "Z": 98,
+  "A": 252,
+  "level_keV": 0,
+  "half_life_s": 8.353E+7,
+  "half_life_unc_s": 8E+4,
+  "name_in_source": "Cf-252"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB - 2007",
+  "evaluation_date": "2007",
+  "url": "https://www.lnhb.fr/nuclides/Cf-252.lara.txt",
+  "raw": "raw/ddep/Cf-252.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 1,
+   "fraction_unc": null,
+   "daughter": "Cm-248"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [43.399, 0.025, 0.000152, 0.000004, "g", "Cm-248", 1, 0],
+    [100.2, 0.4, 0.000119, 0.000020, "g", "Cm-248", 2, 1],
+    [154.5, 0.6, 0.0000051, null, "g", "Cm-248", 3, 2]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [17.9765, null, 0.0607, 0.0014, "XL", "Cm", null, null, null],
+    [104.59, null, 2.57E-7, 7E-9, "XKa2", "Cm", null, null, null],
+    [109.271, null, 4.02E-7, 1.1E-8, "XKa1", "Cm", null, null, null],
+    [123.277, null, 1.51E-7, 5E-9, "XK'b1", "Cm", null, null, null],
+    [127.4037, null, 5.30E-8, 1.9E-9, "XK'b2", "Cm", null, null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [5826.3, null, 0.000019, null, "a", "Cf-252", 0, 3],
+    [5976.6, null, 0.0023, 0.0004, "a", "Cf-252", 0, 2],
+    [6075.64, 0.11, 0.151, 0.003, "a", "Cf-252", 0, 1],
+    [6118.1, 0.1, 0.817, 0.003, "a", "Cf-252", 0, 0]
+   ]
+  }
+ }
+}

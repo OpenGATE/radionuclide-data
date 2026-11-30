@@ -1,0 +1,56 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Sc-44",
+  "Z": 21,
+  "A": 44,
+  "level_keV": 0,
+  "half_life_s": 1.429E+4,
+  "half_life_unc_s": 1.4E+2,
+  "name_in_source": "Sc-44"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, LBNL - 2001",
+  "evaluation_date": "2001",
+  "url": "https://www.lnhb.fr/nuclides/Sc-44.lara.txt",
+  "raw": "raw/ddep/Sc-44.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Ca-44"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [1157.020, 0.015, 0.99875, 0.00003, "g", "Ca-44", 1, 0],
+    [1499.46, 0.02, 0.00908, 0.00015, "g", "Ca-44", 2, 1],
+    [2144.33, 0.10, 0.000036, 0.000007, "g", "Ca-44", 3, 1],
+    [2656.48, 0.07, 0.00112, 0.00003, "g", "Ca-44", 2, 0],
+    [3301.35, 0.06, 0.000017, 0.000002, "g", "Ca-44", 3, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [0.381, null, 0.00019, 0.00004, "XL", "Ca", null, null, null],
+    [3.68813, null, 0.00255, 0.00007, "XKa2", "Ca", null, null, null],
+    [3.69172, null, 0.00504, 0.00013, "XKa1", "Ca", null, null, null],
+    [4.0227, null, 0.00098, 0.00003, "XK'b1", "Ca", null, null, null]
+   ]
+  },
+  "annihilation": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [511, null, 1.88, 0.03, "g511", "Ca-44", -1, -1]
+   ]
+  }
+ }
+}

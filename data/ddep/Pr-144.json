@@ -1,0 +1,63 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Pr-144",
+  "Z": 59,
+  "A": 144,
+  "level_keV": 0,
+  "half_life_s": 1037.4,
+  "half_life_unc_s": 2.4,
+  "name_in_source": "Pr-144"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, Surrey Univ. & Manipal Univ. - 2014",
+  "evaluation_date": "2014",
+  "url": "https://www.lnhb.fr/nuclides/Pr-144.lara.txt",
+  "raw": "raw/ddep/Pr-144.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Nd-144"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [624.83, 0.03, 0.0000118, 3E-7, "g", "Nd-144", 7, 4],
+    [674.88, 0.04, 0.0000299, 0.0000014, "g", "Nd-144", 7, 3],
+    [696.505, 0.004, 0.0141, 0.0007, "g", "Nd-144", 1, 0],
+    [814.308, 0.023, 0.0000331, 0.0000014, "g", "Nd-144", 3, 1],
+    [864.356, 0.016, 0.0000269, 0.0000014, "g", "Nd-144", 4, 1],
+    [1182.06, 0.07, 6E-7, 3E-7, "g", "Nd-144", 12, 4],
+    [1376.34, 0.03, 0.0000041, 4E-7, "g", "Nd-144", 5, 1],
+    [1388.11, 0.04, 0.0000706, 6E-7, "g", "Nd-144", 6, 1],
+    [1489.148, 0.003, 0.00286, 0.00003, "g", "Nd-144", 7, 1],
+    [1560.911, 0.013, 0.0000021, 3E-7, "g", "Nd-144", 4, 0],
+    [1672.25, 0.04, 0.0000021, 6E-7, "g", "Nd-144", 8, 1],
+    [1979.04, 0.08, 0.0000096, 8E-7, "g", "Nd-144", 11, 1],
+    [2046.41, 0.07, 0.0000030, 6E-7, "g", "Nd-144", 12, 1],
+    [2072.89, 0.03, 0.0000024, 3E-7, "g", "Nd-144", 5, 0],
+    [2185.645, 0.005, 0.0073, 0.0001, "g", "Nd-144", 7, 0],
+    [2368.80, 0.04, 5.1E-7, 1.4E-7, "g", "Nd-144", 8, 0],
+    [2655.51, 0.03, 0.0000018, 3E-7, "g", "Nd-144", 10, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [5.767, null, 0.0000092, 3E-7, "XL", "Nd", null, null, null],
+    [36.8478, null, 0.0000165, 9E-7, "XKa2", "Nd", null, null, null],
+    [37.3614, null, 0.0000300, 0.0000015, "XKa1", "Nd", null, null, null],
+    [42.3396, null, 0.0000092, 5E-7, "XK'b1", "Nd", null, null, null],
+    [43.4447, null, 0.00000237, 1.3E-7, "XK'b2", "Nd", null, null, null]
+   ]
+  }
+ }
+}

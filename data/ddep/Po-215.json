@@ -1,0 +1,66 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Po-215",
+  "Z": 84,
+  "A": 215,
+  "level_keV": 0,
+  "half_life_s": 0.0017810,
+  "half_life_unc_s": 0.0000040,
+  "name_in_source": "Po-215"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, KRI - 2010",
+  "evaluation_date": "2010",
+  "url": "https://www.lnhb.fr/nuclides/Po-215.lara.txt",
+  "raw": "raw/ddep/Po-215.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 0.0000023,
+   "fraction_unc": null,
+   "daughter": "At-215"
+  },
+  {
+   "mode": "A",
+   "fraction": 0.9999977,
+   "fraction_unc": null,
+   "daughter": "Pb-211"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [438.9, 0.2, 0.00058, 0.00019, "g", "Pb-211", 1, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [12.20145, null, 0.0000071, 0.0000012, "XL", "Pb", null, null, null],
+    [72.8049, null, 0.0000045, 0.0000015, "XKa2", "Pb", null, null, null],
+    [74.97, null, 0.0000075, 0.0000025, "XKa1", "Pb", null, null, null],
+    [84.9527, null, 0.0000026, 9E-7, "XK'b1", "Pb", null, null, null],
+    [87.5763, null, 7.8E-7, 2.6E-7, "XK'b2", "Pb", null, null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [6509, 3, 0.000003, null, "a", "Po-215", 0, 7],
+    [6586, 3, 0.000020, 0.000006, "a", "Po-215", 0, 6],
+    [6667, 3, 0.000008, 0.000003, "a", "Po-215", 0, 5],
+    [6755, 3, 0.000008, 0.000003, "a", "Po-215", 0, 4],
+    [6799, 3, 0.000016, 0.000005, "a", "Po-215", 0, 3],
+    [6813, 3, 0.000004, 0.000002, "a", "Po-215", 0, 2],
+    [6955.4, 0.8, 0.0006, 0.0002, "a", "Po-215", 0, 1],
+    [7386.1, 0.8, 0.99934, 0.00020, "a", "Po-215", 0, 0]
+   ]
+  }
+ }
+}

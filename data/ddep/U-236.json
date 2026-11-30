@@ -1,0 +1,58 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "U-236",
+  "Z": 92,
+  "A": 236,
+  "level_keV": 0,
+  "half_life_s": 7.394E+14,
+  "half_life_unc_s": 1.9E+12,
+  "name_in_source": "U-236"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, IFIN-HH - 2008",
+  "evaluation_date": "2008",
+  "url": "https://www.lnhb.fr/nuclides/U-236.lara.txt",
+  "raw": "raw/ddep/U-236.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 1,
+   "fraction_unc": null,
+   "daughter": "Th-232"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [49.46, 0.10, 0.00081, 0.00012, "g", "Th-232", 1, 0],
+    [112.79, 0.10, 0.000195, 0.000031, "g", "Th-232", 2, 1],
+    [171.15, 0.20, 6.5E-7, 2.2E-7, "g", "Th-232", 3, 2]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [15.3585, null, 0.094, 0.010, "XL", "Th", null, null, null],
+    [89.954, null, 0.0000128, 0.0000022, "XKa2", "Th", null, null, null],
+    [93.351, null, 0.000021, 0.000004, "XKa1", "Th", null, null, null],
+    [105.554, null, 0.0000074, 0.0000013, "XK'b1", "Th", null, null, null],
+    [108.9687, null, 0.0000025, 5E-7, "XK'b2", "Th", null, null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [4168, null, 0.0000014, 5E-7, "a", "U-236", 0, 3],
+    [4332, 8, 0.00149, 0.00022, "a", "U-236", 0, 2],
+    [4445, 5, 0.261, 0.040, "a", "U-236", 0, 1],
+    [4494, 3, 0.738, 0.040, "a", "U-236", 0, 0]
+   ]
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Sm-151",
+  "Z": 62,
+  "A": 151,
+  "level_keV": 0,
+  "half_life_s": 2.988E+9,
+  "half_life_unc_s": 1.9E+7,
+  "name_in_source": "Sm-151"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB - 2023",
+  "evaluation_date": "2023",
+  "url": "https://www.lnhb.fr/nuclides/Sm-151.lara.txt",
+  "raw": "raw/ddep/Sm-151.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Eu-151"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [21.541, 0.003, 0.000311, 0.000015, "g", "Eu-151", 1, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [6.48305, null, 0.00116, 0.00004, "XL", "Eu", null, null, null]
+   ]
+  }
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Xe-135m",
+  "Z": 54,
+  "A": 135,
+  "level_keV": 526.551,
+  "half_life_s": 918.0,
+  "half_life_unc_s": 1.8,
+  "name_in_source": "Xe-135m"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CIEMAT - 2008",
+  "evaluation_date": "2008",
+  "url": "https://www.lnhb.fr/nuclides/Xe-135m.lara.txt",
+  "raw": "raw/ddep/Xe-135m.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 0.99996,
+   "fraction_unc": null,
+   "daughter": "Xe-135"
+  },
+  {
+   "mode": "B-",
+   "fraction": 0.00004,
+   "fraction_unc": null,
+   "daughter": "Cs-135"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [526.570, 0.005, 0.8084, 0.0020, "g", "Xe-135", 1, 0],
+    [786.89, null, 0.000036, 0.000018, "g", "Cs-135", 1, 0],
+    [1133, null, 0.0000024, null, "g", "Cs-135", 2, 0],
+    [1192, null, 3.2E-7, null, "g", "Cs-135", 3, 0],
+    [1358, null, 0.0000016, null, "g", "Cs-135", 4, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [4.467, null, 0.01637, 0.00030, "XL", "Xe", null, null, null],
+    [29.459, null, 0.0390, 0.0007, "XKa2", "Xe", null, null, null],
+    [29.779, null, 0.0722, 0.0012, "XKa1", "Xe", null, null, null],
+    [33.6893, null, 0.0209, 0.0004, "XK'b1", "Xe", null, null, null],
+    [34.4877, null, 0.00494, 0.00014, "XK'b2", "Xe", null, null, null]
+   ]
+  }
+ }
+}

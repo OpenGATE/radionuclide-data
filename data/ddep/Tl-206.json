@@ -1,0 +1,48 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Tl-206",
+  "Z": 81,
+  "A": 206,
+  "level_keV": 0,
+  "half_life_s": 252.1,
+  "half_life_unc_s": 0.7,
+  "name_in_source": "Tl-206"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, ANL - 2006",
+  "evaluation_date": "2006",
+  "url": "https://www.lnhb.fr/nuclides/Tl-206.lara.txt",
+  "raw": "raw/ddep/Tl-206.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Pb-206"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [363.3, 0.5, 0.0000014, 0.0000014, "g", "Pb-206", 2, 1],
+    [803.06, 0.03, 0.000050, 0.000003, "g", "Pb-206", 1, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [12.2035, null, 0.00035, 0.00004, "XL", "Pb", null, null, null],
+    [72.8049, null, 0.00026, 0.00003, "XKa2", "Pb", null, null, null],
+    [74.97, null, 0.00044, 0.00005, "XKa1", "Pb", null, null, null],
+    [84.9527, null, 0.000150, 0.000017, "XK'b1", "Pb", null, null, null],
+    [87.5763, null, 0.000045, 0.000006, "XK'b2", "Pb", null, null, null]
+   ]
+  }
+ }
+}

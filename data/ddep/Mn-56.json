@@ -1,0 +1,54 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Mn-56",
+  "Z": 25,
+  "A": 56,
+  "level_keV": 0,
+  "half_life_s": 9283.6,
+  "half_life_unc_s": 1.7,
+  "name_in_source": "Mn-56"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, IAEA - 2004",
+  "evaluation_date": "2004",
+  "url": "https://www.lnhb.fr/nuclides/Mn-56.lara.txt",
+  "raw": "raw/ddep/Mn-56.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Fe-56"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [846.7638, 0.0019, 0.9885, 0.0003, "g", "Fe-56", 1, 0],
+    [1037.8333, 0.0024, 0.00040, 0.00004, "g", "Fe-56", 5, 2],
+    [1238.2736, 0.0022, 0.00097, 0.00002, "g", "Fe-56", 2, 1],
+    [1810.726, 0.004, 0.269, 0.004, "g", "Fe-56", 3, 1],
+    [2113.092, 0.006, 0.142, 0.003, "g", "Fe-56", 4, 1],
+    [2523.06, 0.05, 0.0102, 0.0002, "g", "Fe-56", 6, 1],
+    [2598.438, 0.004, 0.00020, 0.00002, "g", "Fe-56", 7, 1],
+    [2657.56, 0.01, 0.00645, 0.00007, "g", "Fe-56", 3, 0],
+    [2959.92, 0.01, 0.00307, 0.00005, "g", "Fe-56", 4, 0],
+    [3369.84, 0.04, 0.0017, 0.0001, "g", "Fe-56", 6, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [6.39091, null, 0.0000295, 4E-7, "XKa2", "Fe", null, null, null],
+    [6.40391, null, 0.0000578, 7E-7, "XKa1", "Fe", null, null, null],
+    [7.0832, null, 0.0000119, 2E-7, "XK'b1", "Fe", null, null, null]
+   ]
+  }
+ }
+}

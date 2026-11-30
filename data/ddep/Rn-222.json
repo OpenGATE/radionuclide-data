@@ -1,0 +1,55 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Rn-222",
+  "Z": 86,
+  "A": 222,
+  "level_keV": 0,
+  "half_life_s": 3.3032E+5,
+  "half_life_unc_s": 7E+1,
+  "name_in_source": "Rn-222"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB - 2007",
+  "evaluation_date": "2007",
+  "url": "https://www.lnhb.fr/nuclides/Rn-222.lara.txt",
+  "raw": "raw/ddep/Rn-222.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 1,
+   "fraction_unc": null,
+   "daughter": "Po-218"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [510, 2, 0.00076, null, "g", "Po-218", 1, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [12.935, null, 0.00000766, 1.5E-7, "XL", "Po", null, null, null],
+    [76.864, null, 0.00000469, 1.0E-7, "XKa2", "Po", null, null, null],
+    [79.293, null, 0.00000781, 1.6E-7, "XKa1", "Po", null, null, null],
+    [89.8087, null, 0.00000269, 7E-8, "XK'b1", "Po", null, null, null],
+    [92.6213, null, 8.37E-7, 2.5E-8, "XK'b2", "Po", null, null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [4827, 4, 0.000005, null, "a", "Rn-222", 0, 2],
+    [4987, 1, 0.00078, null, "a", "Rn-222", 0, 1],
+    [5489.48, 0.30, 0.9992, 0.0001, "a", "Rn-222", 0, 0]
+   ]
+  }
+ }
+}

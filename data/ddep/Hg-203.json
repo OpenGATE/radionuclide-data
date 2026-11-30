@@ -1,0 +1,47 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Hg-203",
+  "Z": 80,
+  "A": 203,
+  "level_keV": 0,
+  "half_life_s": 4.0257E+6,
+  "half_life_unc_s": 1.0E+3,
+  "name_in_source": "Hg-203"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, IAEA - 2004",
+  "evaluation_date": "2004",
+  "url": "https://www.lnhb.fr/nuclides/Hg-203.lara.txt",
+  "raw": "raw/ddep/Hg-203.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Tl-203"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [279.1952, 0.0010, 0.8148, 0.0008, "g", "Tl-203", 1, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [11.8455, null, 0.0543, 0.0009, "XL", "Tl", null, null, null],
+    [70.8325, null, 0.0375, 0.0004, "XKa2", "Tl", null, null, null],
+    [72.8725, null, 0.0633, 0.0006, "XKa1", "Tl", null, null, null],
+    [82.6033, null, 0.0215, 0.0004, "XK'b1", "Tl", null, null, null],
+    [85.1387, null, 0.00639, 0.00016, "XK'b2", "Tl", null, null, null]
+   ]
+  }
+ }
+}

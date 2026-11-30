@@ -1,0 +1,54 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "At-215",
+  "Z": 85,
+  "A": 215,
+  "level_keV": 0,
+  "half_life_s": 0.000100,
+  "half_life_unc_s": 0.000020,
+  "name_in_source": "At-215"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, KRI - 2010",
+  "evaluation_date": "2010",
+  "url": "https://www.lnhb.fr/nuclides/At-215.lara.txt",
+  "raw": "raw/ddep/At-215.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 1,
+   "fraction_unc": null,
+   "daughter": "Bi-211"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [404.853, 0.009, 0.00045, 0.00018, "g", "Bi-211", 1, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [12.56455, null, 0.000017, 0.000004, "XL", "Bi", null, null, null],
+    [74.8157, null, 0.000012, 0.000005, "XKa2", "Bi", null, null, null],
+    [77.1088, null, 0.000020, 0.000009, "XKa1", "Bi", null, null, null],
+    [87.347, null, 0.0000069, 0.0000028, "XK'b1", "Bi", null, null, null],
+    [90.0757, null, 0.0000021, 9E-7, "XK'b2", "Bi", null, null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [7628, 4, 0.0005, 0.0002, "a", "At-215", 0, 1],
+    [8026, 4, 0.9995, 0.0002, "a", "At-215", 0, 0]
+   ]
+  }
+ }
+}

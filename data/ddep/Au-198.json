@@ -1,0 +1,49 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Au-198",
+  "Z": 79,
+  "A": 198,
+  "level_keV": 0,
+  "half_life_s": 232788,
+  "half_life_unc_s": 26,
+  "name_in_source": "Au-198"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, KRI - 2014",
+  "evaluation_date": "2014",
+  "url": "https://www.lnhb.fr/nuclides/Au-198.lara.txt",
+  "raw": "raw/ddep/Au-198.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Hg-198"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [411.80205, 0.00017, 0.9562, 0.0006, "g", "Hg-198", 1, 0],
+    [675.8836, 0.0007, 0.00804, 0.00005, "g", "Hg-198", 2, 1],
+    [1087.6842, 0.0007, 0.001591, 0.000021, "g", "Hg-198", 2, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [11.4949, null, 0.01203, 0.00022, "XL", "Hg", null, null, null],
+    [68.895, null, 0.00807, 0.00015, "XKa2", "Hg", null, null, null],
+    [70.82, null, 0.01369, 0.00024, "XKa1", "Hg", null, null, null],
+    [80.2797, null, 0.00465, 0.00011, "XK'b1", "Hg", null, null, null],
+    [82.7463, null, 0.00136, 0.00004, "XK'b2", "Hg", null, null, null]
+   ]
+  }
+ }
+}

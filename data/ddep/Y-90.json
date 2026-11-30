@@ -1,0 +1,43 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Y-90",
+  "Z": 39,
+  "A": 90,
+  "level_keV": 0,
+  "half_life_s": 2.3055E+5,
+  "half_life_unc_s": 1.1E+2,
+  "name_in_source": "Y-90"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB - 2015",
+  "evaluation_date": "2015",
+  "url": "https://www.lnhb.fr/nuclides/Y-90.lara.txt",
+  "raw": "raw/ddep/Y-90.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Zr-90"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [2186.254, 0.010, 1.4E-8, 3E-9, "g", "Zr-90", 2, 0]
+   ]
+  },
+  "annihilation": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [511, null, 0.0000638, 0.0000010, "g511", "Zr-90", -1, -1]
+   ]
+  }
+ }
+}

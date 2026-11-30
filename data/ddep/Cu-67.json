@@ -1,0 +1,51 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Cu-67",
+  "Z": 29,
+  "A": 67,
+  "level_keV": 0,
+  "half_life_s": 2.2255E+5,
+  "half_life_unc_s": 1.8E+2,
+  "name_in_source": "Cu-67"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB - 2026",
+  "evaluation_date": "2026",
+  "url": "https://www.lnhb.fr/nuclides/Cu-67.lara.txt",
+  "raw": "raw/ddep/Cu-67.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Zn-67"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [91.27, 0.01, 0.0632, 0.0010, "g", "Zn-67", 2, 1],
+    [93.310, 0.009, 0.1476, 0.0023, "g", "Zn-67", 1, 0],
+    [184.579, 0.010, 0.442, 0.006, "g", "Zn-67", 2, 0],
+    [208.943, 0.010, 0.001068, 0.000024, "g", "Zn-67", 3, 2],
+    [300.212, 0.010, 0.00729, 0.00013, "g", "Zn-67", 3, 1],
+    [393.521, 0.010, 0.001985, 0.000048, "g", "Zn-67", 3, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [1.03485, null, 0.00183, 0.00004, "XL", "Zn", null, null, null],
+    [8.61587, null, 0.0177, 0.0004, "XKa2", "Zn", null, null, null],
+    [8.63896, null, 0.0344, 0.0008, "XKa1", "Zn", null, null, null],
+    [9.611, null, 0.00737, 0.00018, "XK'b1", "Zn", null, null, null]
+   ]
+  }
+ }
+}

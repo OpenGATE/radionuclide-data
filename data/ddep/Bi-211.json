@@ -1,0 +1,60 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Bi-211",
+  "Z": 83,
+  "A": 211,
+  "level_keV": 0,
+  "half_life_s": 129.0,
+  "half_life_unc_s": 1.2,
+  "name_in_source": "Bi-211"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, IFIN-HH - 2009",
+  "evaluation_date": "2009",
+  "url": "https://www.lnhb.fr/nuclides/Bi-211.lara.txt",
+  "raw": "raw/ddep/Bi-211.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 0.00276,
+   "fraction_unc": null,
+   "daughter": "Po-211"
+  },
+  {
+   "mode": "A",
+   "fraction": 0.99724,
+   "fraction_unc": null,
+   "daughter": "Tl-207"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [351.03, 0.04, 0.1300, 0.0019, "g", "Tl-207", 1, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [11.84465, null, 0.00929, 0.00019, "XL", "Tl", null, null, null],
+    [70.8325, null, 0.00726, 0.00016, "XKa2", "Tl", null, null, null],
+    [72.8725, null, 0.01225, 0.00027, "XKa1", "Tl", null, null, null],
+    [82.6033, null, 0.00417, 0.00011, "XK'b1", "Tl", null, null, null],
+    [85.1387, null, 0.00124, 0.00004, "XK'b2", "Tl", null, null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [6278.5, 0.9, 0.1616, 0.0023, "a", "Bi-211", 0, 1],
+    [6622.4, 0.6, 0.8356, 0.0023, "a", "Bi-211", 0, 0]
+   ]
+  }
+ }
+}

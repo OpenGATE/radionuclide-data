@@ -1,0 +1,59 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Y-88",
+  "Z": 39,
+  "A": 88,
+  "level_keV": 0,
+  "half_life_s": 9.2128E+6,
+  "half_life_unc_s": 4.3E+3,
+  "name_in_source": "Y-88"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, KRI - 2015",
+  "evaluation_date": "2015",
+  "url": "https://www.lnhb.fr/nuclides/Y-88.lara.txt",
+  "raw": "raw/ddep/Y-88.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Sr-88"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [484.352, 0.023, 0.000009, 0.000009, "g", "Sr-88", 3, 2],
+    [850.643, 0.021, 0.00048, 0.00018, "g", "Sr-88", 4, 2],
+    [898.042, 0.011, 0.937, 0.003, "g", "Sr-88", 2, 1],
+    [1382.387, 0.023, 0.00016, 0.00003, "g", "Sr-88", 3, 1],
+    [1836.070, 0.008, 0.99346, 0.00025, "g", "Sr-88", 1, 0],
+    [2734.092, 0.008, 0.00608, 0.00025, "g", "Sr-88", 2, 0],
+    [3218.426, 0.022, 0.000071, 0.000020, "g", "Sr-88", 3, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [1.8902, null, 0.0276, 0.0005, "XL", "Sr", null, null, null],
+    [14.098, null, 0.1755, 0.0016, "XKa2", "Sr", null, null, null],
+    [14.1652, null, 0.3371, 0.0026, "XKa1", "Sr", null, null, null],
+    [15.8767, null, 0.0832, 0.0010, "XK'b1", "Sr", null, null, null],
+    [16.0943, null, 0.0108, 0.0004, "XK'b2", "Sr", null, null, null]
+   ]
+  },
+  "annihilation": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [511, null, 0.0046, 0.0003, "g511", "Sr-88", -1, -1]
+   ]
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Bi-213",
+  "Z": 83,
+  "A": 213,
+  "level_keV": 0,
+  "half_life_s": 2735.4,
+  "half_life_unc_s": 3.6,
+  "name_in_source": "Bi-213"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CNDC - 2011",
+  "evaluation_date": "2011",
+  "url": "https://www.lnhb.fr/nuclides/Bi-213.lara.txt",
+  "raw": "raw/ddep/Bi-213.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 0.9791,
+   "fraction_unc": null,
+   "daughter": "Po-213"
+  },
+  {
+   "mode": "A",
+   "fraction": 0.02,
+   "fraction_unc": null,
+   "daughter": "Tl-209"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [147.70, 0.04, 0.000128, 0.000008, "g", "Po-213", 2, 1],
+    [292.796, 0.008, 0.00421, 0.00007, "g", "Po-213", 1, 0],
+    [323.70, 0.02, 0.001584, 0.000024, "g", "Tl-209", 1, 0],
+    [402.8, 0.3, 0.0000010, 4E-7, "g", "Po-213", 5, 3],
+    [440.44, 0.01, 0.261, 0.003, "g", "Po-213", 2, 0],
+    [574.9, 0.3, 0.0000068, 0.0000016, "g", "Po-213", 4, 1],
+    [600.9, 0.2, 0.000026, 0.000019, "g", "Po-213", 3, 0],
+    [604.93, 0.17, 0.000014, 0.000005, "g", "Po-213", 6, 2],
+    [659.75, 0.02, 0.00043, 0.00006, "g", "Po-213", 7, 2],
+    [710.82, 0.03, 0.000112, 0.000006, "g", "Po-213", 5, 1],
+    [807.37, 0.01, 0.00287, 0.00014, "g", "Po-213", 7, 1],
+    [826.55, 0.04, 0.000065, 0.000004, "g", "Po-213", 8, 1],
+    [867.96, 0.02, 0.000122, 0.000006, "g", "Po-213", 4, 0],
+    [886.66, 0.14, 0.0000102, 0.0000019, "g", "Po-213", 9, 2],
+    [1003.58, 0.02, 0.000535, 0.000022, "g", "Po-213", 5, 0],
+    [1045.67, 0.08, 0.00019, 0.00004, "g", "Po-213", 6, 0],
+    [1100.16, 0.01, 0.00265, 0.00006, "g", "Po-213", 7, 0],
+    [1119.42, 0.08, 0.000543, 0.000020, "g", "Po-213", 8, 0],
+    [1328.2, 0.3, 0.0000039, 0.0000013, "g", "Po-213", 9, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [11.84465, null, 0.000083, 0.000005, "XL", "Tl", null, null, null],
+    [12.93525, null, 0.0154, 0.0004, "XL", "Po", null, null, null],
+    [70.8325, null, 0.000060, 0.000007, "XKa2", "Tl", null, null, null],
+    [72.8725, null, 0.000101, 0.000011, "XKa1", "Tl", null, null, null],
+    [76.864, null, 0.01103, 0.00029, "XKa2", "Po", null, null, null],
+    [79.293, null, 0.0184, 0.0005, "XKa1", "Po", null, null, null],
+    [82.6033, null, 0.000034, 0.000004, "XK'b1", "Tl", null, null, null],
+    [85.1387, null, 0.0000102, 0.0000011, "XK'b2", "Tl", null, null, null],
+    [89.8087, null, 0.00633, 0.00019, "XK'b1", "Po", null, null, null],
+    [92.6213, null, 0.00197, 0.00007, "XK'b2", "Po", null, null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [5549, 10, 0.00186, 0.00005, "a", "Bi-213", 0, 1],
+    [5869, 10, 0.0190, 0.0004, "a", "Bi-213", 0, 0]
+   ]
+  }
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "At-217",
+  "Z": 85,
+  "A": 217,
+  "level_keV": 0,
+  "half_life_s": 0.03230,
+  "half_life_unc_s": 0.00040,
+  "name_in_source": "At-217"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CNDC - 2009",
+  "evaluation_date": "2009",
+  "url": "https://www.lnhb.fr/nuclides/At-217.lara.txt",
+  "raw": "raw/ddep/At-217.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 0.000067,
+   "fraction_unc": null,
+   "daughter": "Rn-217"
+  },
+  {
+   "mode": "A",
+   "fraction": 0.999933,
+   "fraction_unc": null,
+   "daughter": "Bi-213"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [257.88, 0.04, 0.000287, 0.000007, "g", "Bi-213", 1, 0],
+    [335.33, 0.10, 0.000062, 0.000003, "g", "Bi-213", 2, 1],
+    [455, null, 0.00002, null, "g", "Bi-213", 4, 2],
+    [593.1, 0.1, 0.000115, 0.000005, "g", "Bi-213", 2, 0],
+    [758.9, 0.1, 0.000049, 0.000004, "g", "Bi-213", 3, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [12.5645, null, 0.0000497, 0.0000023, "XL", "Bi", null, null, null],
+    [74.8157, null, 0.0000351, 0.0000020, "XKa2", "Bi", null, null, null],
+    [77.1088, null, 0.000059, 0.000004, "XKa1", "Bi", null, null, null],
+    [87.347, null, 0.0000201, 0.0000011, "XK'b1", "Bi", null, null, null],
+    [90.0757, null, 0.0000062, 4E-7, "XK'b2", "Bi", null, null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [6037, 3, 0.00002, null, "a", "At-217", 0, 4],
+    [6322.0, 1.6, 0.000049, 0.000004, "a", "At-217", 0, 3],
+    [6484.7, 1.6, 0.000167, 0.000008, "a", "At-217", 0, 2],
+    [6813.8, 1.6, 0.000384, 0.000015, "a", "At-217", 0, 1],
+    [7066.9, 1.6, 0.99932, 0.00003, "a", "At-217", 0, 0]
+   ]
+  }
+ }
+}

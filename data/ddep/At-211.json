@@ -1,0 +1,73 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "At-211",
+  "Z": 85,
+  "A": 211,
+  "level_keV": 0,
+  "half_life_s": 25978,
+  "half_life_unc_s": 25,
+  "name_in_source": "At-211"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, Surrey Univ. - 2010",
+  "evaluation_date": "2010",
+  "url": "https://www.lnhb.fr/nuclides/At-211.lara.txt",
+  "raw": "raw/ddep/At-211.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 0.5822,
+   "fraction_unc": null,
+   "daughter": "Po-211"
+  },
+  {
+   "mode": "A",
+   "fraction": 0.4178,
+   "fraction_unc": null,
+   "daughter": "Bi-207"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [149.72, 0.10, 5E-7, null, "g", "Bi-207", 3, 2],
+    [222.69, 0.10, 4E-7, null, "g", "Bi-207", 3, 1],
+    [669.77, 0.07, 0.000038, 0.000003, "g", "Bi-207", 1, 0],
+    [687.2, 0.7, 0.00245, 0.00012, "g", "Po-211", 1, 0],
+    [742.74, 0.07, 0.0000125, 0.0000019, "g", "Bi-207", 2, 0],
+    [892.46, 0.07, 0.0000014, null, "g", "Bi-207", 3, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [12.5645, null, 0.00000136, 1.4E-7, "XL", "Bi", null, null, null],
+    [12.9355, null, 0.186, 0.008, "XL", "Po", null, null, null],
+    [74.8157, null, 9.8E-7, 1.5E-7, "XKa2", "Bi", null, null, null],
+    [76.864, null, 0.1266, 0.0009, "XKa2", "Po", null, null, null],
+    [77.1088, null, 0.00000164, 2.5E-7, "XKa1", "Bi", null, null, null],
+    [79.293, null, 0.2108, 0.0012, "XKa1", "Po", null, null, null],
+    [87.347, null, 5.6E-7, 9E-8, "XK'b1", "Bi", null, null, null],
+    [89.8087, null, 0.0726, 0.0012, "XK'b1", "Po", null, null, null],
+    [90.0757, null, 1.7E-7, 3E-8, "XK'b2", "Bi", null, null, null],
+    [92.6213, null, 0.0226, 0.0005, "XK'b2", "Po", null, null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [4895.4, 1.3, 4E-7, null, "a", "At-211", 0, 5],
+    [4993.4, 1.3, 0.000004, null, "a", "At-211", 0, 3],
+    [5140.3, 1.3, 0.000011, 0.000002, "a", "At-211", 0, 2],
+    [5211.9, 1.3, 0.000039, 0.000003, "a", "At-211", 0, 1],
+    [5869.0, 1.3, 0.4178, 0.0008, "a", "At-211", 0, 0]
+   ]
+  }
+ }
+}

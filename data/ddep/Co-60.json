@@ -1,0 +1,51 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Co-60",
+  "Z": 27,
+  "A": 60,
+  "level_keV": 0,
+  "half_life_s": 1.66340E+8,
+  "half_life_unc_s": 2.5E+4,
+  "name_in_source": "Co-60"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, INEEL - 2006",
+  "evaluation_date": "2006",
+  "url": "https://www.lnhb.fr/nuclides/Co-60.lara.txt",
+  "raw": "raw/ddep/Co-60.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Ni-60"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [347.14, 0.07, 0.000075, 0.000004, "g", "Ni-60", 3, 2],
+    [826.10, 0.03, 0.000076, 0.000008, "g", "Ni-60", 2, 1],
+    [1173.228, 0.003, 0.9985, 0.0003, "g", "Ni-60", 3, 1],
+    [1332.492, 0.004, 0.999826, 0.000006, "g", "Ni-60", 1, 0],
+    [2158.57, 0.03, 0.000012, 0.000002, "g", "Ni-60", 2, 0],
+    [2505.692, 0.005, 2.0E-8, 4E-9, "g", "Ni-60", 3, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [0.84, null, 0.000002, null, "XL", "Ni", null, null, null],
+    [7.46097, null, 0.0000334, 0.0000012, "XKa2", "Ni", null, null, null],
+    [7.47824, null, 0.000065, 0.000003, "XKa1", "Ni", null, null, null],
+    [8.2967, null, 0.0000136, 5E-7, "XK'b1", "Ni", null, null, null]
+   ]
+  }
+ }
+}

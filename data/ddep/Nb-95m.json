@@ -1,0 +1,62 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Nb-95m",
+  "Z": 41,
+  "A": 95,
+  "level_keV": 235.69,
+  "half_life_s": 3.118E+5,
+  "half_life_unc_s": 2.9E+3,
+  "name_in_source": "Nb-95m"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CNDC - 2026",
+  "evaluation_date": "2026",
+  "url": "https://www.lnhb.fr/nuclides/Nb-95m.lara.txt",
+  "raw": "raw/ddep/Nb-95m.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 0.966,
+   "fraction_unc": null,
+   "daughter": "Nb-95"
+  },
+  {
+   "mode": "B-",
+   "fraction": 0.034,
+   "fraction_unc": null,
+   "daughter": "Mo-95"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [204.1161, 0.0017, 0.0236, 0.0007, "g", "Mo-95", 1, 0],
+    [235.69, 0.02, 0.251, 0.005, "g", "Nb-95", 1, 0],
+    [786.1922, 0.0027, 0.00016, 0.00002, "g", "Mo-95", 2, 0],
+    [820.622, 0.007, 0.0000038, 0.0000020, "g", "Mo-95", 3, 0],
+    [835.146, 0.006, 2.5E-7, null, "g", "Mo-95", 4, 1]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [2.2843, null, 0.0251, 0.0013, "XL", "Nb", null, null, null],
+    [2.42445, null, 0.0000474, 0.0000018, "XL", "Mo", null, null, null],
+    [16.5213, null, 0.127, 0.012, "XKa2", "Nb", null, null, null],
+    [16.6152, null, 0.243, 0.022, "XKa1", "Nb", null, null, null],
+    [17.3745, null, 0.000233, 0.000014, "XKa2", "Mo", null, null, null],
+    [17.47954, null, 0.000445, 0.000027, "XKa1", "Mo", null, null, null],
+    [18.6697, null, 0.063, 0.006, "XK'b1", "Nb", null, null, null],
+    [18.967, null, 0.0094, 0.0009, "XK'b2", "Nb", null, null, null],
+    [19.6576, null, 0.000117, 0.000007, "XK'b1", "Mo", null, null, null],
+    [19.9817, null, 0.0000180, 0.0000013, "XK'b2", "Mo", null, null, null]
+   ]
+  }
+ }
+}

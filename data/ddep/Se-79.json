@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Se-79",
+  "Z": 34,
+  "A": 79,
+  "level_keV": 0,
+  "half_life_s": 1.054E+13,
+  "half_life_unc_s": 2.5E+11,
+  "name_in_source": "Se-79"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB - 2026",
+  "evaluation_date": "2026",
+  "url": "https://www.lnhb.fr/nuclides/Se-79.lara.txt",
+  "raw": "raw/ddep/Se-79.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Br-79"
+  }
+ ],
+ "emissions": {
+
+ }
+}

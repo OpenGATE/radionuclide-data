@@ -1,0 +1,47 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ce-139",
+  "Z": 58,
+  "A": 139,
+  "level_keV": 0,
+  "half_life_s": 1.18922E+7,
+  "half_life_unc_s": 1.7E+3,
+  "name_in_source": "Ce-139"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB, INEEL - 2008",
+  "evaluation_date": "2008",
+  "url": "https://www.lnhb.fr/nuclides/Ce-139.lara.txt",
+  "raw": "raw/ddep/Ce-139.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "La-139"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [165.8575, 0.0011, 0.7990, 0.0004, "g", "La-139", 1, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [5.0945, null, 0.1219, 0.0018, "XL", "La", null, null, null],
+    [33.0344, null, 0.2280, 0.0024, "XKa2", "La", null, null, null],
+    [33.4421, null, 0.419, 0.004, "XKa1", "La", null, null, null],
+    [37.8687, null, 0.1247, 0.0018, "XK'b1", "La", null, null, null],
+    [38.8228, null, 0.0316, 0.0008, "XK'b2", "La", null, null, null]
+   ]
+  }
+ }
+}

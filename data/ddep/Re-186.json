@@ -1,0 +1,66 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Re-186",
+  "Z": 75,
+  "A": 186,
+  "level_keV": 0,
+  "half_life_s": 3.2129E+5,
+  "half_life_unc_s": 1.5E+2,
+  "name_in_source": "Re-186"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, PTB - 2004",
+  "evaluation_date": "2004",
+  "url": "https://www.lnhb.fr/nuclides/Re-186.lara.txt",
+  "raw": "raw/ddep/Re-186.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 0.0753,
+   "fraction_unc": null,
+   "daughter": "W-186"
+  },
+  {
+   "mode": "B-",
+   "fraction": 0.9247,
+   "fraction_unc": null,
+   "daughter": "Os-186"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [122.33, 0.10, 0.00603, 0.00006, "g", "W-186", 1, 0],
+    [137.157, 0.008, 0.0942, 0.0006, "g", "Os-186", 1, 0],
+    [143.00, 0.04, 7.4E-9, 2.5E-9, "g", "Os-186", 4, 3],
+    [296.93, 0.03, 5.3E-7, 1.5E-7, "g", "Os-186", 2, 1],
+    [333.39, 0.04, 6.2E-7, 1.5E-7, "g", "Os-186", 3, 2],
+    [476.39, 0.04, 1.5E-8, 5E-9, "g", "Os-186", 4, 2],
+    [630.32, 0.03, 0.000293, 0.000006, "g", "Os-186", 3, 1],
+    [767.478, 0.030, 0.000327, 0.000006, "g", "Os-186", 3, 0],
+    [773.32, 0.03, 2.2E-7, 7E-8, "g", "Os-186", 4, 1]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [9.5321, null, 0.0200, 0.0004, "XL", "W", null, null, null],
+    [10.16085, null, 0.0299, 0.0007, "XL", "Os", null, null, null],
+    [57.9823, null, 0.01736, 0.00030, "XKa2", "W", null, null, null],
+    [59.3189, null, 0.0302, 0.0005, "XKa1", "W", null, null, null],
+    [61.4873, null, 0.0113, 0.0004, "XKa2", "Os", null, null, null],
+    [63.0011, null, 0.0194, 0.0006, "XKa1", "Os", null, null, null],
+    [67.287, null, 0.01000, 0.00023, "XK'b1", "W", null, null, null],
+    [69.2707, null, 0.00274, 0.00008, "XK'b2", "W", null, null, null],
+    [71.449, null, 0.00650, 0.00023, "XK'b1", "Os", null, null, null],
+    [73.5843, null, 0.00182, 0.00008, "XK'b2", "Os", null, null, null]
+   ]
+  }
+ }
+}

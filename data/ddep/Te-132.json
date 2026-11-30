@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Te-132",
+  "Z": 52,
+  "A": 132,
+  "level_keV": 0,
+  "half_life_s": 2.791E+5,
+  "half_life_unc_s": 1.1E+3,
+  "name_in_source": "Te-132"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, IAEA - 2009",
+  "evaluation_date": "2009",
+  "url": "https://www.lnhb.fr/nuclides/Te-132.lara.txt",
+  "raw": "raw/ddep/Te-132.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "I-132"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [49.72, 0.01, 0.151, 0.003, "g", "I-132", 2, 0],
+    [111.81, 0.08, 0.0185, 0.0018, "g", "I-132", 4, 2],
+    [116.34, 0.13, 0.0197, 0.0007, "g", "I-132", 5, 4],
+    [228.327, 0.003, 0.8812, 0.0013, "g", "I-132", 5, 2]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [4.275, null, 0.079, 0.004, "XL", "I", null, null, null],
+    [28.3175, null, 0.206, 0.005, "XKa2", "I", null, null, null],
+    [28.6123, null, 0.382, 0.009, "XKa1", "I", null, null, null],
+    [32.3596, null, 0.110, 0.003, "XK'b1", "I", null, null, null],
+    [33.1093, null, 0.0249, 0.0009, "XK'b2", "I", null, null, null]
+   ]
+  }
+ }
+}

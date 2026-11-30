@@ -1,0 +1,54 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Zn-65",
+  "Z": 30,
+  "A": 65,
+  "level_keV": 0,
+  "half_life_s": 2.1082E+7,
+  "half_life_unc_s": 8E+3,
+  "name_in_source": "Zn-65"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB, INEEL - 2005",
+  "evaluation_date": "2005",
+  "url": "https://www.lnhb.fr/nuclides/Zn-65.lara.txt",
+  "raw": "raw/ddep/Zn-65.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Cu-65"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [344.95, 0.20, 0.0000254, 0.0000018, "g", "Cu-65", 2, 1],
+    [770.64, 0.09, 0.0000269, 0.0000022, "g", "Cu-65", 1, 0],
+    [1115.539, 0.002, 0.5022, 0.0011, "g", "Cu-65", 2, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [0.9165, null, 0.01305, 0.00021, "XL", "Cu", null, null, null],
+    [8.02792, null, 0.1176, 0.0013, "XKa2", "Cu", null, null, null],
+    [8.04787, null, 0.2291, 0.0022, "XKa1", "Cu", null, null, null],
+    [8.9412, null, 0.0482, 0.0007, "XK'b1", "Cu", null, null, null]
+   ]
+  },
+  "annihilation": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [511, null, 0.02842, 0.00013, "g511", "Cu-65", -1, -1]
+   ]
+  }
+ }
+}

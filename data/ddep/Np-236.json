@@ -1,0 +1,75 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Np-236",
+  "Z": 93,
+  "A": 236,
+  "level_keV": 0,
+  "half_life_s": 4.89E+12,
+  "half_life_unc_s": 2.5E+11,
+  "name_in_source": "Np-236"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, KRI - 2009",
+  "evaluation_date": "2009",
+  "url": "https://www.lnhb.fr/nuclides/Np-236.lara.txt",
+  "raw": "raw/ddep/Np-236.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 0.878,
+   "fraction_unc": null,
+   "daughter": "U-236"
+  },
+  {
+   "mode": "B-",
+   "fraction": 0.12,
+   "fraction_unc": null,
+   "daughter": "Pu-236"
+  },
+  {
+   "mode": "A",
+   "fraction": 0.002,
+   "fraction_unc": null,
+   "daughter": "Pa-232"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [44.63, 0.10, 0.000161, 0.000009, "g", "Pu-236", 1, 0],
+    [45.244, 0.002, 0.00149, 0.00003, "g", "U-236", 1, 0],
+    [56.6, 0.5, 0.000004, null, "g", "U-236", 5, 4],
+    [102.82, 0.02, 0.0081, 0.0006, "g", "Pu-236", 2, 1],
+    [104.1, 1.0, 0.00008, null, "g", "U-236", 6, 5],
+    [104.234, 0.006, 0.0732, 0.0013, "g", "U-236", 2, 1],
+    [158.35, 0.03, 0.038, 0.004, "g", "Pu-236", 3, 2],
+    [160.307, 0.003, 0.318, 0.015, "g", "U-236", 3, 2],
+    [538.1, 0.1, 0.000007, null, "g", "U-236", 4, 2],
+    [594.5, 0.3, 0.00008, null, "g", "U-236", 5, 2],
+    [642.34, 0.05, 0.00059, null, "g", "U-236", 4, 1],
+    [687.60, 0.05, 0.00016, null, "g", "U-236", 4, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [16.1665, null, 1.175, 0.030, "XL", "U", null, null, null],
+    [17.0543, null, 0.121, 0.004, "XL", "Pu", null, null, null],
+    [94.666, null, 0.202, 0.003, "XKa2", "U", null, null, null],
+    [98.44, null, 0.324, 0.005, "XKa1", "U", null, null, null],
+    [99.525, null, 0.00212, 0.00023, "XKa2", "Pu", null, null, null],
+    [103.734, null, 0.0033, 0.0004, "XKa1", "Pu", null, null, null],
+    [111.2277, null, 0.1169, 0.0025, "XK'b1", "U", null, null, null],
+    [114.932, null, 0.0400, 0.0011, "XK'b2", "U", null, null, null],
+    [117.13, null, 0.00123, 0.00014, "XK'b1", "Pu", null, null, null],
+    [121.0173, null, 0.00043, 0.00005, "XK'b2", "Pu", null, null, null]
+   ]
+  }
+ }
+}

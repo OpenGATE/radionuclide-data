@@ -1,0 +1,52 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Cm-246",
+  "Z": 96,
+  "A": 246,
+  "level_keV": 0,
+  "half_life_s": 1.490E+11,
+  "half_life_unc_s": 9E+8,
+  "name_in_source": "Cm-246"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, ANL - 2006",
+  "evaluation_date": "2006",
+  "url": "https://www.lnhb.fr/nuclides/Cm-246.lara.txt",
+  "raw": "raw/ddep/Cm-246.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 0.9997385,
+   "fraction_unc": null,
+   "daughter": "Pu-242"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [44.545, 0.009, 0.000279, 0.000008, "g", "Pu-242", 1, 0],
+    [102.8, 0.1, 0.0000134, 0.0000014, "g", "Pu-242", 2, 1]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [17.0545, null, 0.0795, 0.0024, "XL", "Pu", null, null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [5242.5, 1.0, 0.00020, 0.00002, "a", "Cm-246", 0, 2],
+    [5343.7, 0.9, 0.2081, 0.0022, "a", "Cm-246", 0, 1],
+    [5387.5, 0.9, 0.7917, 0.0022, "a", "Cm-246", 0, 0]
+   ]
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Xe-127",
+  "Z": 54,
+  "A": 127,
+  "level_keV": 0,
+  "half_life_s": 3.1413E+6,
+  "half_life_unc_s": 2.7E+3,
+  "name_in_source": "Xe-127"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB - 2013",
+  "evaluation_date": "2013",
+  "url": "https://www.lnhb.fr/nuclides/Xe-127.lara.txt",
+  "raw": "raw/ddep/Xe-127.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "I-127"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [57.61, 0.02, 0.01272, 0.00035, "g", "I-127", 1, 0],
+    [145.252, 0.010, 0.0423, 0.0007, "g", "I-127", 2, 1],
+    [172.132, 0.010, 0.2553, 0.0038, "g", "I-127", 3, 2],
+    [202.86, 0.01, 0.6845, 0.0045, "g", "I-127", 2, 0],
+    [374.991, 0.012, 0.1726, 0.0027, "g", "I-127", 3, 0],
+    [618.41, 0.14, 0.000141, 0.000009, "g", "I-127", 4, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [4.27215, null, 0.0960, 0.0019, "XL", "I", null, null, null],
+    [28.3175, null, 0.250, 0.004, "XKa2", "I", null, null, null],
+    [28.6123, null, 0.465, 0.008, "XKa1", "I", null, null, null],
+    [32.3596, null, 0.1339, 0.0025, "XK'b1", "I", null, null, null],
+    [33.1093, null, 0.0303, 0.0009, "XK'b2", "I", null, null, null]
+   ]
+  }
+ }
+}

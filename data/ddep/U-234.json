@@ -1,0 +1,65 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "U-234",
+  "Z": 92,
+  "A": 234,
+  "level_keV": 0,
+  "half_life_s": 7.747E+12,
+  "half_life_unc_s": 1.9E+10,
+  "name_in_source": "U-234"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB - 2005",
+  "evaluation_date": "2005",
+  "url": "https://www.lnhb.fr/nuclides/U-234.lara.txt",
+  "raw": "raw/ddep/U-234.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 1,
+   "fraction_unc": null,
+   "daughter": "Th-230"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [53.20, 0.02, 0.001253, 0.000040, "g", "Th-230", 1, 0],
+    [120.90, 0.04, 0.000386, 0.000032, "g", "Th-230", 2, 1],
+    [454.96, 0.05, 2.5E-7, 6E-8, "g", "Th-230", 3, 1],
+    [503.5, 0.1, 9.5E-9, null, "g", "Th-230", 5, 2],
+    [508.16, 0.05, 1.50E-7, 3.9E-8, "g", "Th-230", 3, 0],
+    [581.7, 0.1, 1.2E-7, 5E-8, "g", "Th-230", 4, 1],
+    [624.4, 0.1, 8.2E-9, null, "g", "Th-230", 5, 1],
+    [677.6, 0.1, 1E-8, null, "g", "Th-230", 5, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [15.311, null, 0.102, 0.004, "XL", "Th", null, null, null],
+    [89.954, null, 0.0000269, 0.0000025, "XKa2", "Th", null, null, null],
+    [93.351, null, 0.000044, 0.000004, "XKa1", "Th", null, null, null],
+    [105.554, null, 0.0000155, 0.0000015, "XK'b1", "Th", null, null, null],
+    [108.9687, null, 0.0000052, 5E-7, "XK'b2", "Th", null, null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [4108.6, 0.7, 7E-8, null, "a", "U-234", 0, 5],
+    [4150.6, 0.7, 2.6E-7, null, "a", "U-234", 0, 4],
+    [4275.2, 0.7, 4E-7, 1E-7, "a", "U-234", 0, 3],
+    [4603.5, 0.7, 0.00210, 0.00002, "a", "U-234", 0, 2],
+    [4722.4, 0.7, 0.2842, 0.0002, "a", "U-234", 0, 1],
+    [4774.6, 0.7, 0.7137, 0.0002, "a", "U-234", 0, 0]
+   ]
+  }
+ }
+}

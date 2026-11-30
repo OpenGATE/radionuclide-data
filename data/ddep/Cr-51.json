@@ -1,0 +1,46 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Cr-51",
+  "Z": 24,
+  "A": 51,
+  "level_keV": 0,
+  "half_life_s": 2.39363E+6,
+  "half_life_unc_s": 3.5E+2,
+  "name_in_source": "Cr-51"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, KRI - 2014",
+  "evaluation_date": "2014",
+  "url": "https://www.lnhb.fr/nuclides/Cr-51.lara.txt",
+  "raw": "raw/ddep/Cr-51.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "V-51"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [320.0835, 0.0004, 0.0989, 0.0002, "g", "V-51", 1, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [0.53715, null, 0.0056, 0.0012, "XL", "V", null, null, null],
+    [4.9447, null, 0.0679, 0.0014, "XKa2", "V", null, null, null],
+    [4.95224, null, 0.1336, 0.0027, "XKa1", "V", null, null, null],
+    [5.4452, null, 0.0269, 0.0007, "XK'b1", "V", null, null, null]
+   ]
+  }
+ }
+}

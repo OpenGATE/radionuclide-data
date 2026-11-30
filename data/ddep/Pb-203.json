@@ -1,0 +1,49 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Pb-203",
+  "Z": 82,
+  "A": 203,
+  "level_keV": 0,
+  "half_life_s": 186944,
+  "half_life_unc_s": 36,
+  "name_in_source": "Pb-203"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB - 2006",
+  "evaluation_date": "2006",
+  "url": "https://www.lnhb.fr/nuclides/Pb-203.lara.txt",
+  "raw": "raw/ddep/Pb-203.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Tl-203"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [279.1952, 0.0010, 0.8094, 0.0005, "g", "Tl-203", 1, 0],
+    [401.320, 0.003, 0.0343, 0.0006, "g", "Tl-203", 2, 1],
+    [680.515, 0.003, 0.00754, 0.00018, "g", "Tl-203", 2, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [11.84465, null, 0.332, 0.006, "XL", "Tl", null, null, null],
+    [70.8325, null, 0.2561, 0.0019, "XKa2", "Tl", null, null, null],
+    [72.8725, null, 0.4324, 0.0025, "XKa1", "Tl", null, null, null],
+    [82.6033, null, 0.1470, 0.0024, "XK'b1", "Tl", null, null, null],
+    [85.1387, null, 0.0437, 0.0011, "XK'b2", "Tl", null, null, null]
+   ]
+  }
+ }
+}

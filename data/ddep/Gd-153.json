@@ -1,0 +1,55 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Gd-153",
+  "Z": 64,
+  "A": 153,
+  "level_keV": 0,
+  "half_life_s": 2.077E+7,
+  "half_life_unc_s": 9E+4,
+  "name_in_source": "Gd-153"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, INEEL - 2011",
+  "evaluation_date": "2011",
+  "url": "https://www.lnhb.fr/nuclides/Gd-153.lara.txt",
+  "raw": "raw/ddep/Gd-153.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Eu-153"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [14.06383, 0.00020, 0.00020, 0.00005, "g", "Eu-153", 2, 1],
+    [19.81296, 0.00019, 0.0000014, null, "g", "Eu-153", 3, 1],
+    [69.67300, 0.00013, 0.0242, 0.0007, "g", "Eu-153", 4, 3],
+    [75.42213, 0.00023, 0.00078, 0.00003, "g", "Eu-153", 4, 2],
+    [83.36717, 0.00021, 0.00197, 0.00007, "g", "Eu-153", 1, 0],
+    [89.48595, 0.00022, 0.00069, 0.00005, "g", "Eu-153", 4, 1],
+    [97.43100, 0.00021, 0.290, 0.008, "g", "Eu-153", 2, 0],
+    [103.18012, 0.00017, 0.211, 0.006, "g", "Eu-153", 3, 0],
+    [172.85307, 0.00021, 0.00036, 0.00002, "g", "Eu-153", 4, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [6.48305, null, 0.201, 0.005, "XL", "Eu", null, null, null],
+    [40.9024, null, 0.342, 0.009, "XKa2", "Eu", null, null, null],
+    [41.5427, null, 0.617, 0.016, "XKa1", "Eu", null, null, null],
+    [47.1051, null, 0.194, 0.006, "XK'b1", "Eu", null, null, null],
+    [48.38, null, 0.0501, 0.0017, "XK'b2", "Eu", null, null, null]
+   ]
+  }
+ }
+}

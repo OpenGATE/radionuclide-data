@@ -1,0 +1,56 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Th-234",
+  "Z": 90,
+  "A": 234,
+  "level_keV": 0,
+  "half_life_s": 2.0822E+6,
+  "half_life_unc_s": 2.6E+3,
+  "name_in_source": "Th-234"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, IFIN-HH - 2009",
+  "evaluation_date": "2009",
+  "url": "https://www.lnhb.fr/nuclides/Th-234.lara.txt",
+  "raw": "raw/ddep/Th-234.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Pa-234"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [20.01, 0.02, 0.000051, 0.000021, "g", "Pa-234", 7, 5],
+    [29.50, 0.02, 0.0000123, 0.0000014, "g", "Pa-234", 3, 2],
+    [62.88, 0.02, 0.000164, 0.000028, "g", "Pa-234", 4, 3],
+    [63.30, 0.02, 0.0375, 0.0008, "g", "Pa-234", 5, 3],
+    [73.92, 0.02, 0.000133, 0.000014, "g", "Pa-234", 1, 0],
+    [83.31, 0.05, 0.00061, 0.00005, "g", "Pa-234", 7, 3],
+    [92.38, 0.01, 0.0218, 0.0019, "g", "Pa-234", 4, 2],
+    [92.80, 0.02, 0.0215, 0.0019, "g", "Pa-234", 5, 2],
+    [103.35, 0.10, 0.000032, 0.000010, "g", "Pa-234", 6, 2],
+    [112.81, 0.05, 0.00215, 0.00022, "g", "Pa-234", 7, 2]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [15.7401, null, 0.071, 0.003, "XL", "Pa", null, null, null],
+    [92.288, null, 0.00013, 0.00009, "XKa2", "Pa", null, null, null],
+    [95.869, null, 0.00021, 0.00013, "XKa1", "Pa", null, null, null],
+    [108.363, null, 0.00007, 0.00005, "XK'b1", "Pa", null, null, null],
+    [111.885, null, 0.000025, 0.000016, "XK'b2", "Pa", null, null, null]
+   ]
+  }
+ }
+}

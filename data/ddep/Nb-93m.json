@@ -1,0 +1,47 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Nb-93m",
+  "Z": 41,
+  "A": 93,
+  "level_keV": 30.77,
+  "half_life_s": 5.087E+8,
+  "half_life_unc_s": 4.7E+6,
+  "name_in_source": "Nb-93m"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, KRI - 2013",
+  "evaluation_date": "2013",
+  "url": "https://www.lnhb.fr/nuclides/Nb-93m.lara.txt",
+  "raw": "raw/ddep/Nb-93m.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Nb-93"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [30.77, 0.02, 0.00000591, 9E-8, "g", "Nb-93", 1, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [2.285, null, 0.0288, 0.0006, "XL", "Nb", null, null, null],
+    [16.5213, null, 0.0332, 0.0008, "XKa2", "Nb", null, null, null],
+    [16.6152, null, 0.0634, 0.0015, "XKa1", "Nb", null, null, null],
+    [18.67, null, 0.0164, 0.0004, "XK'b1", "Nb", null, null, null],
+    [18.967, null, 0.00246, 0.00011, "XK'b2", "Nb", null, null, null]
+   ]
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ru-106",
+  "Z": 44,
+  "A": 106,
+  "level_keV": 0,
+  "half_life_s": 3.210E+7,
+  "half_life_unc_s": 1.8E+5,
+  "name_in_source": "Ru-106"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, NPL - 2013",
+  "evaluation_date": "2013",
+  "url": "https://www.lnhb.fr/nuclides/Ru-106.lara.txt",
+  "raw": "raw/ddep/Ru-106.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Rh-106"
+  }
+ ],
+ "emissions": {
+
+ }
+}

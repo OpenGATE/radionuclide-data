@@ -1,0 +1,60 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Pr-142",
+  "Z": 59,
+  "A": 142,
+  "level_keV": 0,
+  "half_life_s": 6.890E+4,
+  "half_life_unc_s": 1.4E+2,
+  "name_in_source": "Pr-142"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, Surrey Univ. & Manipal Univ. - 2017",
+  "evaluation_date": "2017",
+  "url": "https://www.lnhb.fr/nuclides/Pr-142.lara.txt",
+  "raw": "raw/ddep/Pr-142.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 0.000164,
+   "fraction_unc": null,
+   "daughter": "Ce-142"
+  },
+  {
+   "mode": "B-",
+   "fraction": 0.999836,
+   "fraction_unc": null,
+   "daughter": "Nd-142"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [508.159, 0.022, 0.00024, 0.00003, "g", "Nd-142", 2, 1],
+    [641.280, 0.009, 0.000022, 0.000008, "g", "Ce-142", 1, 0],
+    [1575.771, 0.010, 0.037, 0.004, "g", "Nd-142", 1, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [5.3155, null, 0.0000179, 9E-7, "XL", "Ce", null, null, null],
+    [5.767, null, 0.0000042, 3E-7, "XL", "Nd", null, null, null],
+    [34.2793, null, 0.000035, 0.000003, "XKa2", "Ce", null, null, null],
+    [34.72, null, 0.000064, 0.000006, "XKa1", "Ce", null, null, null],
+    [36.8478, null, 0.0000076, 9E-7, "XKa2", "Nd", null, null, null],
+    [37.3614, null, 0.0000139, 0.0000015, "XKa1", "Nd", null, null, null],
+    [39.3258, null, 0.0000192, 0.0000016, "XK'b1", "Ce", null, null, null],
+    [40.331, null, 0.0000049, 4E-7, "XK'b2", "Ce", null, null, null],
+    [42.3396, null, 0.0000043, 5E-7, "XK'b1", "Nd", null, null, null],
+    [43.4447, null, 0.00000110, 1.2E-7, "XK'b2", "Nd", null, null, null]
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Co-58",
+  "Z": 27,
+  "A": 58,
+  "level_keV": 0,
+  "half_life_s": 6.1214E+6,
+  "half_life_unc_s": 2.6E+3,
+  "name_in_source": "Co-58"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB - 2013",
+  "evaluation_date": "2013",
+  "url": "https://www.lnhb.fr/nuclides/Co-58.lara.txt",
+  "raw": "raw/ddep/Co-58.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Fe-58"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [810.7602, 0.0020, 0.9944, 0.0002, "g", "Fe-58", 1, 0],
+    [863.958, 0.006, 0.00700, 0.00022, "g", "Fe-58", 2, 1],
+    [1674.705, 0.006, 0.00528, 0.00013, "g", "Fe-58", 2, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [0.7312, null, 0.00609, 0.00018, "XL", "Fe", null, null, null],
+    [6.39091, null, 0.0798, 0.0011, "XKa2", "Fe", null, null, null],
+    [6.40391, null, 0.1563, 0.0019, "XKa1", "Fe", null, null, null],
+    [7.0832, null, 0.0323, 0.0005, "XK'b1", "Fe", null, null, null]
+   ]
+  },
+  "annihilation": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [511, null, 0.2988, 0.0032, "g511", "Fe-58", -1, -1]
+   ]
+  }
+ }
+}

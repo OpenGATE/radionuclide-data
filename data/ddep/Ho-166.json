@@ -1,0 +1,62 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ho-166",
+  "Z": 67,
+  "A": 166,
+  "level_keV": 0,
+  "half_life_s": 9.651E+4,
+  "half_life_unc_s": 7E+1,
+  "name_in_source": "Ho-166"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, NIST - 2024",
+  "evaluation_date": "2024",
+  "url": "https://www.lnhb.fr/nuclides/Ho-166.lara.txt",
+  "raw": "raw/ddep/Ho-166.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Er-166"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [80.5776, 0.0020, 0.06605, 0.00028, "g", "Er-166", 1, 0],
+    [184.4124, 0.0036, 0.0000146, 7E-7, "g", "Er-166", 2, 1],
+    [520.914, 0.007, 0.0000034, 4E-7, "g", "Er-166", 3, 2],
+    [674.125, 0.008, 0.000193, 0.000011, "g", "Er-166", 4, 3],
+    [705.326, 0.006, 0.000134, 0.000030, "g", "Er-166", 3, 1],
+    [785.903, 0.006, 0.0001187, 0.0000024, "g", "Er-166", 3, 0],
+    [1263.406, 0.010, 0.000015, 0.000003, "g", "Er-166", 5, 2],
+    [1379.447, 0.006, 0.00905, 0.00006, "g", "Er-166", 4, 1],
+    [1447.817, 0.010, 0.000013, 0.000004, "g", "Er-166", 5, 1],
+    [1528.394, 0.010, 9E-7, 1E-7, "g", "Er-166", 5, 0],
+    [1581.849, 0.005, 0.001789, 0.000014, "g", "Er-166", 6, 1],
+    [1662.426, 0.005, 0.001164, 0.000008, "g", "Er-166", 6, 0],
+    [1732.61, 0.30, 5E-7, 2E-7, "g", "Er-166", 7, 1],
+    [1749.838, 0.012, 0.0002584, 0.0000027, "g", "Er-166", 8, 1],
+    [1813.19, 0.30, 6E-7, 2E-7, "g", "Er-166", 7, 0],
+    [1830.414, 0.012, 0.0000802, 0.0000012, "g", "Er-166", 8, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [7.78585, null, 0.0788, 0.0013, "XL", "Er", null, null, null],
+    [48.2215, null, 0.0297, 0.0005, "XKa2", "Er", null, null, null],
+    [49.1282, null, 0.0527, 0.0009, "XKa1", "Er", null, null, null],
+    [55.739, null, 0.0171, 0.0004, "XK'b1", "Er", null, null, null],
+    [57.3263, null, 0.00445, 0.00013, "XK'b2", "Er", null, null, null]
+   ]
+  }
+ }
+}

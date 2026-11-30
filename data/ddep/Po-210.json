@@ -1,0 +1,54 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Po-210",
+  "Z": 84,
+  "A": 210,
+  "level_keV": 0,
+  "half_life_s": 1.195571E+7,
+  "half_life_unc_s": 1.5E+2,
+  "name_in_source": "Po-210"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB - 2014",
+  "evaluation_date": "2014",
+  "url": "https://www.lnhb.fr/nuclides/Po-210.lara.txt",
+  "raw": "raw/ddep/Po-210.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 1,
+   "fraction_unc": null,
+   "daughter": "Pb-206"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [803.052, 0.024, 0.0000123, 4E-7, "g", "Pb-206", 1, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [12.2015, null, 3.84E-8, 1.0E-9, "XL", "Pb", null, null, null],
+    [72.805, null, 2.77E-8, 1.1E-9, "XKa2", "Pb", null, null, null],
+    [74.97, null, 4.66E-8, 1.7E-9, "XKa1", "Pb", null, null, null],
+    [84.9527, null, 1.59E-8, 7E-10, "XK'b1", "Pb", null, null, null],
+    [87.5763, null, 4.81E-9, 2.1E-10, "XK'b2", "Pb", null, null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [4516.70, 0.09, 0.0000124, 4E-7, "a", "Po-210", 0, 1],
+    [5304.33, 0.07, 0.9999876, 4E-7, "a", "Po-210", 0, 0]
+   ]
+  }
+ }
+}

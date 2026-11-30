@@ -1,0 +1,77 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Cm-245",
+  "Z": 96,
+  "A": 245,
+  "level_keV": 0,
+  "half_life_s": 2.603E+11,
+  "half_life_unc_s": 2.2E+9,
+  "name_in_source": "Cm-245"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, KRI - 2010",
+  "evaluation_date": "2010",
+  "url": "https://www.lnhb.fr/nuclides/Cm-245.lara.txt",
+  "raw": "raw/ddep/Cm-245.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Pu-241"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [41.972, 0.001, 0.00369, 0.00020, "g", "Pu-241", 1, 0],
+    [53.807, 0.001, 0.00073, 0.00004, "g", "Pu-241", 2, 1],
+    [56.89, 0.03, 0.000359, 0.000021, "g", "Pu-241", 6, 5],
+    [65.535, 0.003, 0.00018, 0.00002, "g", "Pu-241", 3, 2],
+    [69.237, 0.018, 0.00007, 0.00003, "g", "Pu-241", 7, 6],
+    [79.2728, 0.0018, 0.00120, 0.00007, "g", "Pu-241", 5, 2],
+    [95.7795, 0.0012, 0.000109, 0.000023, "g", "Pu-241", 2, 0],
+    [126.09, 0.04, 0.00007, 0.00002, "g", "Pu-241", 7, 5],
+    [133.081, 0.002, 0.0281, 0.0007, "g", "Pu-241", 5, 1],
+    [136.156, 0.009, 0.00113, 0.00004, "g", "Pu-241", 6, 2],
+    [139.858, 0.016, 0.00008, 0.00001, "g", "Pu-241", 7, 3],
+    [161.685, 0.001, 0.00071, 0.00003, "g", "Pu-241", 4, 0],
+    [175.0523, 0.0014, 0.0983, 0.0022, "g", "Pu-241", 5, 0],
+    [189.965, 0.010, 0.00204, 0.00006, "g", "Pu-241", 6, 1],
+    [205.393, 0.016, 0.00009, 0.00001, "g", "Pu-241", 7, 2],
+    [231.935, 0.009, 0.000117, 0.000018, "g", "Pu-241", 6, 0],
+    [388.16, 0.05, 0.00019, 0.00001, "g", "Pu-241", -1, 1]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [17.0545, null, 0.517, 0.010, "XL", "Pu", null, null, null],
+    [99.525, null, 0.190, 0.005, "XKa2", "Pu", null, null, null],
+    [103.734, null, 0.301, 0.007, "XKa1", "Pu", null, null, null],
+    [117.13, null, 0.1106, 0.0030, "XK'b1", "Pu", null, null, null],
+    [121.0173, null, 0.0384, 0.0012, "XK'b2", "Pu", null, null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [5152, 3, 0.00005, null, "a", "Cm-245", 0, 8],
+    [5234.4, 1.2, 0.0032, null, "a", "Cm-245", 0, 7],
+    [5303.6, 1.2, 0.050, 0.001, "a", "Cm-245", 0, 6],
+    [5361.8, 1.2, 0.932, 0.005, "a", "Cm-245", 0, 5],
+    [5371.4, 0.5, 0.000210, 0.000009, "a", "Cm-245", 0, 4],
+    [5371.7, 0.5, 0.0039, 0.0022, "a", "Cm-245", 0, 3],
+    [5436.1, 0.5, 0.0004, null, "a", "Cm-245", 0, 2],
+    [5488.5, 0.5, 0.0083, null, "a", "Cm-245", 0, 1],
+    [5530.4, 0.4, 0.0058, null, "a", "Cm-245", 0, 0]
+   ]
+  }
+ }
+}

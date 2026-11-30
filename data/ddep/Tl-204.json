@@ -1,0 +1,51 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Tl-204",
+  "Z": 81,
+  "A": 204,
+  "level_keV": 0,
+  "half_life_s": 1.1954E+8,
+  "half_life_unc_s": 4.7E+5,
+  "name_in_source": "Tl-204"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB - 2003",
+  "evaluation_date": "2003",
+  "url": "https://www.lnhb.fr/nuclides/Tl-204.lara.txt",
+  "raw": "raw/ddep/Tl-204.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 0.0292,
+   "fraction_unc": null,
+   "daughter": "Hg-204"
+  },
+  {
+   "mode": "B-",
+   "fraction": 0.9708,
+   "fraction_unc": null,
+   "daughter": "Pb-204"
+  }
+ ],
+ "emissions": {
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [11.784, null, 0.00787, 0.00020, "XL", "Hg", null, null, null],
+    [68.895, null, 0.00474, 0.00020, "XKa2", "Hg", null, null, null],
+    [70.82, null, 0.00812, 0.00034, "XKa1", "Hg", null, null, null],
+    [72.8049, null, 0.000044, 0.000003, "XKa2", "Pb", null, null, null],
+    [74.97, null, 0.000061, 0.000003, "XKa1", "Pb", null, null, null],
+    [80.2797, null, 0.00273, 0.00010, "XK'b1", "Hg", null, null, null],
+    [82.7463, null, 0.00081, 0.00003, "XK'b2", "Hg", null, null, null],
+    [84.9527, null, 0.000027, 0.000002, "XK'b1", "Pb", null, null, null],
+    [87.5763, null, 0.0000073, 2E-7, "XK'b2", "Pb", null, null, null]
+   ]
+  }
+ }
+}

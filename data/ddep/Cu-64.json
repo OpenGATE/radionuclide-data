@@ -1,0 +1,58 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Cu-64",
+  "Z": 29,
+  "A": 64,
+  "level_keV": 0,
+  "half_life_s": 45721,
+  "half_life_unc_s": 7,
+  "name_in_source": "Cu-64"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB, INEEL - 2011",
+  "evaluation_date": "2011",
+  "url": "https://www.lnhb.fr/nuclides/Cu-64.lara.txt",
+  "raw": "raw/ddep/Cu-64.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 0.6152,
+   "fraction_unc": null,
+   "daughter": "Ni-64"
+  },
+  {
+   "mode": "B-",
+   "fraction": 0.3848,
+   "fraction_unc": null,
+   "daughter": "Zn-64"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [1345.77, 0.06, 0.004748, 0.000034, "g", "Ni-64", 1, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [0.8764, null, 0.00493, 0.00010, "XL", "Ni", null, null, null],
+    [7.46093, null, 0.0490, 0.0006, "XKa2", "Ni", null, null, null],
+    [7.47819, null, 0.0956, 0.0011, "XKa1", "Ni", null, null, null],
+    [8.2967, null, 0.0199, 0.0003, "XK'b1", "Ni", null, null, null]
+   ]
+  },
+  "annihilation": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [511, null, 0.3504, 0.0030, "g511", "Ni-64", -1, -1]
+   ]
+  }
+ }
+}

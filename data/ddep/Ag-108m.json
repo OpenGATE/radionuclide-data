@@ -1,0 +1,60 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ag-108m",
+  "Z": 47,
+  "A": 108,
+  "level_keV": 109.466,
+  "half_life_s": 1.382E+10,
+  "half_life_unc_s": 2.8E+8,
+  "name_in_source": "Ag-108m"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB - 2005",
+  "evaluation_date": "2005",
+  "url": "https://www.lnhb.fr/nuclides/Ag-108m.lara.txt",
+  "raw": "raw/ddep/Ag-108m.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 0.909,
+   "fraction_unc": null,
+   "daughter": "Pd-108"
+  },
+  {
+   "mode": "IT",
+   "fraction": 0.091,
+   "fraction_unc": null,
+   "daughter": "Ag-108"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [30.309, 0.008, 2.15E-7, 1.8E-8, "g", "Ag-108", 2, 1],
+    [79.131, 0.003, 0.069, 0.005, "g", "Ag-108", 1, 0],
+    [433.938, 0.005, 0.901, 0.006, "g", "Pd-108", 1, 0],
+    [614.276, 0.004, 0.905, 0.016, "g", "Pd-108", 2, 1],
+    [722.907, 0.010, 0.908, 0.016, "g", "Pd-108", 3, 2]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [21.0203, null, 0.1838, 0.0018, "XKa2", "Pd", null, null, null],
+    [21.1774, null, 0.3472, 0.0030, "XKa1", "Pd", null, null, null],
+    [21.9906, null, 0.0049, 0.0004, "XKa2", "Ag", null, null, null],
+    [22.16317, null, 0.0093, 0.0007, "XKa1", "Ag", null, null, null],
+    [23.8745, null, 0.0953, 0.0012, "XK'b1", "Pd", null, null, null],
+    [24.3217, null, 0.0162, 0.0006, "XK'b2", "Pd", null, null, null],
+    [25.0002, null, 0.00256, 0.00019, "XK'b1", "Ag", null, null, null],
+    [25.4843, null, 0.00045, 0.00004, "XK'b2", "Ag", null, null, null]
+   ]
+  }
+ }
+}

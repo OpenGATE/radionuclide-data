@@ -1,0 +1,55 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Te-127",
+  "Z": 52,
+  "A": 127,
+  "level_keV": 0,
+  "half_life_s": 3.366E+4,
+  "half_life_unc_s": 3.6E+2,
+  "name_in_source": "Te-127"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, Surrey Univ. & Manipal Univ. - 2012",
+  "evaluation_date": "2012",
+  "url": "https://www.lnhb.fr/nuclides/Te-127.lara.txt",
+  "raw": "raw/ddep/Te-127.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "I-127"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [57.608, 0.011, 0.000306, 0.000006, "g", "I-127", 1, 0],
+    [145.252, 0.014, 0.000040, 0.000006, "g", "I-127", 2, 1],
+    [172.132, 0.012, 0.000003, 0.000002, "g", "I-127", 3, 2],
+    [202.860, 0.008, 0.00056, 0.00002, "g", "I-127", 2, 0],
+    [215.13, 0.06, 0.00039, 0.00002, "g", "I-127", 4, 2],
+    [360.38, 0.06, 0.00136, 0.00002, "g", "I-127", 4, 1],
+    [374.991, 0.009, 0.000003, 0.000002, "g", "I-127", 3, 0],
+    [417.99, 0.06, 0.00997, 0.00011, "g", "I-127", 4, 0],
+    [618.31, 0.13, 0.0000013, 2E-7, "g", "I-127", 5, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [4.2725, null, 0.000119, 0.000006, "XL", "I", null, null, null],
+    [28.3175, null, 0.000309, 0.000007, "XKa2", "I", null, null, null],
+    [28.6123, null, 0.000574, 0.000012, "XKa1", "I", null, null, null],
+    [32.4059, null, 0.000165, 0.000004, "XK'b1", "I", null, null, null],
+    [33.1093, null, 0.0000374, 0.0000012, "XK'b2", "I", null, null, null]
+   ]
+  }
+ }
+}

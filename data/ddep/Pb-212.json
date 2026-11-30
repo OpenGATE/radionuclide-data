@@ -1,0 +1,51 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Pb-212",
+  "Z": 82,
+  "A": 212,
+  "level_keV": 0,
+  "half_life_s": 38268,
+  "half_life_unc_s": 25,
+  "name_in_source": "Pb-212"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, NIST - 2025",
+  "evaluation_date": "2025",
+  "url": "https://www.lnhb.fr/nuclides/Pb-212.lara.txt",
+  "raw": "raw/ddep/Pb-212.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Bi-212"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [115.183, 0.005, 0.00586, 0.00006, "g", "Bi-212", 1, 0],
+    [176.640, 0.009, 0.000537, 0.000021, "g", "Bi-212", 3, 2],
+    [238.632, 0.002, 0.4326, 0.0042, "g", "Bi-212", 2, 0],
+    [300.089, 0.010, 0.03238, 0.00031, "g", "Bi-212", 3, 1],
+    [415.272, 0.009, 0.00013, 0.00003, "g", "Bi-212", 3, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [12.56455, null, 0.1346, 0.0024, "XL", "Bi", null, null, null],
+    [74.8157, null, 0.0994, 0.0017, "XKa2", "Bi", null, null, null],
+    [77.1088, null, 0.1663, 0.0027, "XKa1", "Bi", null, null, null],
+    [87.347, null, 0.0569, 0.0013, "XK'b1", "Bi", null, null, null],
+    [90.0757, null, 0.0174, 0.0005, "XK'b2", "Bi", null, null, null]
+   ]
+  }
+ }
+}

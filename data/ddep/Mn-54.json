@@ -1,0 +1,52 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Mn-54",
+  "Z": 25,
+  "A": 54,
+  "level_keV": 0,
+  "half_life_s": 2.69732E+7,
+  "half_life_unc_s": 2.6E+3,
+  "name_in_source": "Mn-54"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, KRI - 2014",
+  "evaluation_date": "2014",
+  "url": "https://www.lnhb.fr/nuclides/Mn-54.lara.txt",
+  "raw": "raw/ddep/Mn-54.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Cr-54"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [834.848, 0.003, 0.999752, 0.000005, "g", "Cr-54", 1, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [0.59889, null, 0.0065, 0.0013, "XL", "Cr", null, null, null],
+    [5.40557, null, 0.0765, 0.0014, "XKa2", "Cr", null, null, null],
+    [5.41479, null, 0.1502, 0.0027, "XKa1", "Cr", null, null, null],
+    [5.9669, null, 0.0305, 0.0007, "XK'b1", "Cr", null, null, null]
+   ]
+  },
+  "annihilation": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [511, null, 1.14E-8, null, "g511", "Cr-54", -1, -1]
+   ]
+  }
+ }
+}

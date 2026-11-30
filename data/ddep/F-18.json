@@ -1,0 +1,44 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "F-18",
+  "Z": 9,
+  "A": 18,
+  "level_keV": 0,
+  "half_life_s": 6584.0,
+  "half_life_unc_s": 0.8,
+  "name_in_source": "F-18"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB, KRI - 2014",
+  "evaluation_date": "2014",
+  "url": "https://www.lnhb.fr/nuclides/F-18.lara.txt",
+  "raw": "raw/ddep/F-18.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "O-18"
+  }
+ ],
+ "emissions": {
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [0.525, null, 0.00007, 0.00002, "XKa2", "O", null, null, null],
+    [0.525, null, 0.00013, 0.00004, "XKa1", "O", null, null, null]
+   ]
+  },
+  "annihilation": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [511, null, 1.9372, 0.0038, "g511", "O-18", -1, -1]
+   ]
+  }
+ }
+}

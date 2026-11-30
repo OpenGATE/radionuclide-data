@@ -1,0 +1,51 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Sn-113",
+  "Z": 50,
+  "A": 113,
+  "level_keV": 0,
+  "half_life_s": 9.9438E+6,
+  "half_life_unc_s": 2.6E+3,
+  "name_in_source": "Sn-113"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, INEEL - 2004",
+  "evaluation_date": "2004",
+  "url": "https://www.lnhb.fr/nuclides/Sn-113.lara.txt",
+  "raw": "raw/ddep/Sn-113.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "In-113"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [255.134, 0.010, 0.0211, 0.0008, "g", "In-113", 2, 1],
+    [382.90, 0.08, 6.0E-7, 3E-8, "g", "In-113", 3, 2],
+    [391.698, 0.003, 0.6497, 0.0017, "g", "In-113", 1, 0],
+    [638.03, 0.08, 0.0000097, 4E-7, "g", "In-113", 3, 1],
+    [646.83, 0.01, 4E-8, 2E-8, "g", "In-113", 2, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [3.53, null, 0.0848, 0.0019, "XL", "In", null, null, null],
+    [24.0023, null, 0.2769, 0.0021, "XKa2", "In", null, null, null],
+    [24.21, null, 0.519, 0.003, "XKa1", "In", null, null, null],
+    [27.3364, null, 0.1458, 0.0017, "XK'b1", "In", null, null, null],
+    [27.9093, null, 0.0277, 0.0010, "XK'b2", "In", null, null, null]
+   ]
+  }
+ }
+}

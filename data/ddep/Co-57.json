@@ -1,0 +1,55 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Co-57",
+  "Z": 27,
+  "A": 57,
+  "level_keV": 0,
+  "half_life_s": 2.34844E+7,
+  "half_life_unc_s": 3.5E+3,
+  "name_in_source": "Co-57"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, KRI - 2014",
+  "evaluation_date": "2014",
+  "url": "https://www.lnhb.fr/nuclides/Co-57.lara.txt",
+  "raw": "raw/ddep/Co-57.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Fe-57"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [14.41295, 0.00031, 0.0918, 0.0012, "g", "Fe-57", 1, 0],
+    [122.06065, 0.00012, 0.8549, 0.0014, "g", "Fe-57", 2, 1],
+    [136.47356, 0.00029, 0.1071, 0.0015, "g", "Fe-57", 2, 0],
+    [230.27, 0.03, 0.000004, 0.000004, "g", "Fe-57", 3, 2],
+    [339.67, 0.03, 0.000038, 0.000004, "g", "Fe-57", 4, 3],
+    [352.34, 0.02, 0.000032, 0.000004, "g", "Fe-57", 3, 1],
+    [366.74, 0.03, 0.000013, 0.000004, "g", "Fe-57", 3, 0],
+    [569.94, 0.04, 0.00015, 0.00002, "g", "Fe-57", 4, 2],
+    [692.01, 0.02, 0.00159, 0.00006, "g", "Fe-57", 4, 1],
+    [706.415, 0.020, 0.000050, 0.000005, "g", "Fe-57", 4, 0]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [0.7054, null, 0.0130, 0.0004, "XL", "Fe", null, null, null],
+    [6.39091, null, 0.1712, 0.0026, "XKa2", "Fe", null, null, null],
+    [6.40391, null, 0.335, 0.005, "XKa1", "Fe", null, null, null],
+    [7.0832, null, 0.0693, 0.0013, "XK'b1", "Fe", null, null, null]
+   ]
+  }
+ }
+}

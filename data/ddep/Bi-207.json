@@ -1,0 +1,58 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Bi-207",
+  "Z": 83,
+  "A": 207,
+  "level_keV": 0,
+  "half_life_s": 1.038E+9,
+  "half_life_unc_s": 4.4E+7,
+  "name_in_source": "Bi-207"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB - 2009",
+  "evaluation_date": "2009",
+  "url": "https://www.lnhb.fr/nuclides/Bi-207.lara.txt",
+  "raw": "raw/ddep/Bi-207.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Pb-207"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [328.11, 0.10, 0.000044, 0.000035, "g", "Pb-207", 2, 1],
+    [569.698, 0.002, 0.9776, 0.0003, "g", "Pb-207", 1, 0],
+    [897.8, 0.1, 0.001284, 0.000047, "g", "Pb-207", 2, 0],
+    [1063.656, 0.003, 0.7458, 0.0022, "g", "Pb-207", 3, 1],
+    [1442.2, 0.2, 0.001315, 0.000022, "g", "Pb-207", 4, 2],
+    [1770.228, 0.009, 0.06871, 0.00026, "g", "Pb-207", 4, 1]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [12.51, null, 0.329, 0.006, "XL", "Pb", null, null, null],
+    [72.8049, null, 0.2175, 0.0030, "XKa2", "Pb", null, null, null],
+    [74.97, null, 0.366, 0.005, "XKa1", "Pb", null, null, null],
+    [84.9527, null, 0.1249, 0.0025, "XK'b1", "Pb", null, null, null],
+    [87.5763, null, 0.0377, 0.0010, "XK'b2", "Pb", null, null, null]
+   ]
+  },
+  "annihilation": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [511, null, 0.00024, 0.00004, "g511", "Pb-207", -1, -1]
+   ]
+  }
+ }
+}

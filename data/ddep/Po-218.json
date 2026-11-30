@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Po-218",
+  "Z": 84,
+  "A": 218,
+  "level_keV": 0,
+  "half_life_s": 184.3,
+  "half_life_unc_s": 1.3,
+  "name_in_source": "Po-218"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, CEA/LNE-LNHB - 2007",
+  "evaluation_date": "2007",
+  "url": "https://www.lnhb.fr/nuclides/Po-218.lara.txt",
+  "raw": "raw/ddep/Po-218.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 0.00022,
+   "fraction_unc": null,
+   "daughter": "At-218"
+  },
+  {
+   "mode": "A",
+   "fraction": 0.99978,
+   "fraction_unc": null,
+   "daughter": "Pb-214"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [836, 2, 0.000011, 0.000011, "g", "Pb-214", 1, 0]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [5181, 2, 0.000011, 0.000011, "a", "Po-218", 0, 1],
+    [6002.35, 0.09, 0.999769, 0.000032, "a", "Po-218", 0, 0]
+   ]
+  }
+ }
+}

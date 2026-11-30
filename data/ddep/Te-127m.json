@@ -1,0 +1,63 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Te-127m",
+  "Z": 52,
+  "A": 127,
+  "level_keV": 88.23,
+  "half_life_s": 9.17E+6,
+  "half_life_unc_s": 6E+4,
+  "name_in_source": "Te-127m"
+ },
+ "source": {
+  "database": "ddep",
+  "evaluation": "DDEP, Surrey Univ. & Manipal Univ. - 2012",
+  "evaluation_date": "2012",
+  "url": "https://www.lnhb.fr/nuclides/Te-127m.lara.txt",
+  "raw": "raw/ddep/Te-127m.lara.txt",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "alpha"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 0.9727,
+   "fraction_unc": null,
+   "daughter": "Te-127"
+  },
+  {
+   "mode": "B-",
+   "fraction": 0.0273,
+   "fraction_unc": null,
+   "daughter": "I-127"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index"],
+   "data": [
+    [57.608, 0.011, 0.00578, 0.00010, "g", "I-127", 1, 0],
+    [88.23, 0.07, 0.000854, 0.000016, "g", "Te-127", 2, 0],
+    [593.31, 0.08, 0.000024, 0.000002, "g", "I-127", 7, 1],
+    [628.69, 0.16, 9E-7, 2E-7, "g", "I-127", 6, 0],
+    [650.92, 0.08, 0.000003, 0.000002, "g", "I-127", 7, 0],
+    [658.89, 0.06, 0.000140, 0.000006, "g", "I-127", 8, 1]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type", "origin", "level_start_index", "level_end_index", "energy_range_keV"],
+   "data": [
+    [4.082, null, 0.070, 0.003, "XL", "Te", null, null, null],
+    [4.2725, null, 0.00177, 0.00009, "XL", "I", null, null, null],
+    [27.202, null, 0.103, 0.003, "XKa2", "Te", null, null, null],
+    [27.4726, null, 0.193, 0.005, "XKa1", "Te", null, null, null],
+    [28.3175, null, 0.00459, 0.00012, "XKa2", "I", null, null, null],
+    [28.6123, null, 0.00852, 0.00021, "XKa1", "I", null, null, null],
+    [31.1036, null, 0.0551, 0.0015, "XK'b1", "Te", null, null, null],
+    [31.5523, null, 0.0120, 0.0005, "XK'b2", "Te", null, null, null],
+    [32.4059, null, 0.00245, 0.00007, "XK'b1", "I", null, null, null],
+    [33.1093, null, 0.000555, 0.000019, "XK'b2", "I", null, null, null]
+   ]
+  }
+ }
+}
