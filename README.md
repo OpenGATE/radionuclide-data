@@ -4,6 +4,10 @@ Decay data of radionuclides (gamma and X-ray lines, electrons, beta spectra) fro
 several evaluations, with their provenance, for Monte Carlo simulations
 (opengate). It will replace `icrp107-database`.
 
+How the three sources compare (gamma lines, beta spectra, half-lives), and
+which one to use: the opengate deep dive
+[Radionuclide decay data: ICRP 107, ENSDF and DDEP compared](https://opengate-python.readthedocs.io/en/master/deep_dives/dd_002_radionuclide_data.html).
+
 Sources:
 
 | source | what | readme |
@@ -15,7 +19,7 @@ Sources:
 For each source: the raw downloads (`raw/<source>/`, gzipped), the scripts that
 download and convert them (`scripts/`), and the database (`data/<source>/`).
 
-Python:
+Python (`pip install radionuclide-data`, or `pip install -e .` in this folder):
 
 ```python
 import radionuclide_data as rd

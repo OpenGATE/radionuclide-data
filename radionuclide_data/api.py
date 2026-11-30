@@ -10,7 +10,10 @@ from pathlib import Path
 
 import numpy as np
 
-DATA_PATH = Path(__file__).resolve().parent.parent / "data"
+# installed package: radionuclide_data/data; repo or editable install: data/ next to it
+DATA_PATH = Path(__file__).resolve().parent / "data"
+if not DATA_PATH.is_dir():
+    DATA_PATH = Path(__file__).resolve().parent.parent / "data"
 DATABASES = ["ensdf", "ddep", "icrp107"]
 EMISSIONS = ["gamma", "X", "annihilation", "beta-", "beta+", "ce", "auger", "alpha",
              "alpha_recoil", "fission_fragment", "neutron"]

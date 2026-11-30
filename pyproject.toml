@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "radionuclide-data"
+version = "0.1.0"
+description = "Radionuclide decay data (ICRP 107, ENSDF, DDEP) in one JSON format, with a Python API"
+readme = "README.md"
+license = "LGPL-3.0-only"
+license-files = ["LICENSE.md", "raw/icrp107/LICENSE.TXT"]
+requires-python = ">=3.9"
+dependencies = ["numpy"]
+
+[project.urls]
+Homepage = "https://github.com/OpenGATE/radionuclide-data"
+Documentation = "https://opengate-python.readthedocs.io/en/master/deep_dives/dd_002_radionuclide_data.html"
+
+# the database data/<source>/*.json goes into the package as radionuclide_data/data
+# (the raw downloads and the scripts stay in the repo only)
+[tool.setuptools]
+packages = ["radionuclide_data", "radionuclide_data.data", "radionuclide_data.data.ddep",
+            "radionuclide_data.data.ensdf", "radionuclide_data.data.icrp107"]
+package-dir = {"radionuclide_data.data" = "data"}
+
+[tool.setuptools.package-data]
+"radionuclide_data.data.ddep" = ["*.json"]
+"radionuclide_data.data.ensdf" = ["*.json"]
+"radionuclide_data.data.icrp107" = ["*.json"]
