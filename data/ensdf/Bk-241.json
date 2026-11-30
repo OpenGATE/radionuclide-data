@@ -1,0 +1,45 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Bk-241",
+  "Z": 97,
+  "A": 241,
+  "level_keV": 0,
+  "half_life_s": 276,
+  "half_life_unc_s": 24,
+  "name_in_source": "241bk level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, C.D. NESARAJA",
+  "evaluation_date": "2015-09-30",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=241bk&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": null,
+   "fraction_unc": null,
+   "daughter": "Cm-241"
+  },
+  {
+   "mode": "A",
+   "fraction": null,
+   "fraction_unc": null,
+   "daughter": null
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [152.4, 0.1, null, null, 420.2, 267.8, null, null, null],
+    [210.7, 0.1, null, null, 267.8, 57.1, null, null, null],
+    [262.3, 0.2, null, null, 267.8, 5.5, null, null, null]
+   ]
+  }
+ }
+}

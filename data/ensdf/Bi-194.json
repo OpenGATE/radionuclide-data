@@ -1,0 +1,62 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Bi-194",
+  "Z": 83,
+  "A": 194,
+  "level_keV": 0,
+  "half_life_s": 95,
+  "half_life_unc_s": 3,
+  "name_in_source": "194bi level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, Balraj Singh and {+1} and Jun Chen{+2}",
+  "evaluation_date": "2020-10-15",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=194bi&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 0.0046,
+   "fraction_unc": 0.0025,
+   "daughter": "Tl-190"
+  },
+  {
+   "mode": "B+EC",
+   "fraction": 0.9954,
+   "fraction_unc": 0.0025,
+   "daughter": "Pb-194"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [151.3, 0.3, null, null, 151.3, 0.0, "E1", 0.1523, null],
+    [231.9, 0.2, null, null, 1540.13, 1308.26, "[E2]", 0.259, null],
+    [343.2, 0.2, null, null, 1308.26, 965.09, "(E0+M1+E2)", 0.72, null],
+    [377.5, 0.3, null, null, 1308.26, 930.69, null, null, null],
+    [575, 0.2, null, null, 1540.13, 965.09, "E2", 0.0212, null],
+    [671.8, 0.2, null, null, 1636.89, 965.09, null, null, null],
+    [710.9, 0.2, null, null, 2019.16, 1308.26, null, null, null],
+    [773.5, 0.3, null, null, 1738.76, 965.09, null, null, null],
+    [808.1, 0.3, null, null, 1738.76, 930.69, null, null, null],
+    [930.6, 0.4, null, null, 930.69, 0.0, "E0", null, null],
+    [965, 0.2, null, null, 965.09, 0.0, "E2", 0.00714, null],
+    [1308.3, 0.2, null, null, 1308.26, 0.0, "(E2)", 0.00400, null],
+    [1738.9, 0.3, null, null, 1738.76, 0.0, null, null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [5645, 5, 0.00457286, 0.0024852520859864496, 151.3],
+    [5799, 5, 0.00002714, 0.00001509738056750243, 0.0]
+   ]
+  }
+ }
+}

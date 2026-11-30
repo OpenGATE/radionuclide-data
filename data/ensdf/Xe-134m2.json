@@ -1,0 +1,41 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Xe-134m2",
+  "Z": 54,
+  "A": 134,
+  "level_keV": 3025.2,
+  "half_life_s": 0.000005,
+  "half_life_unc_s": 0.000001,
+  "name_in_source": "134xe level 3025.2 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, A.A. Sonzogni",
+  "evaluation_date": "2004-07-31",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=134xe&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Xe-134"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [28, 1, null, null, 3025.3, 2997.3, "E2", null, null],
+    [405.4, null, null, null, 2136.7, 1731.3, null, null, null],
+    [847, null, null, null, 847.0, 0.0, null, null, null],
+    [860.6, null, null, null, 2997.3, 2136.7, null, null, null],
+    [884.3, null, null, null, 1731.3, 847.0, null, null, null]
+   ]
+  }
+ }
+}

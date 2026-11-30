@@ -1,0 +1,44 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Po-212m2",
+  "Z": 84,
+  "A": 212,
+  "level_keV": 2930,
+  "half_life_s": 45.1,
+  "half_life_unc_s": 0.6,
+  "name_in_source": "212po level 2930 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, M. J. MARTIN",
+  "evaluation_date": "2007-06-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=212po&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 0.9993,
+   "fraction_unc": 0.0002,
+   "daughter": "Pb-208"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [570, 15, 0.02, 0.002, 3195, null, null, null, null],
+    [2610, 20, 0.026, 0.003, 2607, null, null, null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [8525, 8, 0.02048565, 0.0008993793453821364, 3195]
+   ]
+  }
+ }
+}

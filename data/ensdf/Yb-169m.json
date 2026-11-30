@@ -1,0 +1,58 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Yb-169m",
+  "Z": 70,
+  "A": 169,
+  "level_keV": 24.2003,
+  "half_life_s": 46,
+  "half_life_unc_s": 2,
+  "name_in_source": "169yb level 24.2003 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, M. Shamsuzzoha Basunia",
+  "evaluation_date": "2025-10-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=169yb&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Yb-169"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [24.2, 0.02, 0.00000388, 6E-8, 24.2003, 0.0, "E3", 2.58E+5, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [8.502, null, 0.170559368, 0.008033037492181896, "L"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [13.710000000000003, null, 0.716636, 0.01524982950724368, "L"],
+    [21.799, null, 0.22504, 0.004929955780734752, "M"],
+    [23.71, null, 0.052574, 0.0011238972372952966, "N"],
+    [24.142, null, 0.00540872, 0.00011676746122100968, "O"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [7.298, null, 0.546076632, 0.013652461922700976, "L"]
+   ]
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "At-202m",
+  "Z": 85,
+  "A": 202,
+  "level_keV": 190,
+  "half_life_s": 182,
+  "half_life_unc_s": 2,
+  "name_in_source": "202at level 190 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, Huang Xiaolong and Kang Mengxiao",
+  "evaluation_date": "2015-12-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=202at&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 0.086,
+   "fraction_unc": 0.011,
+   "daughter": "Bi-198"
+  }
+ ],
+ "emissions": {
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [6134.6, 1.2, 0.087, 0.015, "0+X"]
+   ]
+  }
+ }
+}

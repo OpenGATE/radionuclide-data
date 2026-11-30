@@ -1,0 +1,73 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Pu-233",
+  "Z": 94,
+  "A": 233,
+  "level_keV": 0,
+  "half_life_s": 1254,
+  "half_life_unc_s": 24,
+  "name_in_source": "233pu level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, B. Singh and J. K. Tuli and E. Browne",
+  "evaluation_date": "2020-10-08",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=233pu&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 0.9988,
+   "fraction_unc": 0.0005,
+   "daughter": "Np-233"
+  },
+  {
+   "mode": "A",
+   "fraction": 0.0012,
+   "fraction_unc": 0.0005,
+   "daughter": "U-229"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [34.4, null, null, null, 34.4, 0.0, null, null, null],
+    [180.8, 0.4, null, null, 1243.3, 1062.6, null, null, null],
+    [191, 0.3, null, null, 725.9, 534.7, null, null, null],
+    [207.4, 0.3, null, null, 1243.3, 1035.3, null, null, null],
+    [221.7, 0.4, null, null, 991.8, 770.0, null, null, null],
+    [235.4, 0.3, null, null, 770.0, 534.7, null, null, null],
+    [247.4, 0.4, null, null, 830.9, 583.4, null, null, null],
+    [457.4, 0.3, null, null, 991.8, 534.7, null, null, null],
+    [473.2, 0.4, null, null, 1243.3, 770.0, null, null, null],
+    [478.3, 0.3, null, null, 512.5, 34.4, null, null, null],
+    [500.3, 0.3, null, null, 534.7, 34.4, null, null, null],
+    [504, 0.3, null, null, 1062.6, 558.7, null, null, null],
+    [512.4, 0.3, null, null, 512.5, 0.0, null, null, null],
+    [524.4, 0.3, null, null, 558.7, 34.4, null, null, null],
+    [534.8, 0.3, null, null, 534.7, 0.0, null, null, null],
+    [558.8, 0.3, null, null, 558.7, 0.0, null, null, null],
+    [583.3, 0.4, null, null, 583.4, 0.0, null, null, null],
+    [726.2, 0.4, null, null, 725.9, 0.0, null, null, null],
+    [830.9, 0.3, null, null, 830.9, 0.0, null, null, null],
+    [978.1, 0.3, null, null, 1012.4, 34.4, null, null, null],
+    [991.7, 0.3, null, null, 991.8, 0.0, null, null, null],
+    [1000.5, 0.3, null, null, 1035.3, 34.4, null, null, null],
+    [1012.3, 0.3, null, null, 1012.4, 0.0, null, null, null],
+    [1028.4, 0.5, null, null, 1062.6, 34.4, null, null, null],
+    [1035.4, 0.5, null, null, 1035.3, 0.0, null, null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [6300, 20, 0.0012, 0.0005, 0.0]
+   ]
+  }
+ }
+}

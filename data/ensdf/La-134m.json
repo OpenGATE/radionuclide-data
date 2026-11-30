@@ -1,0 +1,51 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "La-134m",
+  "Z": 57,
+  "A": 134,
+  "level_keV": 336.44,
+  "half_life_s": 0.000029,
+  "half_life_unc_s": 0.000004,
+  "name_in_source": "134la level 336.44+X keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, A.A. Sonzogni",
+  "evaluation_date": "2004-07-31",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=134la&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "La-134"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [41.4, null, null, null, 164.28, 122.86, null, null, null],
+    [54.6, 0.5, null, null, 329.3, 274.72, null, null, null],
+    [56, 0.5, null, null, 220.27, 164.28, null, null, null],
+    [61.7, 0.5, null, null, 336.43, 274.72, null, null, null],
+    [97.4, 0.2, null, null, 220.27, 122.86, "(M1+E2)", 1.7, null],
+    [110.4, 0.2, null, null, 274.72, 164.28, null, null, null],
+    [116.1, 0.2, null, null, 336.43, 220.27, null, null, null],
+    [122.9, 0.2, null, null, 122.86, 0.0, null, null, null],
+    [149.6, 0.5, null, null, 336.43, 186.98, null, null, null],
+    [151.9, 0.2, null, null, 274.72, 122.86, null, null, null],
+    [164.3, 0.2, null, null, 164.28, 0.0, null, null, null],
+    [172.2, 0.2, null, null, 336.43, 164.28, null, null, null],
+    [187, 0.2, null, null, 186.98, 0.0, null, null, null],
+    [220.2, 0.2, null, null, 220.27, 0.0, null, null, null],
+    [274.7, 0.2, null, null, 274.72, 0.0, null, null, null]
+   ]
+  }
+ }
+}

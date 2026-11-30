@@ -1,0 +1,41 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "La-136m",
+  "Z": 57,
+  "A": 136,
+  "level_keV": 259.5,
+  "half_life_s": 0.114,
+  "half_life_unc_s": 0.005,
+  "name_in_source": "136la level 259.5 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, E.A. MCCUTCHAN",
+  "evaluation_date": "2018-04-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=136la&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "La-136"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [21.8, 0.2, null, null, 21.80, 0.0, null, null, null],
+    [22.5, 0.2, null, null, 44.3, 21.80, null, null, null],
+    [87.5, 0.2, null, null, 259.3, 171.8, "[M4]", 1.86E+3, null],
+    [127.5, 0.2, null, null, 171.8, 44.3, "M1+E2", null, null],
+    [150.2, 0.2, null, null, 171.8, 21.80, "M1+E2", null, null]
+   ]
+  }
+ }
+}

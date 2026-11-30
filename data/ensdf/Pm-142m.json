@@ -1,0 +1,44 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Pm-142m",
+  "Z": 61,
+  "A": 142,
+  "level_keV": 883.17,
+  "half_life_s": 0.002,
+  "half_life_unc_s": 0.0002,
+  "name_in_source": "142pm level 883.17 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, T.D. Johnson and D. Symochko(a) and M. Fadil(b) and and J.K. Tuli",
+  "evaluation_date": "2010-06-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=142pm&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Pm-142"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [32.45, 0.1, null, null, 240.98, 208.52, "M1", 6.31, null],
+    [37.5, null, null, null, 449.48, 412.02, null, null, null],
+    [43, null, null, null, 926.2, 883.18, "[M2]", 131.5, null],
+    [203.5, 0.1, null, null, 412.02, 208.52, "M1 E2", 0.201, null],
+    [208.5, 0.1, null, null, 208.52, 0.0, "M1", 0.198, null],
+    [208.5, 0.1, null, null, 449.48, 240.98, "E2", 0.1759, null],
+    [241, 0.1, null, null, 240.98, 0.0, "E2", 0.1091, null],
+    [433.7, 0.2, null, null, 883.18, 449.48, "E3", 0.0559, null]
+   ]
+  }
+ }
+}

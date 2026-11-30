@@ -1,0 +1,49 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Pm-152m2",
+  "Z": 61,
+  "A": 152,
+  "level_keV": 150,
+  "half_life_s": 828,
+  "half_life_unc_s": 12,
+  "name_in_source": "152pm level 150+X keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, M. J. MARTIN",
+  "evaluation_date": "2013-08-31",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=152pm&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Sm-152"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [63, null, null, null, 2121.0, 2057.5, null, null, null],
+    [116.5, null, null, null, 1920.5, 1804.0, null, null, null],
+    [121.8, null, null, null, 121.8, 0.0, null, null, null],
+    [137.4, null, null, null, 2057.5, 1920.5, null, null, null],
+    [200.3, null, null, null, 2121.0, 1920.5, null, null, null],
+    [229.9, null, null, null, 2350.9, 2121.0, null, null, null],
+    [244.7, null, null, null, 366.5, 121.8, null, null, null],
+    [340.4, null, null, null, 706.9, 366.5, null, null, null],
+    [360.4, null, null, null, 1920.5, 1559.6, null, null, null],
+    [852.8, null, null, null, 1559.6, 706.9, null, null, null],
+    [1193.1, null, null, null, 1559.6, 366.5, null, null, null],
+    [1214, 1, null, null, 1920.5, 706.9, null, null, null],
+    [1437.5, 0.3, null, null, 1804.0, 366.5, null, null, null]
+   ]
+  }
+ }
+}

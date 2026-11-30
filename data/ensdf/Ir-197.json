@@ -1,0 +1,47 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ir-197",
+  "Z": 77,
+  "A": 197,
+  "level_keV": 0,
+  "half_life_s": 348,
+  "half_life_unc_s": 30,
+  "name_in_source": "197ir level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, HUANG XIAOLONG and ZHOU CHUNMEI",
+  "evaluation_date": "2002-01-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=197ir&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Pt-197"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [53.1, 0.02, null, null, 53.099, 0.0, "E2", 87.5, null],
+    [71.53, 0.17, null, null, 71.66, 0.0, "[M1 E2]", 12.0, null],
+    [157.22, 0.07, null, null, 456.85, 299.56, "[M1 E2]", 1.38, null],
+    [227.82, 0.14, null, null, 299.56, 71.66, "[M1 E2]", 0.45, null],
+    [246.38, 0.08, null, null, 299.56, 53.099, "[M1 E2]", 0.36, null],
+    [268.92, 0.08, null, null, 268.92, 0.0, "[M1 E2]", 0.28, null],
+    [299.58, 0.07, null, null, 299.56, 0.0, "[E2]", 0.100, null],
+    [346.5, 0.2, null, null, 399.59, 53.099, "M4", 7.71, null],
+    [404.12, 0.16, null, null, 456.85, 53.099, "[M1 E2]", 0.09, null],
+    [456.83, 0.2, null, null, 456.85, 0.0, "[E2]", 0.0312, null],
+    [708.18, 0.17, null, null, 708.18, 0.0, "[M1 E2]", 0.022, null]
+   ]
+  }
+ }
+}

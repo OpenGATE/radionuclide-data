@@ -1,0 +1,52 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "At-218",
+  "Z": 85,
+  "A": 218,
+  "level_keV": 0,
+  "half_life_s": 1.28,
+  "half_life_unc_s": 0.06,
+  "name_in_source": "218at level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, Shaofei Zhu and E. A. McCutchan",
+  "evaluation_date": "2021-05-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=218at&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 0.9995,
+   "fraction_unc": 0.0005,
+   "daughter": "Bi-214"
+  },
+  {
+   "mode": "B-",
+   "fraction": 0.0005,
+   "fraction_unc": 0.0005,
+   "daughter": null
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [10, null, null, null, 62.68, 53.3, null, null, null],
+    [53.3, 0.3, null, null, 53.3, 0.0, "M1+E2", null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [6654, 5, 0.0689655, 0.0010000952454641508, 101],
+    [6693, 3, 0.9265365, 0.005018947947528446, 62.68],
+    [6760, null, 0.0089955, 0.0000045, 0.0]
+   ]
+  }
+ }
+}

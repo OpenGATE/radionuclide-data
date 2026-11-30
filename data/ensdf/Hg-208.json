@@ -1,0 +1,62 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Hg-208",
+  "Z": 80,
+  "A": 208,
+  "level_keV": 0,
+  "half_life_s": 2460,
+  "half_life_unc_s": 270,
+  "name_in_source": "208hg level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, M. J. MARTIN",
+  "evaluation_date": "2007-06-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=208hg&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Tl-208"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [40, null, null, null, 40.0, 0, null, null, null],
+    [43, null, null, null, 803, 760, null, null, null],
+    [142, null, null, null, 760, 617, null, null, null],
+    [143.6, null, null, null, 617, 473.5, null, null, null],
+    [145, null, null, null, 473.5, 328, null, null, null],
+    [164, null, null, null, 493, 328, null, null, null],
+    [266.9, null, null, null, 760, 493, null, null, null],
+    [285.4, null, null, null, 760, 473.5, null, null, null],
+    [288.1, null, null, null, 328, 40.0, null, null, null],
+    [288.8, null, null, null, 617, 328, null, null, null],
+    [290, null, null, null, 1652, 1362, null, null, null],
+    [310.4, null, null, null, 803, 493, null, null, null],
+    [328, null, null, null, 328, 0, null, null, null],
+    [365.8, null, null, null, 1728, 1362, null, null, null],
+    [433.5, null, null, null, 473.5, 40.0, null, null, null],
+    [453, null, null, null, 493, 40.0, null, null, null],
+    [473.5, null, null, null, 473.5, 0, null, null, null],
+    [493, null, null, null, 493, 0, null, null, null],
+    [559.1, null, null, null, 1362, 803, null, null, null],
+    [602.2, null, null, null, 1362, 760, null, null, null],
+    [849.2, null, null, null, 1652, 803, null, null, null],
+    [892.3, null, null, null, 1652, 760, null, null, null],
+    [925, null, null, null, 1728, 803, null, null, null],
+    [968, null, null, null, 1728, 760, null, null, null],
+    [1159, null, null, null, 1652, 493, null, null, null],
+    [1235, null, null, null, 1728, 493, null, null, null]
+   ]
+  }
+ }
+}

@@ -28,7 +28,33 @@ Documentation of the API: https://www-nds.iaea.org/relnsd/vcharthtml/api_v0_guid
 
 ## Content of the lines
 
-- Intensities are per 100 decays of the decay mode (column `decay_%` gives
-  the branching of the mode).
+- Intensities are per 100 decays of the parent (all modes together):
+  Bi-212 (64 % beta-), 727 keV: 6.67, as in DDEP (6.65 per 100 decays).
+  The column `decay_%` gives the branching of the mode of each line.
 - The `g` query also returns the X-rays: they have no start level
   (`start_level_energy` empty). The `x` query gives them too.
+
+## Conversion
+
+`python scripts/ensdf_to_json.py [--nuclides Lu-177 Tc-99m]` writes
+`data/ensdf/<name>.json` (format: readme 004), one file per parent state
+(ground state or isomer), from the raw files only (no network).
+
+- Lines: `gamma` (rows of the `g` query with a start level), `X`, `ce`
+  and `auger` (from `e`, column `type` CE / AU), `alpha`, `beta-`,
+  `beta+` (rows without mean energy, i.e. pure EC branches, are skipped).
+- The `bm` csv has two columns called `unc_me`: the first is the
+  uncertainty of the mean energy, the second of the max energy.
+- Levels above a level of unknown energy are kept as text (`X+102.89`).
+- The X-ray and Auger intensities are computed by IAEA and come with many
+  digits (0.030365354846606): kept as given.
+- Beta spectra: values at points (keV, 1/keV per decay of the parent);
+  `normalisation` = integral (trapezoid). It matches the sum of the beta
+  intensities of the lines within 1 % for most beta- spectra, less well
+  for beta+ (see the report).
+- Decay modes from the rows, plus the modes of the ground states
+  (`ground_states.csv.gz`) without radiation rows. The free neutron is
+  skipped.
+
+`python scripts/validate.py ensdf` checks the files against the schema,
+the row lengths, the spectra normalisation, and a few reference values.

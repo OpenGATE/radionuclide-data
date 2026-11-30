@@ -1,0 +1,57 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ho-153m",
+  "Z": 67,
+  "A": 153,
+  "level_keV": 68.7,
+  "half_life_s": 558,
+  "half_life_unc_s": 30,
+  "name_in_source": "153ho level 68.7 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, N. NICA",
+  "evaluation_date": "2020-08-16",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=153ho&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 0.9982,
+   "fraction_unc": 0.0008,
+   "daughter": "Dy-153"
+  },
+  {
+   "mode": "A",
+   "fraction": 0.0018,
+   "fraction_unc": 0.0008,
+   "daughter": "Tb-149"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [108.8, 0.1, null, null, 108.90, 0.0, "E2", 1.99, null],
+    [161.8, 0.1, null, null, 270.66, 108.90, "M1", 0.612, null],
+    [230.2, 0.1, null, null, 500.81, 270.66, "M1", 0.231, null],
+    [270.7, 0.1, null, null, 270.66, 0.0, "E2", 0.0887, null],
+    [295.6, 0.5, null, null, 565.58, 270.66, null, null, null],
+    [366, 0.1, null, null, 366.00, 0.0, "M1", 0.0667, null],
+    [391.7, 0.2, null, null, 500.81, 108.90, null, null, null],
+    [456.6, 0.1, null, null, 565.58, 108.90, "M1+E2", 0.0284, null],
+    [565.8, 0.2, null, null, 565.58, 0.0, "E2", 0.01106, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [4010, 5, 0.0018, 0.0008, 0.0]
+   ]
+  }
+ }
+}

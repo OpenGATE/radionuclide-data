@@ -1,0 +1,40 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Sb-125m",
+  "Z": 51,
+  "A": 125,
+  "level_keV": 1971.25,
+  "half_life_s": 0.000025,
+  "half_life_unc_s": 0.000004,
+  "name_in_source": "125sb level 1971.25+X keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, J. KATAKURA",
+  "evaluation_date": "2010-01-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=125sb&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": null,
+   "fraction_unc": null,
+   "daughter": "Sb-125"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [880, null, null, null, 1969, 1089, null, null, null],
+    [902, null, null, null, 1969, 1067, null, null, null],
+    [1067, null, null, null, 1067, 0.0, null, null, null],
+    [1089, null, null, null, 1089, 0.0, null, null, null]
+   ]
+  }
+ }
+}

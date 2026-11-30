@@ -1,0 +1,38 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Pu-230",
+  "Z": 94,
+  "A": 230,
+  "level_keV": 0,
+  "half_life_s": 102,
+  "half_life_unc_s": 10,
+  "name_in_source": "230pu level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, B. SINGH and S. SINGH",
+  "evaluation_date": "31-MAR-2014",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=230pu&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "U-226"
+  }
+ ],
+ "emissions": {
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [6999, 15, 0.19, 0.04428317965096905, 59],
+    [7057, 10, 0.81, 0.09033825324855467, 0.0]
+   ]
+  }
+ }
+}

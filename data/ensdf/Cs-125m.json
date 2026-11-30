@@ -1,0 +1,41 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Cs-125m",
+  "Z": 55,
+  "A": 125,
+  "level_keV": 266.1,
+  "half_life_s": 0.0009,
+  "half_life_unc_s": 0.00003,
+  "name_in_source": "125cs level 266.1 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, J. KATAKURA",
+  "evaluation_date": "2010-01-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=125cs&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Cs-125"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [13, null, null, null, 266.0, 253.0, null, null, null],
+    [77.1, 0.3, null, null, 77.1, 0.0, "M1+E2", 2.03, null],
+    [84.6, 0.3, null, null, 84.7, 0.0, "E2", 3.39, null],
+    [168.3, 0.3, null, null, 253.0, 84.7, "E2(+M1)", 0.280, null],
+    [176, 0.3, null, null, 253.0, 77.1, "E2", 0.258, null]
+   ]
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "W-178",
+  "Z": 74,
+  "A": 178,
+  "level_keV": 0,
+  "half_life_s": 1866240,
+  "half_life_unc_s": 25920,
+  "name_in_source": "178w level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, E. Achterberg and O.A. Capurro and G.V. Marti",
+  "evaluation_date": "2008-05-31",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=178w&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Ta-178"
+  }
+ ],
+ "emissions": {
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [9.424, null, 0.20264544, 0.016134644705812398, "L"],
+    [56.28, null, 0.0712112283618939, 0.013703562419460973, "KA2"],
+    [57.535, null, 0.12414788766020555, 0.023884322197318797, "KA1"],
+    [65.315, null, 0.04107156218732327, 0.007926897504875793, "KpB1"],
+    [66.067, null, 0.05216088397790055, 0.010065065088525669, "KB"],
+    [66.981, null, 0.011089321790577282, 0.00215009177849743, "KpB2"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [8.064, null, 0.54237456, 0.038090668534206644, "L"],
+    [45.851, null, 0.007774247804148757, 0.0016298622845099098, "KLL"],
+    [55.275, null, 0.004151448327415436, 0.0008725657864944109, "KLX"],
+    [55.697, null, 0.01248, 0.0026156452358834903, "K"],
+    [64.669, null, 0.00055430386843580634, 0.00011695829268021873, "KXY"]
+   ]
+  }
+ }
+}

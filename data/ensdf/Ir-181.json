@@ -1,0 +1,87 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ir-181",
+  "Z": 77,
+  "A": 181,
+  "level_keV": 0,
+  "half_life_s": 294,
+  "half_life_unc_s": 9,
+  "name_in_source": "181ir level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, S. -C. WU",
+  "evaluation_date": "2005-08-31",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=181ir&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Os-181"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [8.9, null, null, null, 102.76, 93.82, null, null, null],
+    [43.5, null, null, null, 200.1, 156.54, null, null, null],
+    [93.77, 0.13, null, null, 93.82, 0.0, "(E2)", 5.75, null],
+    [102.7, null, null, null, 102.76, 0.0, null, null, null],
+    [107.62, 0.13, null, null, 156.54, 49.03, "E1", 0.328, null],
+    [123.5, 0.13, null, null, 172.61, 49.03, "M1", 3.18, null],
+    [138.8, null, null, null, 506.81, 367.87, null, null, null],
+    [148.4, null, null, null, 321.0, 172.61, null, null, null],
+    [150.4, null, null, null, 574.2, 423.8, null, null, null],
+    [166, null, null, null, 506.81, 341.0, null, null, null],
+    [168.5, null, null, null, 509.1, 341.0, null, null, null],
+    [184.5, 0.2, null, null, 340.97, 156.54, null, null, null],
+    [195.3, null, null, null, 367.87, 172.61, null, null, null],
+    [218.1, null, null, null, 320.85, 102.76, null, null, null],
+    [227.03, 0.13, null, null, 320.85, 93.82, null, null, null],
+    [231.63, 0.13, null, null, 334.39, 102.76, null, null, null],
+    [251.1, null, null, null, 423.76, 172.61, null, null, null],
+    [265, null, null, null, 367.87, 102.76, null, null, null],
+    [271.9, null, null, null, 321.0, 49.03, null, null, null],
+    [273.9, null, null, null, 367.87, 93.82, null, null, null],
+    [291.7, null, null, null, 340.97, 49.03, null, null, null],
+    [308.98, 0.13, null, null, 509.1, 200.1, null, null, null],
+    [318.86, 0.13, null, null, 367.87, 49.03, null, null, null],
+    [319.5, null, null, null, 640.31, 320.85, null, null, null],
+    [321, null, null, null, 423.76, 102.76, null, null, null],
+    [334, null, null, null, 506.81, 172.61, null, null, null],
+    [342.2, null, null, null, 663.0, 321.0, null, null, null],
+    [350.38, 0.13, null, null, 506.81, 156.54, null, null, null],
+    [352.2, 0.3, null, null, 509.1, 156.54, null, null, null],
+    [374.8, null, null, null, 423.76, 49.03, null, null, null],
+    [404.1, null, null, null, 506.81, 102.76, null, null, null],
+    [413.2, null, null, null, 506.81, 93.82, null, null, null],
+    [431.2, null, null, null, 525.0, 93.82, null, null, null],
+    [457.3, null, null, null, 506.81, 49.03, null, null, null],
+    [481.7, null, null, null, 575.76, 93.82, null, null, null],
+    [484.7, null, null, null, 684.8, 200.1, null, null, null],
+    [528.2, null, null, null, 684.8, 156.54, null, null, null],
+    [537.5, null, null, null, 640.31, 102.76, null, null, null],
+    [546.4, null, null, null, 640.31, 93.82, null, null, null],
+    [576, null, null, null, 575.76, 0.0, null, null, null],
+    [576.5, 0.2, null, null, 749.13, 172.61, null, null, null],
+    [640.4, null, null, null, 640.31, 0.0, null, null, null],
+    [700.13, 0.19, null, null, 749.13, 49.03, null, null, null],
+    [1181.8, 0.9, null, null, 1688.4, 506.81, null, null, null],
+    [1347.1, 0.3, null, null, 1688.4, 341.0, null, null, null],
+    [1380.8, 0.4, null, null, 1722.1, 341.0, null, null, null],
+    [1528.6, 0.3, null, null, 1701.4, 172.61, null, null, null],
+    [1545, 0.3, null, null, 1701.4, 156.54, null, null, null],
+    [1565.7, 0.3, null, null, 1722.1, 156.54, null, null, null],
+    [1639.7, 0.3, null, null, 1688.4, 49.03, null, null, null],
+    [1652.5, 0.3, null, null, 1701.4, 49.03, null, null, null]
+   ]
+  }
+ }
+}

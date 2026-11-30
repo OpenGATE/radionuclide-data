@@ -1,0 +1,44 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Zr-85m",
+  "Z": 40,
+  "A": 85,
+  "level_keV": 292.2,
+  "half_life_s": 10.9,
+  "half_life_unc_s": 0.3,
+  "name_in_source": "85zr level 292.2 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, BALRAJ SINGH AND JUN CHEN",
+  "evaluation_date": "2013-12-31",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=85zr&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Zr-85"
+  },
+  {
+   "mode": "B+EC",
+   "fraction": 0.00,
+   "fraction_unc": null,
+   "daughter": "Y-85"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [292.2, 0.3, null, null, 292.2, 0.0, "[E3]", 0.0956, null],
+    [416.5, 0.3, null, null, 416.5, 0.0, null, null, null]
+   ]
+  }
+ }
+}

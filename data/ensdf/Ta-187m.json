@@ -1,0 +1,52 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ta-187m",
+  "Z": 73,
+  "A": 187,
+  "level_keV": 1778.1,
+  "half_life_s": 7.3,
+  "half_life_unc_s": 0.9,
+  "name_in_source": "187ta level 1778.1 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, Balraj Singh",
+  "evaluation_date": "2022-03-31",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=187ta&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 0.60,
+   "fraction_unc": null,
+   "daughter": "Ta-187"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [90.4, 0.5, null, null, 245.2, 154.8, null, null, null],
+    [154.8, 0.5, null, null, 154.8, 0.0, null, null, null],
+    [158.6, 0.5, null, null, 403.8, 245.2, null, null, null],
+    [191.7, 0.5, null, null, 1778.1, 1586.4, "(E2)", null, null],
+    [191.7, 0.5, null, null, 595.5, 403.8, null, null, null],
+    [206.6, 0.5, null, null, 802.1, 595.5, null, null, null],
+    [233.2, 0.5, null, null, 1287.0, 1053.8, null, null, null],
+    [245.2, 0.5, null, null, 245.2, 0.0, null, null, null],
+    [249, 0.5, null, null, 403.8, 154.8, null, null, null],
+    [251.7, 0.5, null, null, 1053.8, 802.1, null, null, null],
+    [299.4, 0.5, null, null, 1586.4, 1287.0, null, null, null],
+    [350, null, null, null, 595.5, 245.2, null, null, null],
+    [398.3, 0.5, null, null, 802.1, 403.8, null, null, null],
+    [458.3, 0.5, null, null, 1053.8, 595.5, null, null, null],
+    [484.9, 0.5, null, null, 1287.0, 802.1, null, null, null],
+    [532.6, 0.5, null, null, 1586.4, 1053.8, null, null, null]
+   ]
+  }
+ }
+}

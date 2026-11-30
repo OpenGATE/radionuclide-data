@@ -1,0 +1,42 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ta-169",
+  "Z": 73,
+  "A": 169,
+  "level_keV": 0,
+  "half_life_s": 294,
+  "half_life_unc_s": 30,
+  "name_in_source": "169ta level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, M. Shamsuzzoha Basunia",
+  "evaluation_date": "2025-10-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=169ta&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Hf-169"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [28.8, 0.04, null, null, 28.80, 0.0, "E1", 2.003, null],
+    [38.18, 0.04, null, null, 38.18, 0.0, "(E1)", 0.922, null],
+    [77.7, 0.1, null, null, 77.7, 0.0, null, null, null],
+    [99.2, null, null, null, 177.0, 77.7, "[M1 E2]", 3.87, null],
+    [148.4, 0.1, null, null, 177.0, 28.80, "(E1(+M2))", 0.21, null],
+    [177, 0.1, null, null, 177.0, 0.0, "(E2)", 0.435, null]
+   ]
+  }
+ }
+}

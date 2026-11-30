@@ -1,0 +1,51 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ar-37",
+  "Z": 18,
+  "A": 37,
+  "level_keV": 0,
+  "half_life_s": 3024950.4,
+  "half_life_unc_s": 1641.6,
+  "name_in_source": "37ar level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, JOHN CAMERON and JUN CHEN AND BALRAJ SINGH and NINEL NICA",
+  "evaluation_date": "2012-01-15",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=37ar&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Cl-37"
+  }
+ ],
+ "emissions": {
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [0.223, null, 0.001966490414, 0.00040001516603441895, "L"],
+    [2.621, null, 0.027594014165409235, 0.0006924156278369428, "KA2"],
+    [2.623, null, 0.05457676852335687, 0.0013426413243941202, "KA1"],
+    [2.816, null, 0.007066687311233885, 0.0003716420503540164, "KB"],
+    [2.816, null, 0.007066687311233885, 0.0003716420503540164, "KpB1"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [0.204, null, 1.664550809586, 0.005422183396863218, "L"],
+    [2.346, null, 0.6893865779209767, 0.005035974933316011, "KLL"],
+    [2.539, null, 0.81306253, 0.00216552, "K"],
+    [2.569, null, 0.118574491402408, 0.005582698966995053, "KLX"],
+    [2.791, null, 0.005101460676615227, 0.0004153073056400303, "KXY"]
+   ]
+  }
+ }
+}

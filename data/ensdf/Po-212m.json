@@ -1,0 +1,37 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Po-212m",
+  "Z": 84,
+  "A": 212,
+  "level_keV": 1476.39,
+  "half_life_s": 1.46E-8,
+  "half_life_unc_s": 3E-10,
+  "name_in_source": "212po level 1476.39 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, M. J. MARTIN",
+  "evaluation_date": "2007-06-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=212po&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 0.03,
+   "fraction_unc": 0.01,
+   "daughter": "Pb-208"
+  }
+ ],
+ "emissions": {
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [10180, 30, 0.42, 0.00042, 0.0]
+   ]
+  }
+ }
+}

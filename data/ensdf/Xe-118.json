@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Xe-118",
+  "Z": 54,
+  "A": 118,
+  "level_keV": 0,
+  "half_life_s": 228,
+  "half_life_unc_s": 54,
+  "name_in_source": "118xe level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, K. KITAO",
+  "evaluation_date": "1993-02-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=118xe&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "I-118"
+  }
+ ],
+ "emissions": {
+
+ }
+}

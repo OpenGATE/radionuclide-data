@@ -1,0 +1,57 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Fe-55",
+  "Z": 26,
+  "A": 55,
+  "level_keV": 0,
+  "half_life_s": 86592204.87428045,
+  "half_life_unc_s": 284012.333771328,
+  "name_in_source": "55fe level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, HUO JUNDE",
+  "evaluation_date": "2007-04-30",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=55fe&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Mn-55"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [126, 0.1, 1.28E-9, 2E-11, 126.0, 0.0, null, null, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [0.66, null, 0.006605521, 0.0009859371156525958, "L"],
+    [5.888, null, 0.08445882407206723, 0.0016340973293937353, "KA2"],
+    [5.899, null, 0.16563801543845308, 0.0031001355469834024, "KA1"],
+    [6.512, null, 0.03398816048947971, 0.000723943316088071, "KB"],
+    [6.512, null, 0.03398816048947971, 0.000723943316088071, "KpB1"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [0.612, null, 1.398824479, 0.013771579896236357, "L"],
+    [5.126, null, 0.4656450987989152, 0.005947581923727462, "KLL"],
+    [5.763, null, 0.600915, 0.007544862225382251, "K"],
+    [5.787, null, 0.12665546687330494, 0.0021374092535933562, "KLX"],
+    [6.447, null, 0.008614434327779931, 0.00021633011032042876, "KXY"]
+   ]
+  }
+ }
+}

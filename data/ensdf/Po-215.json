@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Po-215",
+  "Z": 84,
+  "A": 215,
+  "level_keV": 0,
+  "half_life_s": 0.001781,
+  "half_life_unc_s": 0.000005,
+  "name_in_source": "215po level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, A. Sonzogni and G. Mukherjee and H. Huang and A. Tarazaga and",
+  "evaluation_date": "28-FEB-2013",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=215po&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 0.9999977,
+   "fraction_unc": 2E-7,
+   "daughter": "Pb-211"
+  },
+  {
+   "mode": "B-",
+   "fraction": 0.0000023,
+   "fraction_unc": 2E-7,
+   "daughter": null
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [310, null, null, null, 894, 584, null, null, null],
+    [438.9, 0.2, null, null, 438.9, 0.0, "E2(+M1)", 0.10, null],
+    [584, null, null, null, 584, 0.0, null, null, null],
+    [598, null, null, null, 598, 0.0, null, null, null],
+    [643, null, null, null, 643, 0.0, null, null, null],
+    [733, null, null, null, 733, 0.0, null, null, null],
+    [815, null, null, null, 815, 0.0, null, null, null],
+    [894, null, null, null, 894, 0.0, null, null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [6519, 20, 0.0000029999931, 3.0005930413915864E-11, 894],
+    [6589, 8, 0.000019999954, 0.000005999986200001333, 815],
+    [6636, 15, 0.0000029999931, 3.0005930413915864E-11, 762],
+    [6671, 10, 0.0000079999816, 0.000002999993100000427, 733],
+    [6754, 10, 0.0000079999816, 0.000002999993100000427, 643],
+    [6802, 8, 0.0000159999632, 0.000004999988500001024, 598],
+    [6819, 15, 0.0000039999908, 0.00000199999540000016, 584],
+    [6954, 3, 0.00059999862, 0.000199999540000036, 438.9],
+    [7386.1, 0.8, 0.9999977, 2E-7, 0.0]
+   ]
+  }
+ }
+}

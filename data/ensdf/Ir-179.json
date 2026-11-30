@@ -1,0 +1,105 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ir-179",
+  "Z": 77,
+  "A": 179,
+  "level_keV": 0,
+  "half_life_s": 79,
+  "half_life_unc_s": 1,
+  "name_in_source": "179ir level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, Coral M. BAGLIN",
+  "evaluation_date": "2008-11-15",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=179ir&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Os-179"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [13.9, null, null, null, 100.2, 86.30, null, null, null],
+    [45.2, 0.1, 0.07275, 0.00375000705674336, 145.40, 100.2, "M1", 9.97, null],
+    [86.3, 0.1, 0.075, 0.0037500074999925, 86.30, 0.0, "M1+E2", 8.04, null],
+    [95.4, null, null, null, 210.8, 115.4, "M1", 6.44, null],
+    [97.5, 0.1, 0.10125, 0.005250009763383778, 242.90, 145.40, "E1", 0.417, null],
+    [100.2, 0.1, 0.05775, 0.003000005558432351, 100.2, 0.0, "(E2)", 4.32, null],
+    [127.7, 0.1, 0.02325, 0.0022500012012496792, 273.10, 145.40, "(M1+E2)", 2.2, null],
+    [220, 0.2, 0.03, 0.003000001499999625, 320.20, 100.2, "(E2)", 0.242, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [10.393, null, 0.398036814714, null, "L"],
+    [61.486, null, 0.05570181225713649, null, "KA2"],
+    [63, null, 0.09598795839589263, null, "KA1"],
+    [71.496, null, 0.03211556863044601, null, "KpB1"],
+    [72.338, null, 0.041107927846970895, null, "KB"],
+    [73.364, null, 0.008992359216524883, null, "KpB2"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [12.42400000000001, null, 0.08475, null, "K"],
+    [23.62400000000001, null, 0.0342225, null, "K"],
+    [26.32400000000001, null, 0.045969, null, "K"],
+    [32.228, null, 0.5594475, null, "L"],
+    [42.146, null, 0.1287675, null, "M"],
+    [44.54, null, 0.03135525, null, "N"],
+    [44.54, null, 0.03717525, null, "N+"],
+    [45.108, null, 0.0054126, null, "O"],
+    [53.82400000000001, null, 0.03255, null, "K"],
+    [73.328, null, 0.39075, null, "L"],
+    [83.246, null, 0.099975, null, "M"],
+    [84.528, null, 0.00621675, null, "L"],
+    [85.64, null, 0.023925, null, "N"],
+    [85.64, null, 0.027525, null, "N+"],
+    [86.208, null, 0.0035325, null, "O"],
+    [87.228, null, 0.153615, null, "L"],
+    [94.446, null, 0.0014326875, null, "M"],
+    [96.84, null, 0.0003432375, null, "N"],
+    [96.84, null, 0.00040095, null, "N+"],
+    [97.146, null, 0.03927, null, "M"],
+    [97.408, null, 0.00005518125, null, "O"],
+    [99.54, null, 0.00941325, null, "N"],
+    [99.54, null, 0.01079925, null, "N+"],
+    [100.108, null, 0.001386, null, "O"],
+    [114.728, null, 0.014415, null, "L"],
+    [124.646, null, 0.0034875, null, "M"],
+    [127.04, null, 0.00086025, null, "N"],
+    [127.04, null, 0.00099975, null, "N+"],
+    [127.608, null, 0.00013485, null, "O"],
+    [146.12400000000002, null, 0.003969, null, "K"],
+    [207.028, null, 0.002484, null, "L"],
+    [216.946, null, 0.000624, null, "M"],
+    [219.34, null, 0.00015, null, "N"],
+    [219.34, null, 0.0001731, null, "N+"],
+    [219.908, null, 0.00002283, null, "O"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [8.861, null, 0.894290505786, null, "L"],
+    [28.925, null, 0.002906548479014485, null, "KLX"],
+    [36.889, null, 0.0086628015, null, "K"],
+    [50.028, null, 0.005362635570137427, null, "KLL"],
+    [70.773, null, 0.0003936174508480871, null, "KXY"]
+   ]
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Pr-142m",
+  "Z": 59,
+  "A": 142,
+  "level_keV": 911.4,
+  "half_life_s": 6.1E-8,
+  "half_life_unc_s": 6E-9,
+  "name_in_source": "142pr level 911.4 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, T.D. Johnson and D. Symochko(a) and M. Fadil(b) and and J.K. Tuli",
+  "evaluation_date": "2010-06-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=142pr&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Pr-142"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [3.683, 0.004, null, null, 3.683, 0.0, "M3", 11.7, null],
+    [86.7, null, null, null, 90.4, 3.683, null, null, null],
+    [268.2, null, null, null, 358.6, 90.4, null, null, null],
+    [553, null, null, null, 911.6, 358.6, "[M2]", 0.0405, null]
+   ]
+  }
+ }
+}

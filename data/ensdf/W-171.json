@@ -1,0 +1,43 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "W-171",
+  "Z": 74,
+  "A": 171,
+  "level_keV": 0,
+  "half_life_s": 142.8,
+  "half_life_unc_s": 2.4,
+  "name_in_source": "171w level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, CORAL M. BAGLIN and E.A. MCCUTCHAN",
+  "evaluation_date": "2018-06-30",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=171w&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Ta-171"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [52.1, 0.4, null, null, 52.1, 0.0, "[M1]", 4.94, null],
+    [53.4, 0.4, null, null, 236.3, 182.9, "E1", 0.377, null],
+    [130.8, 0.3, null, null, 182.9, 52.1, "[M1 E2]", 1.7, null],
+    [184.2, 0.3, null, null, 236.3, 52.1, "E1", 0.0750, null],
+    [236.3, 0.3, null, null, 236.3, 0.0, "[M2]", 1.80, null],
+    [294.5, 0.4, null, null, 530.8, 236.3, "[M1 E2]", 0.149, null],
+    [478.7, 0.4, null, null, 530.8, 52.1, "[E1]", 0.00751, null]
+   ]
+  }
+ }
+}

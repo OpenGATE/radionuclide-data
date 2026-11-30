@@ -1,0 +1,58 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Lu-172m",
+  "Z": 71,
+  "A": 172,
+  "level_keV": 41.86,
+  "half_life_s": 222,
+  "half_life_unc_s": 30,
+  "name_in_source": "172lu level 41.86 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, BALRAJ SINGH",
+  "evaluation_date": "1995-05-31",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=172lu&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Lu-172"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [41.86, 0.04, 0.000039, 0.000002, 41.86, 0.0, "M3", 2.58E+4, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [8.81, null, 0.178932, 0.011938612418631573, "L"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [30.984, null, 0.7215, 0.03835401153725644, "L"],
+    [39.361, null, 0.21177, 0.01125742068363797, "M"],
+    [41.346, null, 0.050856, 0.002722143273231591, "N"],
+    [41.798, null, 0.0063219, 0.0003385437785575154, "O"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [7.545, null, 0.542568, 0.029730955043292906, "L"]
+   ]
+  }
+ }
+}

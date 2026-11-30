@@ -1,0 +1,38 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Bi-195m",
+  "Z": 83,
+  "A": 195,
+  "level_keV": 401,
+  "half_life_s": 87,
+  "half_life_unc_s": 1,
+  "name_in_source": "195bi level 401 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, M.S. Basunia",
+  "evaluation_date": "2023-12-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=195bi&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 0.33,
+   "fraction_unc": 0.17,
+   "daughter": "Tl-191"
+  }
+ ],
+ "emissions": {
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [5772, 5, 0.000528, 0.00027989283663573814, 341.20],
+    [6106, 5, 0.329472, 0.1697280128322959, 0]
+   ]
+  }
+ }
+}

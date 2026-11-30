@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ag-114m",
+  "Z": 47,
+  "A": 114,
+  "level_keV": 199,
+  "half_life_s": 0.0015,
+  "half_life_unc_s": 0.00005,
+  "name_in_source": "114ag level 199 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, Jean Blachot",
+  "evaluation_date": "2012-01-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=114ag&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Ag-114"
+  }
+ ],
+ "emissions": {
+
+ }
+}

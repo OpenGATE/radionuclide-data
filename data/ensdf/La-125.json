@@ -1,0 +1,61 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "La-125",
+  "Z": 57,
+  "A": 125,
+  "level_keV": 0,
+  "half_life_s": 64.8,
+  "half_life_unc_s": 1.2,
+  "name_in_source": "125la level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, J. KATAKURA",
+  "evaluation_date": "2010-01-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=125la&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Ba-125"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [43.6, 0.5, null, null, 43.6, 0.0, "M1(+E2)", 21, null],
+    [67.6, 0.5, null, null, "67.6+X", "0.0+X", "E1", 0.668, null],
+    [88.4, null, null, null, 325.7, 237.2, null, null, null],
+    [98.7, null, null, null, "166.3+X", 67.6, "M1 E2", 1.5, null],
+    [111.9, null, null, null, 763.2, 651.3, null, null, null],
+    [134, null, null, null, "300.4+X", 166.3, "M1 E2", 0.56, null],
+    [168.5, null, null, null, "168.5+X", "0.0+X", "(M1)", 0.228, null],
+    [193.5, null, null, null, 237.2, 43.6, "M1 E2", 0.174, null],
+    [216.3, null, null, null, "384.9+X", 168.5, "M1 E2", 0.124, null],
+    [232.8, null, null, null, "300.4+X", 67.6, null, null, null],
+    [237.3, null, null, null, 237.2, 0.0, "(E2)", 0.0969, null],
+    [281.9, null, null, null, 325.7, 43.6, "(E2)", 0.0552, null],
+    [384.9, null, null, null, "384.9+X", "0.0+X", null, null, null],
+    [414, null, null, null, 651.3, 237.2, null, null, null],
+    [521.6, null, null, null, "687.9+X", 166.3, null, null, null],
+    [526, null, null, null, 763.2, 237.2, null, null, null],
+    [569.1, null, null, null, "735.4+X", 166.3, null, null, null],
+    [610, null, null, null, "910.4+X", 300.4, null, null, null],
+    [634.7, null, null, null, "702.3+X", 67.6, null, null, null],
+    [675.5, null, null, null, "841.8+X", 166.3, null, null, null],
+    [685.9, null, null, null, "753.5+X", 67.6, null, null, null],
+    [774.1, null, null, null, "841.8+X", 67.6, null, null, null],
+    [958.2, null, null, null, 1284.0, 325.7, null, null, null],
+    [985.2, null, null, null, 1310.9, 325.7, null, null, null],
+    [1240.6, null, null, null, 1284.0, 43.6, null, null, null]
+   ]
+  }
+ }
+}

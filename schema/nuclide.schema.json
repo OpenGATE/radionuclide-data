@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Decay data of one radionuclide (one state) from one source",
+  "description": "See docs/readme_004_format.md. Energies in keV, intensities per decay of the parent (not in %), half-lives in s. Unknown values are null.",
+  "type": "object",
+  "required": ["schema_version", "nuclide", "source", "decay_modes", "emissions"],
+  "additionalProperties": false,
+  "$defs": {
+    "num": {"type": ["number", "null"]},
+    "table": {
+      "description": "Rows of one emission type. 'columns' names the values of each row. The four first columns are always energy_keV, energy_unc_keV, intensity, intensity_unc.",
+      "type": "object",
+      "required": ["columns", "data"],
+      "additionalProperties": false,
+      "properties": {
+        "columns": {
+          "type": "array",
+          "items": {"type": "string"},
+          "minItems": 4,
+          "prefixItems": [
+            {"const": "energy_keV"},
+            {"const": "energy_unc_keV"},
+            {"const": "intensity"},
+            {"const": "intensity_unc"}
+          ]
+        },
+        "data": {
+          "type": "array",
+          "items": {"type": "array", "items": {"type": ["number", "string", "null"]}}
+        }
+      }
+    },
+    "spectrum": {
+      "description": "Binned spectrum: dn_de[i] in 1/keV per decay of the parent, over [energy_keV[i], energy_keV[i+1]] if 'binning' is 'edges', at energy_keV[i] if 'points'.",
+      "type": "object",
+      "required": ["binning", "energy_keV", "dn_de"],
+      "additionalProperties": false,
+      "properties": {
+        "binning": {"enum": ["edges", "points"]},
+        "energy_keV": {"type": "array", "items": {"type": "number"}},
+        "dn_de": {"type": "array", "items": {"type": "number"}},
+        "dn_de_unc": {"type": "array", "items": {"$ref": "#/$defs/num"}},
+        "normalisation": {"description": "Integral of dn_de, i.e. betas per decay of the parent", "$ref": "#/$defs/num"}
+      }
+    }
+  },
+  "properties": {
+    "schema_version": {"const": 1},
+    "nuclide": {
+      "type": "object",
+      "required": ["name", "Z", "A", "level_keV", "half_life_s"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {"type": "string", "pattern": "^[A-Z][a-z]?-[0-9]+(m[0-9]?)?$", "description": "e.g. Lu-177, Tc-99m, Ir-192m2"},
+        "Z": {"type": "integer"},
+        "A": {"type": "integer"},
+        "level_keV": {"type": "number", "description": "0 for the ground state"},
+        "half_life_s": {"$ref": "#/$defs/num"},
+        "half_life_unc_s": {"$ref": "#/$defs/num"},
+        "name_in_source": {"type": "string"}
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["database", "evaluation", "url", "extraction_date", "provides"],
+      "additionalProperties": false,
+      "properties": {
+        "database": {"enum": ["icrp107", "ensdf", "ddep"]},
+        "evaluation": {"type": "string", "description": "e.g. 'ENSDF, F.G. Kondev' or 'CEA/LNE-LNHB - 2025'"},
+        "evaluation_date": {"type": ["string", "null"], "description": "ISO date or year of the evaluation (ENSDF: publication cut-off)"},
+        "url": {"type": "string"},
+        "raw": {"type": "string", "description": "raw file(s) of this repo the values come from"},
+        "extraction_date": {"type": "string", "description": "date of the download (ISO)"},
+        "provides": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "Emission types and spectra this source gives at all. A type listed here but absent from 'emissions' means: none for this nuclide. A type not listed means: unknown in this source."
+        }
+      }
+    },
+    "decay_modes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["mode", "fraction", "daughter"],
+        "additionalProperties": false,
+        "properties": {
+          "mode": {"enum": ["B-", "2B-", "B+EC", "EC", "B+", "IT", "A", "SF", "other"]},
+          "fraction": {"$ref": "#/$defs/num"},
+          "fraction_unc": {"$ref": "#/$defs/num"},
+          "daughter": {"type": ["string", "null"]}
+        }
+      }
+    },
+    "emissions": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "gamma": {"$ref": "#/$defs/table"},
+        "X": {"$ref": "#/$defs/table"},
+        "annihilation": {"$ref": "#/$defs/table"},
+        "beta-": {"$ref": "#/$defs/table"},
+        "beta+": {"$ref": "#/$defs/table"},
+        "ce": {"$ref": "#/$defs/table"},
+        "auger": {"$ref": "#/$defs/table"},
+        "alpha": {"$ref": "#/$defs/table"},
+        "alpha_recoil": {"$ref": "#/$defs/table"},
+        "fission_fragment": {"$ref": "#/$defs/table"},
+        "neutron": {"$ref": "#/$defs/table"}
+      }
+    },
+    "spectra": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "beta-": {"$ref": "#/$defs/spectrum"},
+        "beta+": {"$ref": "#/$defs/spectrum"},
+        "neutron": {"$ref": "#/$defs/spectrum"}
+      }
+    }
+  }
+}

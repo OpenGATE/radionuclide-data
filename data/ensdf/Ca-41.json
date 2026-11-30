@@ -1,0 +1,51 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ca-41",
+  "Z": 20,
+  "A": 41,
+  "level_keV": 0,
+  "half_life_s": 3136758441874.445,
+  "half_life_unc_s": 47335388961.888,
+  "name_in_source": "41ca level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, C.D. Nesaraja and E.A. McCutchan",
+  "evaluation_date": "2015-09-30",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=41ca&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "K-41"
+  }
+ ],
+ "emissions": {
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [0.311, null, 0.002840983964, 0.0005651409120551538, "L"],
+    [3.311, null, 0.03822374613055766, 0.0010906985161377375, "KA2"],
+    [3.314, null, 0.0756157193482842, 0.0021250079296279975, "KA1"],
+    [3.591, null, 0.013945334521158128, 0.00047717621914885246, "KB"],
+    [3.591, null, 0.013945334521158128, 0.00047717621914885246, "KpB1"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [0.29, null, 1.566763416036, 0.005381642459228533, "L"],
+    [2.933, null, 0.6077898412698413, 0.003734760307238274, "KLL"],
+    [3.217, null, 0.7658152, 0.0035744, "K"],
+    [3.251, null, 0.14890851111111111, 0.003173715025452921, "KLX"],
+    [3.561, null, 0.00911684761904762, 0.0003689518323421262, "KXY"]
+   ]
+  }
+ }
+}

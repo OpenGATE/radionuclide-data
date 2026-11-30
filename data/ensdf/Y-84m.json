@@ -1,0 +1,81 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Y-84m",
+  "Z": 39,
+  "A": 84,
+  "level_keV": 67,
+  "half_life_s": 4.6,
+  "half_life_unc_s": 0.2,
+  "name_in_source": "84y level 67 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, B. Singh and A. Negret and and K. Zuber",
+  "evaluation_date": "2009-09-30",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=84y&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Sr-84"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [617, null, null, null, 2072, 1454, null, null, null],
+    [660, null, null, null, 1454, 793.0, null, null, null],
+    [711, null, null, null, 1504, 793.0, null, null, null],
+    [793, 0.3, 0.30, 0.0003, 793.0, 0, "E2", 0.0010, null],
+    [1279, null, null, null, 2072, 793.0, null, null, null],
+    [1454, null, null, null, 1454, 0, null, null, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [1.89, null, 0.00030679888744, null, "L"],
+    [14.098, null, 0.0019347541580653754, null, "KA2"],
+    [14.165, null, 0.003717106931921951, null, "KA1"],
+    [15.898, null, 0.0009178022212501544, null, "KpB1"],
+    [15.955, null, 0.0010371165100126743, null, "KB"],
+    [16.085, null, 0.00011931428876252008, null, "KpB2"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [776.892, null, 0.0002697, null, "K"],
+    [790.781, null, 0.00002973, null, "L"],
+    [792.639, null, 0.000004989, null, "M"],
+    [792.96, null, 6.234E-7, null, "N"],
+    [792.96, null, 6.63E-7, null, "N+"],
+    [792.99431, null, 3.981E-8, null, "O"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [1.706, null, 0.01140308231256, null, "L"],
+    [11.946, null, 0.0020858302277432714, null, "KLL"],
+    [13.844, null, 0.0007654996935817807, null, "KLX"],
+    [13.875, null, 0.0029216224, null, "K"],
+    [15.733, null, 0.00007029247867494825, null, "KXY"]
+   ]
+  },
+  "beta+": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV", "log_ft", "log_ft_unc"],
+   "data": [
+    [2317.9, 2.5, 0.30, 0.10, 793.0, 4.6, 0.2],
+    [2703.1, 2.5, 0.69, 0.10, 0, 4.5, 0.1]
+   ]
+  }
+ }
+}

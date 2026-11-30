@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Re-175",
+  "Z": 75,
+  "A": 175,
+  "level_keV": 0,
+  "half_life_s": 353.4,
+  "half_life_unc_s": 3,
+  "name_in_source": "175re level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, Jin Wu",
+  "evaluation_date": "2024-10-29",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=175re&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "W-175"
+  }
+ ],
+ "emissions": {
+
+ }
+}

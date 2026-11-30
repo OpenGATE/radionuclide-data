@@ -1,0 +1,42 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Sn-128m2",
+  "Z": 50,
+  "A": 128,
+  "level_keV": 2491.89,
+  "half_life_s": 0.00000291,
+  "half_life_unc_s": 1.4E-7,
+  "name_in_source": "128sn level 2491.89 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, ZOLTAN ELEKES AND JANOS TIMAR",
+  "evaluation_date": "2015-02-28",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=128sn&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Sn-128"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [79, null, null, null, 2492, 2413, null, null, null],
+    [91, null, null, null, 2092, 2001, "E3", 26.5, null],
+    [120, null, null, null, 2121, 2001, null, null, null],
+    [321, null, null, null, 2413, 2092, null, null, null],
+    [832, null, null, null, 2001, 1169, null, null, null],
+    [1169, null, null, null, 1169, 0.0, null, null, null]
+   ]
+  }
+ }
+}

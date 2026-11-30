@@ -1,0 +1,49 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Bi-194m2",
+  "Z": 83,
+  "A": 194,
+  "level_keV": 161,
+  "half_life_s": 115,
+  "half_life_unc_s": 4,
+  "name_in_source": "194bi level 161 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, Balraj Singh and {+1} and Jun Chen{+2}",
+  "evaluation_date": "2020-10-15",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=194bi&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 0.002,
+   "fraction_unc": 0.0007,
+   "daughter": "Tl-190"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [63.9, 0.4, null, null, 389.1, 325.2, "M1", 5.81, null],
+    [112.2, 0.8, null, null, 195, 83, "M1(+E2)", 4.9, null],
+    [272.4, null, null, null, 661.5, 389.1, null, null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [5335, 5, 0.000003, 0.0000012093386622447824, 661.5],
+    [5599, 5, 0.00183, 0.0006405499590195912, 389.1],
+    [5660, 5, 0.00004, 0.000014560219778561037, 325.2],
+    [5781, 5, 0.000054, 0.00001931864384474231, 195],
+    [5892, 5, 0.000072, 0.0000255154854941073, 83]
+   ]
+  }
+ }
+}

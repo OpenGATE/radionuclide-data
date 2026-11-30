@@ -1,0 +1,87 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ho-170m",
+  "Z": 67,
+  "A": 170,
+  "level_keV": 120,
+  "half_life_s": 43,
+  "half_life_unc_s": 2,
+  "name_in_source": "170ho level 120 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, C.M. Baglin{+1} and E.A. McCutchan{+2} and S. Basunia{+1",
+  "evaluation_date": "2018-10-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=170ho&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Er-170"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [78.7, 0.2, null, null, 78.58, 0.0, "E2", 7.45, null],
+    [181.6, 0.2, null, null, 260.12, 78.58, "E2", 0.348, null],
+    [482, 0.3, null, null, 1982.6, 1500.6, null, null, null],
+    [540.9, 0.2, null, null, 1500.6, 959.77, null, null, null],
+    [699.8, 0.3, null, null, 959.77, 260.12, "E2", 0.00728, null],
+    [812.3, 0.2, null, null, 890.90, 78.58, "(E2)", 0.00522, null],
+    [881.2, 0.2, null, null, 959.77, 78.58, "E2+M1", 0.0081, null],
+    [959.4, 0.5, null, null, 959.77, 0.0, "E2", 0.00366, null],
+    [1022.7, 0.4, null, null, 1982.6, 959.77, null, null, null],
+    [1187.5, 0.3, null, null, 1266.1, 78.58, "E1", 0.001018, null],
+    [1226.3, 0.7, null, null, 1304.9, 78.58, null, null, null],
+    [1245.2, 0.4, null, null, 1323.8, 78.58, null, null, null],
+    [1337.4, 0.3, null, null, 1415.80, 78.58, "D+Q", null, null],
+    [1415.6, 0.3, null, null, 1415.80, 0.0, null, null, null],
+    [1663.8, 0.8, null, null, 1742.4, 78.58, null, null, null],
+    [1894, 0.3, null, null, 1972.60, 78.58, null, null, null],
+    [1940.1, 0.3, null, null, 2018.7, 78.58, null, null, null],
+    [1960.7, 0.4, null, null, 2039.3, 78.58, null, null, null],
+    [1972.6, 0.3, null, null, 1972.60, 0.0, "D", null, null],
+    [1992.5, 0.5, null, null, 2071.1, 78.58, "D+Q", null, null],
+    [2039.3, 0.4, null, null, 2039.3, 0.0, "D", null, null],
+    [2132.8, 0.6, null, null, 2132.8, 0.0, "D", null, null],
+    [2606.1, 0.4, null, null, 2684.8, 78.58, null, null, null],
+    [2621.4, 0.6, null, null, 2700.0, 78.58, null, null, null],
+    [2646.5, 0.4, null, null, 3606.2, 959.77, null, null, null],
+    [2684.8, 0.4, null, null, 2684.8, 0.0, null, null, null],
+    [2715.1, 0.8, null, null, 3606.2, 890.9, null, null, null],
+    [2789.2, 1.5, null, null, 2789.2, 0.0, "M1", 0.001352, null]
+   ]
+  },
+  "beta-": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "max_energy_keV", "max_energy_unc_keV", "level_end_keV", "log_ft", "log_ft_unc"],
+   "data": [
+    [112, 29, 0.01, 0.002, 384, 86, 3606.2, null, null],
+    [454, 36, 0.0019, 0.0006, 1201, 86, 2789.2, null, null],
+    [454, 36, 0.0013, 0.0006, 1290, 86, 2700.0, null, null],
+    [461, 36, 0.014, 0.003, 1305, 86, 2684.8, null, null],
+    [695, 38, 0.0019, 0.0006, 1857, 86, 2132.8, null, null],
+    [722, 38, 0.0076, 0.0017, 1919, 86, 2071.1, null, null],
+    [736, 38, 0.0089, 0.002, 1951, 86, 2039.3, null, null],
+    [760, 38, 0.043, 0.009, 2007, 86, 1982.6, null, null],
+    [765, 38, 0.13, 0.03, 2017, 86, 1972.60, null, null],
+    [974, 39, 0.015, 0.004, 2489, 86, 1500.6, null, null],
+    [1011, 39, 0.017, 0.004, 2574, 86, 1415.80, null, null],
+    [1052, 39, 0.0041, 0.0012, 2666, 86, 1323.8, null, null],
+    [1061, 39, 0.021, 0.005, 2685, 86, 1304.9, null, null],
+    [1078, 39, 0.04, 0.008, 2724, 86, 1266.1, null, null],
+    [1216, 39, 0.007, 0.004, 3030, 86, 959.77, null, null],
+    [1247, 39, 0.16, 0.03, 3099, 86, 890.90, null, null],
+    [1616, 40, 0.14, 0.14, 3911, 86, 78.58, null, null],
+    [1652, 40, 0.36, null, 3990, 86, 0.0, 5.79, null]
+   ]
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Cm-240",
+  "Z": 96,
+  "A": 240,
+  "level_keV": 0,
+  "half_life_s": 2626560,
+  "half_life_unc_s": 319680,
+  "name_in_source": "240cm level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, Shaofei Zhu",
+  "evaluation_date": "2022-04-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=240cm&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 0.995,
+   "fraction_unc": null,
+   "daughter": "Pu-236"
+  },
+  {
+   "mode": "EC",
+   "fraction": 0.005,
+   "fraction_unc": null,
+   "daughter": null
+  },
+  {
+   "mode": "SF",
+   "fraction": 3.9E-8,
+   "fraction_unc": 8E-9,
+   "daughter": null
+  }
+ ],
+ "emissions": {
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [5989, null, 0.00013958, 4.2E-7, 305.80],
+    [6147, null, 0.00051844, 0.00000156, 147.45],
+    [6247.7, 0.5, 0.288133, 0.008022983547284639, 44.63],
+    [6290.5, 0.5, 0.708867, 0.008256286392803971, 0.0]
+   ]
+  }
+ }
+}

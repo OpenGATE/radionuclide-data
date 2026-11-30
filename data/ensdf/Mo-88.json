@@ -1,0 +1,39 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Mo-88",
+  "Z": 42,
+  "A": 88,
+  "level_keV": 0,
+  "half_life_s": 480,
+  "half_life_unc_s": 12,
+  "name_in_source": "88mo level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, E.A. McCutchan and A.A. Sonzogni",
+  "evaluation_date": "2013-11-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=88mo&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Nb-88"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [80, 0.5, null, null, "80.0+X", "0.0+X", null, null, null],
+    [90.7, null, null, null, "170.7+X", "80.0+X", null, null, null],
+    [170.7, 0.5, null, null, "170.7+X", "0.0+X", null, null, null]
+   ]
+  }
+ }
+}

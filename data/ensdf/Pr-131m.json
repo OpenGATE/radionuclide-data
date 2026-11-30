@@ -1,0 +1,100 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Pr-131m",
+  "Z": 59,
+  "A": 131,
+  "level_keV": 152.4,
+  "half_life_s": 5.73,
+  "half_life_unc_s": 0.2,
+  "name_in_source": "131pr level 152.4 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, YU. KHAZOV and I. MITROPOLSKY and A. RODIONOV",
+  "evaluation_date": "2006-07-17",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=131pr&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 0.964,
+   "fraction_unc": 0.012,
+   "daughter": "Pr-131"
+  },
+  {
+   "mode": "B+EC",
+   "fraction": 0.036,
+   "fraction_unc": 0.012,
+   "daughter": "Ce-131"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [64.8, 0.3, 0.00318, 0.00004, 152.4, 87.60, "E3", 302, null],
+    [85, null, null, null, 384.61, 300.27, null, null, null],
+    [87.6, 0.2, 0.329, 0.004, 87.60, 0.0, "M1", 1.93, null],
+    [119, null, null, null, 300.27, 181.4, null, null, null],
+    [138.29, 0.09, null, null, 300.27, 161.98, null, null, null],
+    [161.98, 0.05, null, null, 161.98, 0.0, "E1", null, null],
+    [203.2, 0.3, null, null, 384.61, 181.4, null, null, null],
+    [222.63, 0.1, null, null, 384.61, 161.98, null, null, null],
+    [300.5, 0.4, null, null, 600.53, 300.27, null, null, null],
+    [302.4, 0.4, null, null, 902.6, 600.53, null, null, null],
+    [336.4, 0.2, null, null, 636.68, 300.27, null, null, null],
+    [349, null, null, null, 985.7, 636.68, null, null, null],
+    [385, 0.2, null, null, 384.61, 0.0, null, null, null],
+    [386.5, 0.3, null, null, 548.5, 161.98, null, null, null],
+    [386.5, 0.3, null, null, 687.0, 300.27, null, null, null],
+    [405, null, null, null, 588.7, 181.4, null, null, null],
+    [426.8, 0.4, null, null, 588.7, 161.98, null, null, null],
+    [438.56, 0.11, null, null, 600.53, 161.98, null, null, null],
+    [474.7, 0.4, null, null, 636.68, 161.98, null, null, null],
+    [525.3, 0.4, null, null, 687.0, 161.98, null, null, null],
+    [601.1, 0.4, null, null, 985.7, 384.61, null, null, null],
+    [740.2, 0.4, null, null, 902.6, 161.98, null, null, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [5.637, null, 0.1697246421552, 0.007406995242223544, "L"],
+    [35.551, null, 0.15174467527244252, 0.0047246747545779066, "KA2"],
+    [36.027, null, 0.27710861079700972, 0.008534712915957375, "KA1"],
+    [40.857, null, 0.08430244930776096, 0.0027503190968749597, "KpB1"],
+    [41.266, null, 0.10588387633054777, 0.003428587495469457, "KB"],
+    [41.766, null, 0.021581427022786808, 0.0008206117221229756, "KpB2"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [22.805, null, 0.0452116, 0.0014622462172972103, "K"],
+    [45.605, null, 0.53984, 0.017712282292240038, "K"],
+    [57.961, null, 0.701792, 0.022936803613406993, "L"],
+    [63.291, null, 0.167736, 0.006149341428153099, "M"],
+    [64.493, null, 0.0455008, 0.001552972942455856, "N"],
+    [64.759, null, 0.0049608, null, "O"],
+    [80.761, null, 0.0744208, 0.0024921801540017127, "L"],
+    [86.091, null, 0.0156168, 0.00051972623562795056, "M"],
+    [87.293, null, 0.00428016, 0.00014509638176053875, "N"],
+    [87.559, null, 0.000555681, null, "O"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [4.88, null, 1.1160681014448, 0.025029250517725474, "L"],
+    [29.188, null, 0.032356551511254024, 0.0018006856684060796, "KLL"],
+    [34.834, null, 0.015984136446559487, 0.0009041309614012814, "KLX"],
+    [35.132, null, 0.0503144376, 0.002795118877859931, "K"],
+    [40.462, null, 0.0019737496421864956, 0.00011650248727861726, "KXY"]
+   ]
+  }
+ }
+}

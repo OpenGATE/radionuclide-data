@@ -1,0 +1,46 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Es-245",
+  "Z": 99,
+  "A": 245,
+  "level_keV": 0,
+  "half_life_s": 66.6,
+  "half_life_unc_s": 6,
+  "name_in_source": "245es level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, C.D. NESARAJA",
+  "evaluation_date": "2015-09-30",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=245es&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 0.54,
+   "fraction_unc": 0.07,
+   "daughter": "Bk-241"
+  },
+  {
+   "mode": "EC",
+   "fraction": 0.60,
+   "fraction_unc": 0.10,
+   "daughter": null
+  }
+ ],
+ "emissions": {
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [7654, 6, 0.012, 0.005, 128],
+    [7699, 5, 0.052, 0.020615528128088303, 82],
+    [7730, 1, 0.316, 0.08256512580987206, 51],
+    [7780, 3, 0.02, 0.006403124237432849, 0.0]
+   ]
+  }
+ }
+}

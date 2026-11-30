@@ -1,0 +1,47 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Cd-105m",
+  "Z": 48,
+  "A": 105,
+  "level_keV": 2517.6,
+  "half_life_s": 0.0000045,
+  "half_life_unc_s": 5E-7,
+  "name_in_source": "105cd level 2517.6 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, S. LALKOVSKI and J. TIMAR and Z. ELEKES",
+  "evaluation_date": "2019-04-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=105cd&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": null,
+   "fraction_unc": null,
+   "daughter": "Cd-105"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [126.8, null, null, null, 2516.6, 2389.8, "E2", 0.642, null],
+    [131.2, null, null, null, 131.3, 0.0, "M1", 0.217, null],
+    [260.2, null, null, null, 260.1, 0.0, null, null, null],
+    [510.2, null, null, null, 770.3, 260.1, null, null, null],
+    [639, null, null, null, 770.3, 131.3, null, null, null],
+    [667.8, null, null, null, 799.1, 131.3, null, null, null],
+    [704.5, null, null, null, 2389.8, 1685.4, null, null, null],
+    [778.3, null, null, null, 1577.6, 799.1, null, null, null],
+    [807.4, null, null, null, 1577.6, 770.3, null, null, null],
+    [812.1, null, null, null, 2389.8, 1577.6, null, null, null],
+    [886.3, null, null, null, 1685.4, 799.1, null, null, null]
+   ]
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Pr-135",
+  "Z": 59,
+  "A": 135,
+  "level_keV": 0,
+  "half_life_s": 1440,
+  "half_life_unc_s": 60,
+  "name_in_source": "135pr level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, BALRAJ SINGH and ALEXANDER A. RODIONOV and YURI L. KHAZOV",
+  "evaluation_date": "2008-01-22",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=135pr&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Ce-135"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [82.64, 0.07, null, null, 82.67, 0.0, "M1+E2", 2.19, null],
+    [213.45, 0.06, null, null, 296.12, 82.67, null, null, null],
+    [213.45, 0.06, null, null, 296.09, 82.67, "M1", 0.1429, null],
+    [296.12, 0.05, null, null, 296.09, 0.0, "E2", 0.0508, null],
+    [296.12, 0.05, null, null, 296.12, 0.0, "M1(+E2)", 0.0576, null],
+    [324.9, 0.2, null, null, 620.93, 296.12, "M1 E2", 0.042, null],
+    [324.9, 0.2, null, null, 620.93, 296.09, "M1 E2", 0.042, null],
+    [400.7, 0.5, null, null, 696.5, 296.12, "[M1 E2]", 0.024, null],
+    [400.7, 0.5, null, null, 696.5, 296.09, "[M1 E2]", 0.024, null],
+    [484.3, 0.3, null, null, 780.29, 296.09, "M1 E2", 0.014, null],
+    [484.3, 0.3, null, null, 780.29, 296.12, "M1 E2", 0.014, null],
+    [538.2, 0.2, null, null, 620.93, 82.67, "M1(+E2)", 0.0123, null],
+    [613.8, 0.2, null, null, 696.5, 82.67, "M1(+E2)", 0.0088, null],
+    [620.9, 0.2, null, null, 620.93, 0.0, "E2(+M1)", 0.0067, null],
+    [697.5, 0.2, null, null, 696.5, 0.0, "M1 E2", 0.0057, null],
+    [697.5, 0.2, null, null, 780.29, 82.67, "M1 E2", 0.0057, null],
+    [720.6, 0.8, null, null, 1016.83, 296.09, "M1(+E2)", 0.0058, null],
+    [724.4, 0.6, null, null, 806.90, 82.67, null, null, null],
+    [747, 1, null, null, 1367.4, 620.93, null, null, null],
+    [780.6, 1, null, null, 780.29, 0.0, "M1 E2", 0.0044, null],
+    [806.9, 0.2, null, null, 806.90, 0.0, null, null, null],
+    [934.1, 0.2, null, null, 1016.83, 82.67, "M1 E2", 0.0029, null],
+    [1016.9, 0.2, null, null, 1016.83, 0.0, null, null, null],
+    [1107, 1, null, null, 1728.7, 620.93, null, null, null],
+    [1143, 2, null, null, 1950.6, 806.90, null, null, null],
+    [1214.2, 0.8, null, null, 2020.6, 806.90, null, null, null],
+    [1284.6, 0.8, null, null, 1367.4, 82.67, null, null, null],
+    [1367.3, 0.6, null, null, 1367.4, 0.0, null, null, null],
+    [1432.9, 0.6, null, null, 1728.7, 296.09, null, null, null],
+    [1538.9, 0.4, null, null, 1834.9, 296.12, null, null, null],
+    [1538.9, 0.4, null, null, 1834.9, 296.09, null, null, null],
+    [1646, 0.8, null, null, 1728.7, 82.67, null, null, null],
+    [1751.9, 0.6, null, null, 1834.9, 82.67, null, null, null],
+    [1867, 2, null, null, 1950.6, 82.67, null, null, null],
+    [1937, 2, null, null, 2020.6, 82.67, null, null, null],
+    [1951, 1, null, null, 1950.6, 0.0, null, null, null],
+    [2020, 1, null, null, 2020.6, 0.0, null, null, null]
+   ]
+  }
+ }
+}

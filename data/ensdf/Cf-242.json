@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Cf-242",
+  "Z": 98,
+  "A": 242,
+  "level_keV": 0,
+  "half_life_s": 210,
+  "half_life_unc_s": 12,
+  "name_in_source": "242cf level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, E. BROWNE and J. K. TULI",
+  "evaluation_date": "2014-06-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=242cf&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 0.61,
+   "fraction_unc": 0.03,
+   "daughter": "Cm-238"
+  },
+  {
+   "mode": "B+EC",
+   "fraction": 0.39,
+   "fraction_unc": 0.03,
+   "daughter": null
+  },
+  {
+   "mode": "SF",
+   "fraction": 0.00014,
+   "fraction_unc": null,
+   "daughter": null
+  }
+ ],
+ "emissions": {
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [7358, 6, null, null, 35],
+    [7392, 4, null, null, 0.0]
+   ]
+  }
+ }
+}

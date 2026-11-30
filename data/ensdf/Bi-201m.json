@@ -1,0 +1,37 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Bi-201m",
+  "Z": 83,
+  "A": 201,
+  "level_keV": 846.35,
+  "half_life_s": 3510,
+  "half_life_unc_s": 66,
+  "name_in_source": "201bi level 846.35 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, HUANG XIAOLONG and ZHOU CHUNMEI",
+  "evaluation_date": "2002-01-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=201bi&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 0.003,
+   "fraction_unc": null,
+   "daughter": "Tl-197"
+  }
+ ],
+ "emissions": {
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [5240, 6, 0.003, 3E-7, 0]
+   ]
+  }
+ }
+}

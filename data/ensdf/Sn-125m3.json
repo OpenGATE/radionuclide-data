@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Sn-125m3",
+  "Z": 50,
+  "A": 125,
+  "level_keV": 2623.5,
+  "half_life_s": 2.3E-7,
+  "half_life_unc_s": 2E-8,
+  "name_in_source": "125sn level 2623.5 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, J. KATAKURA",
+  "evaluation_date": "2010-01-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=125sn&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": null,
+   "fraction_unc": null,
+   "daughter": "Sn-125"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [154, 0.3, null, null, 2462.8, 2308.7, null, null, null],
+    [161.3, 0.3, null, null, 2624.1, 2462.8, null, null, null],
+    [167, 0.3, null, null, 2060.1, 1893.4, null, null, null],
+    [326.7, 0.3, null, null, 2462.8, 2136.2, null, null, null],
+    [385.9, 0.3, null, null, 2462.8, 2076.7, null, null, null],
+    [402.9, 0.3, null, null, 2462.8, 2060.1, null, null, null],
+    [415.3, 0.3, null, null, 2308.7, 1893.4, null, null, null],
+    [661.5, 0.3, null, null, 1879.9, 1218.7, null, null, null],
+    [791.6, 0.3, null, null, 1879.9, 1088.0, null, null, null],
+    [805.5, 0.3, null, null, 1893.4, 1088.0, null, null, null],
+    [988.4, 0.3, null, null, 2076.7, 1088.0, null, null, null],
+    [1048.3, 0.3, null, null, 2136.2, 1088.0, null, null, null],
+    [1087.7, 0.3, null, null, 1088.0, 0.0, null, null, null],
+    [1219, 0.3, null, null, 1218.7, 0.0, null, null, null]
+   ]
+  }
+ }
+}

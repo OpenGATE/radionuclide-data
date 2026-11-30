@@ -1,0 +1,63 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Sb-124m2",
+  "Z": 51,
+  "A": 124,
+  "level_keV": 36.844,
+  "half_life_s": 1212,
+  "half_life_unc_s": 12,
+  "name_in_source": "124sb level 36.844 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, J. KATAKURA and Z.D. WU",
+  "evaluation_date": "2008-04-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=124sb&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Sb-124"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [10.863, 0.0011, 0.0000457, 0.00, 10.8624, 0.0, "[M2]", 2.19E+4, null],
+    [25.98, null, 0.0000337, 0.00, 36.8440, 10.8624, "E3", 2.97E+4, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [3.941, null, 0.1287608008, 0.005019953222738927, "L"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [6.160000000000001, null, 0.803406, 0.011424999999999998, "L"],
+    [9.914, null, 0.177316, 0.002285, "M"],
+    [10.706, null, 0.0337723, 0.00045700000000000005, "N"],
+    [10.848, null, 0.00294765, 0.000041129999999999995, "O"],
+    [21.277, null, 0.814192, 0.011398688, "L"],
+    [25.031, null, 0.186698, 0.002613772, "M"],
+    [25.823, null, 0.0339696, 0.0004718, "N"],
+    [25.965, null, 0.00212647, 0.00003033, "O"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [3.459, null, 1.4888371992, 0.015626749436492315, "L"]
+   ]
+  }
+ }
+}

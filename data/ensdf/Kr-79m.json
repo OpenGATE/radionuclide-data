@@ -1,0 +1,67 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Kr-79m",
+  "Z": 36,
+  "A": 79,
+  "level_keV": 129.77,
+  "half_life_s": 50,
+  "half_life_unc_s": 3,
+  "name_in_source": "79kr level 129.77 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, BALRAJ SINGH",
+  "evaluation_date": "2016-05-31",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=79kr&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Kr-79"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [130.01, 0.02, 0.277, 0.006, 130.01, 0.0, "E3", 2.61, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [1.648, null, 0.016901752, 0.00049213204714638324, "L"],
+    [12.596, null, 0.10851146748762703, 0.0012904165513424484, "KA2"],
+    [12.649, null, 0.20923923541771508, 0.0022746566161778445, "KA1"],
+    [14.169, null, 0.05013925971535059, 0.0006872170675707057, "KpB1"],
+    [14.209, null, 0.05519329709465793, 0.0007413834466350266, "KB"],
+    [14.313, null, 0.005054037379307339, 0.00016560207209325484, "KpB2"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [115.683, null, 0.572, 0.005, "K"],
+    [128.0854, null, 0.1289, 0.0021, "L"],
+    [129.7172, null, 0.0211, 0.0004, "M"],
+    [129.98249, null, 0.00178, 0.00003, "N"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [1.495, null, 0.769226248, 0.006407668396915409, "L"],
+    [10.724, null, 0.1445367412140575, 0.0021117327021857635, "KLL"],
+    [12.372, null, 0.05015424920127796, 0.0008514525984703734, "KLX"],
+    [12.388, null, 0.199056, 0.002874464123971632, "K"],
+    [14.02, null, 0.0043650095846645365, 0.00010764700601261185, "KXY"]
+   ]
+  }
+ }
+}

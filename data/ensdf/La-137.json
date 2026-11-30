@@ -1,0 +1,52 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "La-137",
+  "Z": 57,
+  "A": 137,
+  "level_keV": 0,
+  "half_life_s": 1893415558475.52,
+  "half_life_unc_s": 631138519491.84,
+  "name_in_source": "137la level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, E. BROWNE and J. K. TULI",
+  "evaluation_date": "2006-10-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=137la&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Ba-137"
+  }
+ ],
+ "emissions": {
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [4.966, null, 0.09579064, 0.0043698837578132443, "L"],
+    [31.816, null, 0.21485442295159235, 0.0014783758046573375, "KA2"],
+    [32.193, null, 0.3958261292402217, 0.002023474863222342, "KA1"],
+    [36.482, null, 0.11642927141228913, 0.001380304114585217, "KpB1"],
+    [36.827, null, 0.145769447808186, 0.0016271373868912276, "KB"],
+    [37.255, null, 0.02934017639589686, 0.0006781479978535312, "KpB2"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [4.316, null, 0.77503336, 0.005287816976484719, "L"],
+    [26.202, null, 0.05479139504563233, 0.0021993377725246369, "KLL"],
+    [31.173, null, 0.026135495436766623, 0.001084264686252788, "KLX"],
+    [31.435, null, 0.08405, 0.003362, "K"],
+    [36.133, null, 0.0031231095176010426, 0.00014155816516204097, "KXY"]
+   ]
+  }
+ }
+}

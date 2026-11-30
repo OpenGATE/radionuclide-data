@@ -1,0 +1,67 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Br-77m",
+  "Z": 35,
+  "A": 77,
+  "level_keV": 105.86,
+  "half_life_s": 256.8,
+  "half_life_unc_s": 6,
+  "name_in_source": "77br level 105.86 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, BALRAJ SINGH and NINEL NICA",
+  "evaluation_date": "2012-03-30",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=77br&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Br-77"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [105.87, 0.1, 0.137, 0.0019, 105.86, 0.0, "E3", 6.30, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [1.535, null, 0.01841828822, 0.0005695414248459634, "L"],
+    [11.879, null, 0.12189356664340677, 0.002638794079574131, "KA2"],
+    [11.925, null, 0.2352703467350063, 0.004965080260035364, "KA1"],
+    [13.345, null, 0.05580271687856194, 0.0012680990514630763, "KpB1"],
+    [13.377, null, 0.06011068662158692, 0.0013599533547913262, "KB"],
+    [13.469, null, 0.004307969743024982, 0.00016142066321282064, "KpB2"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [92.389, null, 0.66445, 0.013299786652424166, "K"],
+    [104.083, null, 0.169332, 0.0035057939985116066, "L"],
+    [105.608, null, 0.027126, 0.0005571781043795601, "M"],
+    [105.8462, null, 0.00203582, 0.00004129864835560602, "N"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [1.398, null, 0.93097801178, 0.015914272624287797, "L"],
+    [10.138, null, 0.18104108987035815, 0.004133260677725145, "KLL"],
+    [11.673, null, 0.06101084728631069, 0.001495051151608392, "KLX"],
+    [11.682, null, 0.2471754, 0.005616214140397426, "K"],
+    [13.207, null, 0.005123462843331136, 0.0001479062160302725, "KXY"]
+   ]
+  }
+ }
+}

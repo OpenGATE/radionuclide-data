@@ -1,0 +1,73 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Au-192m",
+  "Z": 79,
+  "A": 192,
+  "level_keV": 431.6,
+  "half_life_s": 0.16,
+  "half_life_unc_s": 0.02,
+  "name_in_source": "192au level 431.6 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, Coral M. Baglin",
+  "evaluation_date": "2012-06-15",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=192au&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Au-192"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [18, 0.6, null, null, 242.9, 224.9, null, null, null],
+    [31.61, 0.05, 0.0212, 0.0004, 31.61, 0.0, "M1+E2", 46.2, null],
+    [41, 0.3, null, null, 72.6, 31.61, "M1+E2", 18.9, null],
+    [59.8, 0.3, 0.00041, 0.000013, 431.6, 371.8, "E3", 2.44E+3, null],
+    [62.8, 0.3, null, null, 135.4, 72.6, "M2", 157, null],
+    [89.5, 0.3, null, null, 224.9, 135.4, "M1+E2", 9.91, null],
+    [103.8, 0.3, null, null, 135.4, 31.61, "E3", 103.3, null],
+    [107.5, 0.3, null, null, 242.9, 135.4, "E2", 3.86, null],
+    [128.9, 0.3, null, null, 371.8, 242.9, "M1+E2", 2.69, null],
+    [146.9, 0.3, null, null, 371.8, 224.9, "E2", 1.133, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [11.419, null, 0.505239, 0.021797937058354857, "L"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [17.254, null, 0.749, 0.01, "L"],
+    [28.18, null, 0.177, 0.005, "M"],
+    [30.846, null, 0.0524, 0.0013999999999999999, "N"],
+    [30.846, null, 0.0524, 0.0013999999999999999, "N+"],
+    [31.496, null, 0.00788, 0.00022, "O"],
+    [45.444, null, 0.724, 0.018, "L"],
+    [56.37, null, 0.214, 0.009, "M"],
+    [59.036, null, 0.062, 0.003, "N+"],
+    [59.036, null, 0.062, 0.003, "N"],
+    [59.686, null, 0.0084, 0.0004, "O"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [9.698, null, 0.967761, 0.024663455962212595, "L"]
+   ]
+  }
+ }
+}

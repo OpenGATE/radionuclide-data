@@ -1,0 +1,62 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Sn-107",
+  "Z": 50,
+  "A": 107,
+  "level_keV": 0,
+  "half_life_s": 174,
+  "half_life_unc_s": 3,
+  "name_in_source": "107sn level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, Jean Blachot",
+  "evaluation_date": "2008-03-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=107sn&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "In-107"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [362, null, null, null, 1491, 1129, null, null, null],
+    [421.8, null, null, null, 1423, 1001.3, null, null, null],
+    [428.5, null, null, null, 1107, 678.6, null, null, null],
+    [488.5, null, null, null, 1167, 678.6, null, null, null],
+    [678.6, 0.4, null, null, 678.6, 0.0, "M4", null, null],
+    [758, null, null, null, 1865, 1107, null, null, null],
+    [803, null, null, null, 1910, 1107, null, null, null],
+    [917, null, null, null, 2315, 1396, null, null, null],
+    [1001.3, 0.3, null, null, 1001.3, 0.0, null, null, null],
+    [1071, null, null, null, 2465, 1396, null, null, null],
+    [1129, null, null, null, 1129, 0.0, null, null, null],
+    [1186, null, null, null, 2315, 1129, null, null, null],
+    [1335, null, null, null, 2465, 1129, null, null, null],
+    [1358, null, null, null, 3223, 1865, null, null, null],
+    [1396, null, null, null, 1396, 0.0, null, null, null],
+    [1424, null, null, null, 1423, 0.0, null, null, null],
+    [1542, null, null, null, 1542, 0.0, null, null, null],
+    [1732, null, null, null, 3223, 1491, null, null, null],
+    [1808, null, null, null, 1808, 0.0, null, null, null],
+    [1911, null, null, null, 1910, 0.0, null, null, null],
+    [2094, null, null, null, 3223, 1129, null, null, null],
+    [2116, null, null, null, 3223, 1107, null, null, null],
+    [2316, null, null, null, 2315, 0.0, null, null, null],
+    [2465, null, null, null, 2465, 0.0, null, null, null],
+    [2547, null, null, null, 3223, 678.6, null, null, null],
+    [3225, null, null, null, 3223, 0.0, null, null, null]
+   ]
+  }
+ }
+}

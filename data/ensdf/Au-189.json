@@ -1,0 +1,71 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Au-189",
+  "Z": 79,
+  "A": 189,
+  "level_keV": 0,
+  "half_life_s": 1722,
+  "half_life_unc_s": 24,
+  "name_in_source": "189au level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, T.D. JOHNSON and BALRAJ SINGH",
+  "evaluation_date": "2017-04-15",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=189au&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Pt-189"
+  },
+  {
+   "mode": "A",
+   "fraction": 3E-7,
+   "fraction_unc": null,
+   "daughter": null
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [6.4, 0.04, null, null, 6.40, 0.0, null, 924, null],
+    [39.47, 0.03, null, null, 45.731, 6.40, "E2", 369, null],
+    [42.75, 0.05, null, null, 88.334, 45.731, "M1+E2", 18.7, null],
+    [45.69, 0.03, null, null, 45.731, 0.0, "M1+E2", 27, null],
+    [82.2, 0.5, null, null, 88.334, 6.40, "M1+E2", 11.6, null],
+    [88.41, 0.03, null, null, 88.334, 0.0, "M1+E2", 9.43, null],
+    [110.8, 0.5, null, null, 348.44, 237.5, "(E2)", 3.1, null],
+    [126.31, 0.05, null, null, 348.44, 222.29, "M1+E2", 3.08, null],
+    [134.26, 0.04, null, null, 222.29, 88.33, "M1+E2", 2.3, null],
+    [176.1, 0.5, null, null, 222.29, 45.731, "[M1]", 1.333, null],
+    [215.68, 0.05, null, null, 222.29, 6.40, "M1+E2", 0.54, null],
+    [221.95, 0.16, null, null, 222.29, 0.0, "E2", 0.253, null],
+    [225.7, 0.5, null, null, 447.64, 222.29, "M1(+E2)", 0.58, null],
+    [231.2, 0.5, null, null, 237.5, 6.40, "E2", 0.222, null],
+    [259.68, 0.1, null, null, 348.44, 88.33, "M1+E2", 0.25, null],
+    [302.4, 0.5, null, null, 348.44, 45.731, "[M1]", 0.299, null],
+    [342, 0.5, null, null, 348.44, 6.40, "[M1]", 0.214, null],
+    [348.15, 0.15, null, null, 348.44, 0.0, "M1(+E2)", 0.181, null],
+    [359.4, 0.5, null, null, 447.64, 88.33, "[M1]", 0.187, null],
+    [441.04, 0.14, null, null, 447.64, 6.40, "M1+E2", 0.062, null],
+    [447.77, 0.09, null, null, 447.64, 0.0, "M1(+E2)", 0.092, null],
+    [484.2, 0.5, null, null, 529.62, 45.731, null, null, null],
+    [523.4, 0.5, null, null, 529.62, 6.40, null, null, null],
+    [529.59, 0.11, null, null, 529.62, 0.0, "M1(+E2)", 0.052, null],
+    [631.2, 0.9, null, null, 1160.82, 529.62, "E1", 0.00511, null],
+    [713.24, 0.17, null, null, 1160.82, 447.64, "E1", 0.00401, null],
+    [812.8, 0.3, null, null, 1160.82, 348.44, "E1", 0.00311, null],
+    [1071.5, 0.6, null, null, 1160.82, 88.33, "E1", 0.00187, null],
+    [1160.6, 0.3, null, null, 1160.82, 0.0, "E1", 0.00163, null]
+   ]
+  }
+ }
+}

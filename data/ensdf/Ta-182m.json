@@ -1,0 +1,59 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ta-182m",
+  "Z": 73,
+  "A": 182,
+  "level_keV": 16.273,
+  "half_life_s": 0.283,
+  "half_life_unc_s": 0.003,
+  "name_in_source": "182ta level 16.273 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, BALRAJ SINGH",
+  "evaluation_date": "2015-07-15",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=182ta&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Ta-182"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [16.273, 0.004, 0.0000232, null, 16.273, 0.0, "(M2)", 4.30E+4, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [9.424, null, 0.202912, 0.008489606115715852, "L"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [4.589, null, 0.746, 0.008, "L"],
+    [13.561, null, 0.198, 0.004, "M"],
+    [15.703, null, 0.0557, 0.0011, "N"],
+    [15.703, null, 0.0557, 0.0011, "N+"],
+    [16.199, null, 0.00717, 0.00015, "O"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [8.064, null, 0.543088, 0.010062674197249954, "L"]
+   ]
+  }
+ }
+}

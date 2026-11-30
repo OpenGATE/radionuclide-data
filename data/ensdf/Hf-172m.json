@@ -1,0 +1,65 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Hf-172m",
+  "Z": 72,
+  "A": 172,
+  "level_keV": 2005.84,
+  "half_life_s": 1.63E-7,
+  "half_life_unc_s": 3E-9,
+  "name_in_source": "172hf level 2005.84 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, BALRAJ SINGH",
+  "evaluation_date": "1995-05-31",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=172hf&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": null,
+   "fraction_unc": null,
+   "daughter": "Hf-172"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [63.2, null, null, null, 1684.6, 1621.4, "[M1]", 2.62, null],
+    [87.5, null, null, null, 1684.6, 1597.4, "[E1]", 0.51, null],
+    [94.2, null, null, null, 1597.4, 1503.5, null, null, null],
+    [95.2, null, null, null, 95.2, 0.0, "E2", 4.3, null],
+    [127.7, null, null, null, 2005.8, 1878.0, "(E1)", 0.190, null],
+    [149.4, null, null, null, 2005.8, 1856.8, "[E2]", 0.80, null],
+    [172.4, null, null, null, 1856.8, 1684.6, "[E1]", 0.087, null],
+    [180.9, null, null, null, 1684.6, 1503.5, "[E1]", 0.077, null],
+    [193.4, null, null, null, 1878.0, 1684.6, "[M1]", 0.63, null],
+    [214, null, null, null, 309.2, 95.2, "E2", 0.232, null],
+    [221.6, null, null, null, 1684.6, 1462.8, "[M1]", 0.44, null],
+    [278.2, null, null, null, 2005.8, 1727.5, "[M1]", 0.234, null],
+    [319.1, null, null, null, 628.3, 309.2, "E2", 0.066, null],
+    [321, null, null, null, 2005.8, 1684.6, "[M2]", 0.61, null],
+    [353.4, null, null, null, 1856.8, 1503.5, "[M1]", 0.123, null],
+    [380, null, null, null, 1684.6, 1304.6, "[E2]", 0.040, null],
+    [408.4, null, null, null, 2005.8, 1597.4, "[E2]", 0.033, null],
+    [409.2, null, null, null, 1037.4, 628.3, "E2", 0.033, null],
+    [647.4, null, null, null, 1684.6, 1037.4, "[E2]", 0.010, null],
+    [834.3, null, null, null, 1462.8, 628.3, null, null, null],
+    [875.4, null, null, null, 1503.5, 628.3, null, null, null],
+    [968.2, null, null, null, 2005.8, 1037.4, null, null, null],
+    [993.1, null, null, null, 1621.4, 628.3, null, null, null],
+    [995.4, null, null, null, 1304.6, 309.2, null, null, null],
+    [1056.3, null, null, null, 1684.6, 628.3, null, null, null],
+    [1099.1, null, null, null, 1727.5, 628.3, null, null, null],
+    [1153.5, null, null, null, 1462.8, 309.2, null, null, null],
+    [1194.3, null, null, null, 1503.5, 309.2, null, null, null],
+    [1375.5, null, null, null, 1684.6, 309.2, null, null, null]
+   ]
+  }
+ }
+}

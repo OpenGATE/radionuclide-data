@@ -1,0 +1,68 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ag-103m",
+  "Z": 47,
+  "A": 103,
+  "level_keV": 134.45,
+  "half_life_s": 5.7,
+  "half_life_unc_s": 0.3,
+  "name_in_source": "103ag level 134.45 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, D. DE FRENNE",
+  "evaluation_date": "2009-03-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=103ag&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Ag-103"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [134.44, 0.04, 0.214, 0.005, 134.4, 0.0, "E3", 3.67, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [3.218, null, 0.03851899656, 0.00850079511077793, "L"],
+    [21.99, null, 0.08642393282971335, 0.03564880729458862, "KA2"],
+    [22.163, null, 0.16291033521152375, 0.06719412011831333, "KA1"],
+    [25.03, null, 0.04513077679622052, 0.018619458123424644, "KpB1"],
+    [25.211, null, 0.05298353195876289, 0.021857566579758174, "KB"],
+    [25.454, null, 0.007852755162542371, 0.0032510822508442877, "KpB2"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [108.92, null, 0.3638, 0.15004096107396807, "K"],
+    [130.628, null, 0.31, 0.0093, "L"],
+    [133.716, null, 0.0491986, 0.0013380214086478587, "M"],
+    [134.339, null, 0.0077896, 0.00021112318678913503, "N"],
+    [134.43242, null, 0.00006741, 0.000001792585004957924, "O"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [2.852, null, 0.62218420344, 0.13649828121715094, "L"],
+    [18.351, null, 0.04182178083123597, 0.017277200103835515, "KLL"],
+    [21.57, null, 0.017774256853275288, 0.007344715401280578, "KLX"],
+    [21.697, null, 0.0614822, 0.02539864409235265, "K"],
+    [24.786, null, 0.0018861623154887422, 0.0007797514782360866, "KXY"]
+   ]
+  }
+ }
+}

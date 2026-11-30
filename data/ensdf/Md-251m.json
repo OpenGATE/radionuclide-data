@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Md-251m",
+  "Z": 101,
+  "A": 251,
+  "level_keV": 844,
+  "half_life_s": 1.4,
+  "half_life_unc_s": 0.3,
+  "name_in_source": "251md level 844 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, C. Morse",
+  "evaluation_date": "2022-09-23",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=251md&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Md-251"
+  }
+ ],
+ "emissions": {
+
+ }
+}

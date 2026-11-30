@@ -1,0 +1,56 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Bi-212m",
+  "Z": 83,
+  "A": 212,
+  "level_keV": 239,
+  "half_life_s": 1500,
+  "half_life_unc_s": 12,
+  "name_in_source": "212bi level 239 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, K. Auranen and E.A. McCutchan",
+  "evaluation_date": "2020-08-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=212bi&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 0.33,
+   "fraction_unc": 0.01,
+   "daughter": "Po-212"
+  },
+  {
+   "mode": "A",
+   "fraction": 0.67,
+   "fraction_unc": 0.01,
+   "daughter": "Tl-208"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [120, 1, null, null, 1474, 1354, null, null, null],
+    [223, 1, null, null, 1354, 1131, null, null, null],
+    [275, 1, null, null, 1749, 1474, null, null, null],
+    [404, 1, null, null, 1131, 727, null, null, null],
+    [727, 1, null, null, 727, 0.0, null, null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [5750, null, 0.00469, 0.0020112185361118767, 621],
+    [6010, null, 0.05025, 0.010077946219344496, 328.04],
+    [6300, null, 0.25996, 0.01077297080660669, 39.857],
+    [6340, null, 0.34974, 0.011324791388807125, 0.0]
+   ]
+  }
+ }
+}

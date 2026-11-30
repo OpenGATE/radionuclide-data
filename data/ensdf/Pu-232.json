@@ -1,0 +1,65 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Pu-232",
+  "Z": 94,
+  "A": 232,
+  "level_keV": 0,
+  "half_life_s": 2028,
+  "half_life_unc_s": 42,
+  "name_in_source": "232pu level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, E. BROWNE",
+  "evaluation_date": "2004-11-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=232pu&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 0.90,
+   "fraction_unc": null,
+   "daughter": "Np-232"
+  },
+  {
+   "mode": "A",
+   "fraction": 0.10,
+   "fraction_unc": null,
+   "daughter": "U-228"
+  }
+ ],
+ "emissions": {
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [17.136, null, 0.317955442, null, "L"],
+    [97.078, null, 0.17335190008611672, null, "KA2"],
+    [101.068, null, 0.2759501752405551, null, "KA1"],
+    [114.16, null, 0.1006249439533692, null, "KpB1"],
+    [115.608, null, 0.13523992467332821, null, "KB"],
+    [117.47, null, 0.034614980719959005, null, "KpB2"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [14.172, null, 0.304266558, null, "L"],
+    [45.256, null, 0.00620921422663358, null, "KLX"],
+    [59.182, null, 0.017458, null, "K"],
+    [78.641, null, 0.01031430934656741, null, "KLL"],
+    [112.78, null, 0.0009344764267990073, null, "KXY"]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [6542, 10, 0.0759, 0.022897379762758883, 59],
+    [6600, 10, 0.1541, 0.04181255792223193, 0.0]
+   ]
+  }
+ }
+}

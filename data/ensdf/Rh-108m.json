@@ -1,0 +1,57 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Rh-108m",
+  "Z": 45,
+  "A": 108,
+  "level_keV": 0,
+  "half_life_s": 360,
+  "half_life_unc_s": 18,
+  "name_in_source": "108rh level 0+X keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, Jean Blachot",
+  "evaluation_date": "2008-07-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=108rh&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Pd-108"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [327.6, 0.3, 0.05262, 0.00881605921032748, 2864.4, 2536.4, null, null, null],
+    [404.3, 0.2, 0.2631, 0.026692060617344624, 1335.67, 931.29, null, null, null],
+    [434.2, 0.1, 0.877, 0.015, 434.21, 0, null, null, null],
+    [497.4, 0.2, 0.19294, 0.009370320165287843, 931.29, 434.21, null, null, null],
+    [581.1, 0.2, 0.59636, 0.0450206896881867, 2864.4, 2283.0, null, null, null],
+    [614.3, 0.4, 0.21048, 0.017905630399402308, 1048.98, 434.21, null, null, null],
+    [723.3, 0.5, 0.10524, 0.01763211842065496, 1772.3, 1048.98, null, null, null],
+    [901.3, 0.2, 0.28064, 0.026744272283986343, 1335.67, 434.21, null, null, null],
+    [931.6, 0.2, 0.12278, 0.0176652653532292, 931.29, 0, null, null, null],
+    [947.5, 0.4, 0.49112, 0.02761840147437936, 2283.0, 1335.67, null, null, null],
+    [1092.5, 0.3, 0.04385, 0.017556027454979672, 2864.4, 1772.3, null, null, null],
+    [1234.3, 0.3, 0.0877, 0.017604022267652357, 2283.0, 1048.98, null, null, null],
+    [2102.2, 0.5, 0.2631, 0.0440802960516374, 2536.4, 434.21, null, null, null]
+   ]
+  },
+  "beta-": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "max_energy_keV", "max_energy_unc_keV", "level_end_keV", "log_ft", "log_ft_unc"],
+   "data": [
+    [594, null, 0.68, 0.05, 1646, 110, 2864.4, 4.84, 0.09],
+    [741, null, 0.21, 0.05, 1974, 110, 2536.4, 5.6, 0.1],
+    [1093, null, 0.061, 0.025, 2738, 110, 1772.3, 6.8, 0.3]
+   ]
+  }
+ }
+}

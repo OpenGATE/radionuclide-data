@@ -1,0 +1,67 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Br-72m",
+  "Z": 35,
+  "A": 72,
+  "level_keV": 100.76,
+  "half_life_s": 10.6,
+  "half_life_unc_s": 0.3,
+  "name_in_source": "72br level 100.76 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, D. Abriola(a) and A.A. Sonzogni",
+  "evaluation_date": "2009-05-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=72br&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Br-72"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [101.3, 0.3, 0.466, 0.005, 100.76, 0.0, "(M2)", 1.145, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [1.535, null, 0.011689276, 0.0003248814777730488, "L"],
+    [11.879, null, 0.08438714825188821, 0.0011513472187174142, "KA2"],
+    [11.925, null, 0.16287810895944453, 0.0020786268950386588, "KA1"],
+    [13.345, null, 0.038632327133928053, 0.0005908461044829299, "KpB1"],
+    [13.377, null, 0.0416147427886673, 0.0006302265482642518, "KB"],
+    [13.469, null, 0.0029824156547392455, 0.00009987828010293697, "KpB2"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [87.819, null, 0.46, 0.005, "K"],
+    [99.513, null, 0.0625, 0.0012, "L"],
+    [101.038, null, 0.01008, 0.00021, "M"],
+    [101.2762, null, 0.000912, 0.000019, "N"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [1.398, null, 0.590850724, 0.006153363874711132, "L"],
+    [10.138, null, 0.12533509118874973, 0.001936539023961987, "KLL"],
+    [11.673, null, 0.04223792573060866, 0.0007531829414686177, "KLX"],
+    [11.682, null, 0.17112, 0.0026163333120992055, "K"],
+    [13.207, null, 0.0035469830806416175, 0.00008325085973792373, "KXY"]
+   ]
+  }
+ }
+}

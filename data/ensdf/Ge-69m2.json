@@ -1,0 +1,67 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ge-69m2",
+  "Z": 32,
+  "A": 69,
+  "level_keV": 397.96,
+  "half_life_s": 0.00000281,
+  "half_life_unc_s": 5E-8,
+  "name_in_source": "69ge level 397.96 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, C.D. NESARAJA",
+  "evaluation_date": "2023-04-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=69ge&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Ge-69"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [397.97, 0.03, 0.9913, 0.0001, 397.96, 0, "M2", 0.00874, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [1.221, null, 0.0001477854, 0.0000046718582805988456, "L"],
+    [9.856, null, 0.0012416085770907012, 0.000020965788480549487, "KA2"],
+    [9.887, null, 0.002411358665936495, 0.000038998652897505454, "KA1"],
+    [11.026, null, 0.00053936668979726404, 0.000009686808751481532, "KpB1"],
+    [11.038, null, 0.00055123275697280386, 0.000009892716418120151, "KB"],
+    [11.099, null, 0.000011866067175539808, 4.3354911191707636E-7, "KpB2"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [386.863, null, 0.0077, 0.00011, "K"],
+    [396.557, null, 0.000831, 0.000012, "L"],
+    [397.786, null, 0.0001246, 0.0000017, "M"],
+    [397.9557, null, 0.00000808, 1.1E-7, "N"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [1.121, null, 0.0104083146, 0.00014087219023850663, "L"],
+    [8.474, null, 0.002638737922705314, 0.00004469736306112837, "KLL"],
+    [9.683, null, 0.0034958, 0.000058674045369311294, "K"],
+    [9.695, null, 0.0007968988526570048, 0.000015648601879169842, "KLX"],
+    [10.912, null, 0.00006016322463768116, 0.0000014671859503399335, "KXY"]
+   ]
+  }
+ }
+}

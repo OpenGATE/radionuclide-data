@@ -1,0 +1,37 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Rf-261m",
+  "Z": 104,
+  "A": 261,
+  "level_keV": 0,
+  "half_life_s": 68,
+  "half_life_unc_s": 3,
+  "name_in_source": "261rf level 0+X keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, E. BROWNE and J. K. TULI",
+  "evaluation_date": "2012-03-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=261rf&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "No-257"
+  }
+ ],
+ "emissions": {
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [8280, 20, 0.90, 0.1345362404707371, "0.0+X"]
+   ]
+  }
+ }
+}

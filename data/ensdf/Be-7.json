@@ -1,0 +1,37 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Be-7",
+  "Z": 4,
+  "A": 7,
+  "level_keV": 0,
+  "half_life_s": 4598208,
+  "half_life_unc_s": 5184,
+  "name_in_source": "7be level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, HU and TILLEY and KELLEY and GODWIN et al.",
+  "evaluation_date": "2001-08-23",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=7be&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Li-7"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [477.6035, 0.002, 0.1044, 0.0004, 477.612, 0.0, "M1(+E2)", 7.3E-7, null]
+   ]
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Bk-243",
+  "Z": 97,
+  "A": 243,
+  "level_keV": 0,
+  "half_life_s": 16560,
+  "half_life_unc_s": 720,
+  "name_in_source": "243bk level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, E. BROWNE and J. K. TULI",
+  "evaluation_date": "2013-06-30",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=243bk&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 0.0015,
+   "fraction_unc": null,
+   "daughter": "Am-239"
+  },
+  {
+   "mode": "B+EC",
+   "fraction": 0.9985,
+   "fraction_unc": null,
+   "daughter": "Cm-243"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [42, 3, 0.00006, 6E-7, 40.7, 0.0, "[M1]", 79, null],
+    [87.4, 0.1, null, null, 87.4, 0.0, "E2", 35.1, null],
+    [146.4, 0.5, 0.00012, 0.00005, 187.1, 40.7, "(E1)", 0.215, null],
+    [187.1, 0.5, 0.0006, 0.00015, 187.1, 0.0, "(E1)", 0.1220, null],
+    [536, 10, 0.00015, 0.0000015, 557, 0.0, "[M1 E2]", 0.16, null],
+    [536, 10, 0.00015, 0.0000015, 557, 40.7, "[E2]", 0.0473, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [18.078, null, 0.0019, 0.0005, "L"],
+    [102.031, null, 0.000025, 0.000007, "KA2"],
+    [106.468, null, 0.00004, 0.000011, "KA1"],
+    [120.157, null, 0.000015, 0.000004, "KpB1"],
+    [121.688, null, 0.00002, 0.000006, "KB"],
+    [123.677, null, 0.0000052, 0.0000015, "KpB2"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [18.197, null, 0.00354, null, "L"],
+    [21.42000000000001, null, 0.00001968, null, "K"],
+    [35.865, null, 0.0009, null, "M"],
+    [40.377, null, 0.000312, null, "N+"],
+    [40.377, null, 0.00024, null, "N"],
+    [41.645, null, 0.00006, null, "O"],
+    [62.12000000000001, null, 0.00005658, null, "K"],
+    [122.597, null, 0.000004608, null, "L"],
+    [140.265, null, 0.0000011316, null, "M"],
+    [144.777, null, 3.06E-7, null, "N"],
+    [144.777, null, 3.948E-7, null, "N+"],
+    [146.045, null, 7.464E-8, null, "O"],
+    [163.297, null, 0.00001248, null, "L"],
+    [180.965, null, 0.000003054, null, "M"],
+    [185.477, null, 8.28E-7, null, "N"],
+    [185.477, null, 0.000001068, null, "N+"],
+    [186.745, null, 2.028E-7, null, "O"],
+    [411.02, null, 0.000004245, null, "K"],
+    [411.02, null, 0.000018, null, "K"],
+    [512.197, null, 0.0000042, null, "L"],
+    [512.197, null, 0.000002085, null, "L"],
+    [529.865, null, 5.535E-7, null, "M"],
+    [529.865, null, 0.00000105, null, "M"],
+    [534.377, null, 1.965E-7, null, "N+"],
+    [534.377, null, 3.75E-7, null, "N+"],
+    [534.377, null, 1.515E-7, null, "N"],
+    [534.377, null, 2.85E-7, null, "N"],
+    [535.645, null, 3.72E-8, null, "O"],
+    [535.645, null, 7.2E-8, null, "O"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [14.911, null, 0.0017, 0.0004, "L"],
+    [47.521, null, 9E-7, 3E-7, "KLX"],
+    [62.324, null, 0.0000025, 8E-7, "K"],
+    [82.665, null, 0.0000015, 5E-7, "KLL"],
+    [118.679, null, 1.4E-7, 5E-8, "KXY"]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [6185, 4, 0.0000585, 0.000007500000022815, 586],
+    [6213, 4, 0.000204, 0.000013500000154133332, 557],
+    [6397, null, 0.000003, 3.000001499999625E-8, 370],
+    [6449, 5, 0.0000105, 0.0000030000000018375, 317],
+    [6505, 4, 0.0001035, 0.000010500000051010714, 260],
+    [6545, 4, 0.000291, 0.000019500000217130768, 220],
+    [6577, 4, 0.000384, 0.000024000000307199997, 187.1],
+    [6608, 5, 0.0000105, 1.0500005249998688E-7, 156],
+    [6669, 4, 0.000018, 1.8000008999997752E-7, 94],
+    [6721, 4, 0.0001875, 0.000013500000130208332, 40.7],
+    [6761, 4, 0.000231, 0.00001500000017787, 0.0]
+   ]
+  }
+ }
+}

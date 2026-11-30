@@ -1,0 +1,43 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "At-219",
+  "Z": 85,
+  "A": 219,
+  "level_keV": 0,
+  "half_life_s": 56,
+  "half_life_unc_s": 4,
+  "name_in_source": "219at level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, D. Abriola and P. Demetriou and B. Singh and R. Gowrishankar and K. Vijay Sai",
+  "evaluation_date": "23-SEP-2013",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=219at&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 0.936,
+   "fraction_unc": 0.01,
+   "daughter": "Bi-215"
+  },
+  {
+   "mode": "B-",
+   "fraction": 0.064,
+   "fraction_unc": 0.01,
+   "daughter": null
+  }
+ ],
+ "emissions": {
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [6208, 15, 0.97, 0.00097, 0.0]
+   ]
+  }
+ }
+}

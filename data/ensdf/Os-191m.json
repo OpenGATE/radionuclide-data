@@ -1,0 +1,58 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Os-191m",
+  "Z": 76,
+  "A": 191,
+  "level_keV": 74.382,
+  "half_life_s": 47160,
+  "half_life_unc_s": 180,
+  "name_in_source": "191os level 74.382 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, M.S. Basunia",
+  "evaluation_date": "2023-12-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=191os&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Os-191"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [74.38, 0.01, 0.000607, 0.000009, 74.38, 0.0, "M3+E4", 1647, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [10.393, null, 0.203408128, 0.00905553167581363, "L"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [61.408, null, 0.660416, 0.014225506142137792, "L"],
+    [71.326, null, 0.194847, 0.004190172550146354, "M"],
+    [73.72, null, 0.0484993, 0.0010676064911754705, "N"],
+    [74.288, null, 0.00748431, 0.00016447583682717655, "O"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [8.861, null, 0.457007872, 0.012637674767601201, "L"]
+   ]
+  }
+ }
+}

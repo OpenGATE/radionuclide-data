@@ -1,0 +1,48 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Te-112",
+  "Z": 52,
+  "A": 112,
+  "level_keV": 0,
+  "half_life_s": 120,
+  "half_life_unc_s": 12,
+  "name_in_source": "112te level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, S. LALKOVSKI and F.G. KONDEV",
+  "evaluation_date": "2014-08-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=112te&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Sb-112"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [59.9, 0.2, null, null, 296.22, 236.90, null, null, null],
+    [104.2, 0.3, null, null, 103.92, 0.0, null, null, null],
+    [132.9, 0.2, null, null, 236.90, 103.92, null, null, null],
+    [236.4, 0.4, null, null, 236.90, 0.0, null, null, null],
+    [296.2, 0.2, null, null, 296.22, 0.0, null, null, null],
+    [350.9, 0.2, null, null, 350.90, 0.0, null, null, null],
+    [372.7, 0.2, null, null, 372.70, 0.0, null, null, null],
+    [418.9, 0.2, null, null, 714.57, 296.22, null, null, null],
+    [476.9, 0.2, null, null, 714.57, 236.90, null, null, null],
+    [494, 0.3, null, null, 844.9, 350.90, null, null, null],
+    [611.9, 0.5, null, null, 714.57, 103.92, null, null, null],
+    [714.7, 0.5, null, null, 714.57, 0.0, null, null, null]
+   ]
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Fr-211",
+  "Z": 87,
+  "A": 211,
+  "level_keV": 0,
+  "half_life_s": 186,
+  "half_life_unc_s": 1.2,
+  "name_in_source": "211fr level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, T.D. Johnson and Y.J. Chen and S. Enkhbold and G. Khalil and B. Yang",
+  "evaluation_date": "28-FEB-2013",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=211fr&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 0.20,
+   "fraction_unc": null,
+   "daughter": "Rn-211"
+  },
+  {
+   "mode": "A",
+   "fraction": 0.80,
+   "fraction_unc": null,
+   "daughter": "At-207"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [221, null, null, null, 1960, 1739, null, null, null],
+    [281, null, null, null, 1739, 1458, null, null, null],
+    [344.5, 0.2, null, null, 344.50, 0, "E2+M1", null, null],
+    [440, null, null, null, 2179, 1739, null, null, null],
+    [540, null, null, null, 540, 0.0, null, null, null],
+    [643.9, 0.5, null, null, 643.9, 0, "M1+E2", null, null],
+    [686.7, 0.6, null, null, 686.7, 0, "E2", null, null],
+    [763, null, null, null, 2722, 1960, null, null, null],
+    [918, null, null, null, 1458, 540, null, null, null],
+    [983, null, null, null, 2722, 1739, null, null, null]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [5866, 6, 0.0000783, 0.0000435837125541182, 686.7],
+    [5905, 7, 0.0000522, 0.00003484652062975585, 643.9],
+    [6199, 5, 0.0003567, 0.00011376686688135523, 344.50],
+    [6537, 4, 0.8695041, 0.029983510907997415, 0]
+   ]
+  }
+ }
+}

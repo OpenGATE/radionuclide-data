@@ -1,0 +1,44 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Cf-254",
+  "Z": 98,
+  "A": 254,
+  "level_keV": 0,
+  "half_life_s": 5227200,
+  "half_life_unc_s": 17280,
+  "name_in_source": "254cf level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, Y. Akovali",
+  "evaluation_date": "2001-08-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=254cf&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 0.0031,
+   "fraction_unc": 0.0002,
+   "daughter": "Cm-250"
+  },
+  {
+   "mode": "SF",
+   "fraction": 0.9969,
+   "fraction_unc": 0.0002,
+   "daughter": null
+  }
+ ],
+ "emissions": {
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [5791, 5, 0.000527, 0.00007071067811865475, 43],
+    [5833, 5, 0.002573, 0.0001772004514666935, 0.0]
+   ]
+  }
+ }
+}

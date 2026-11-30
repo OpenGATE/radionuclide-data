@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Os-177",
+  "Z": 76,
+  "A": 177,
+  "level_keV": 0,
+  "half_life_s": 180,
+  "half_life_unc_s": 12,
+  "name_in_source": "177os level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, F.G. KONDEV",
+  "evaluation_date": "2019-08-30",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=177os&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Re-177"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [38.6, 0.3, null, null, 38.7, 0.0, "(E2)", null, null],
+    [84.8, 0.2, null, null, 84.8, 0.0, null, null, null],
+    [122.9, 0.3, null, null, 207.7, 84.8, null, null, null],
+    [157.2, 0.2, null, null, 195.8, 38.7, null, null, null],
+    [195.8, 0.2, null, null, 195.8, 0.0, null, null, null],
+    [245.5, 0.4, null, null, 741.3, 495.8, null, null, null],
+    [280.1, 0.5, null, null, 1744.0, 1464.4, null, null, null],
+    [300.2, 0.2, null, null, 495.8, 195.8, null, null, null],
+    [339.7, 0.6, null, null, 1744.0, 1404.3, null, null, null],
+    [411, 0.2, null, null, 495.8, 84.8, null, null, null],
+    [457, 0.2, null, null, 952.7, 495.8, null, null, null],
+    [457, 0.2, null, null, 495.8, 38.7, null, null, null],
+    [539.4, 0.2, null, null, 735.2, 195.8, null, null, null],
+    [576.2, 0.3, null, null, 772.0, 195.8, null, null, null],
+    [649.2, 0.4, null, null, 1421.3, 772.0, null, null, null],
+    [686, 1, null, null, 1421.3, 735.2, null, null, null],
+    [696.6, 0.6, null, null, 735.2, 38.7, null, null, null],
+    [733.3, 0.3, null, null, 772.0, 38.7, null, null, null],
+    [756, 1, null, null, 952.7, 195.8, null, null, null],
+    [791.4, 0.4, null, null, 1744.0, 952.7, null, null, null],
+    [841.5, 0.5, null, null, 1037.3, 195.8, null, null, null],
+    [877.3, 1, null, null, 1073.1, 195.8, null, null, null],
+    [913.2, 1, null, null, 952.7, 38.7, null, null, null],
+    [952.4, 0.5, null, null, 952.7, 0.0, null, null, null],
+    [1208.6, 0.5, null, null, 1404.3, 195.8, null, null, null],
+    [1268.6, 0.4, null, null, 1464.4, 195.8, null, null, null],
+    [1336.8, 0.6, null, null, 1421.3, 84.8, null, null, null],
+    [1743.9, 0.6, null, null, 1744.0, 0.0, null, null, null]
+   ]
+  }
+ }
+}

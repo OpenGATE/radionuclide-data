@@ -1,0 +1,56 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Tl-193",
+  "Z": 81,
+  "A": 193,
+  "level_keV": 0,
+  "half_life_s": 1296,
+  "half_life_unc_s": 48,
+  "name_in_source": "193tl level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, M. Shamsuzzoha Basunia",
+  "evaluation_date": "2017-03-31",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=193tl&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Hg-193"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [39.51, 0.03, null, null, 39.51, 0.0, "M1", 21.7, null],
+    [49.5, 1.1, null, null, 374.61, 324.36, "(M1)", 11.2, null],
+    [49.5, 1.1, null, null, 49.95, 0.0, "(M1)", 11.2, null],
+    [207.74, 0.2, null, null, 207.74, 0.0, "(E2)", 0.343, null],
+    [274.39, 0.14, null, null, 324.36, 49.95, "(E2)", 0.1395, null],
+    [284.89, 0.13, null, null, 324.36, 39.51, "(M1)", 0.415, null],
+    [294.08, 0.25, null, null, 344.00, 49.95, "(M1)", 0.381, null],
+    [324.37, 0.1, null, null, 324.36, 0.0, "(M1)", 0.292, null],
+    [335.11, 0.1, null, null, 374.61, 39.51, "(M1)", 0.267, null],
+    [343.99, 0.1, null, null, 344.00, 0.0, "(M1+E2)", 0.12, null],
+    [374.58, 0.22, null, null, 374.61, 0.0, "(E2)", 0.0566, null],
+    [713, 0.4, null, null, 752.63, 39.51, "(E2)", 0.01204, null],
+    [752.5, 0.4, null, null, 752.63, 0.0, "(M1)", 0.0316, null],
+    [770.4, 0.4, null, null, 1523.3, 752.6, "(M1+E2)", 0.021, null],
+    [1205.4, 0.3, null, null, 1580.10, 374.61, null, null, null],
+    [1256, 0.3, null, null, 1580.10, 324.36, null, null, null],
+    [1484.1, 0.7, null, null, 1523.3, 39.51, null, null, null],
+    [1523.4, 0.4, null, null, 1523.3, 0.0, null, null, null],
+    [1539.4, 1, null, null, 1580.10, 39.51, null, null, null],
+    [1579.3, 1, null, null, 1580.10, 0.0, null, null, null]
+   ]
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Sn-129m3",
+  "Z": 50,
+  "A": 129,
+  "level_keV": 1802.6,
+  "half_life_s": 0.00000222,
+  "half_life_unc_s": 1.4E-7,
+  "name_in_source": "129sn level 1802.6 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, JANOS TIMAR AND ZOLTAN ELEKES and BALRAJ SINGH",
+  "evaluation_date": "2014-05-31",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=129sn&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Sn-129"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [19.7, 1, null, null, 1761.6, 1741.89, "(E2)", 1.0E+3, null],
+    [41, 0.2, null, null, 1802.6, 1761.6, "(E2)", 39.9, null],
+    [382.49, 0.02, null, null, 1741.89, 1359.40, null, null, null],
+    [570.41, 0.03, null, null, 1741.89, 1171.48, null, null, null],
+    [1136.31, 0.05, null, null, 1171.48, 35.15, null, null, null],
+    [1324.25, 0.05, null, null, 1359.40, 35.15, null, null, null]
+   ]
+  }
+ }
+}

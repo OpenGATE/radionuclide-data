@@ -1,0 +1,59 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Hf-171m",
+  "Z": 72,
+  "A": 171,
+  "level_keV": 21.93,
+  "half_life_s": 29.5,
+  "half_life_unc_s": 0.9,
+  "name_in_source": "171hf level 21.93 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, CORAL M. BAGLIN and E.A. MCCUTCHAN",
+  "evaluation_date": "2018-06-30",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=171hf&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Hf-171"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [21.93, 0.09, 0.00000184, 5E-8, 21.93, 0.0, "[E3]", 5.44E+5, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [9.114, null, 0.18304, 0.008177236697075608, "L"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [10.655, null, 0.704, 0.016, "L"],
+    [19.326, null, 0.234, 0.009, "M"],
+    [21.388, null, 0.0623, 0.0025, "N+"],
+    [21.388, null, 0.0623, 0.0025, "N"],
+    [21.862, null, 0.0064, 0.0003, "O"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [7.794, null, 0.52096, 0.013774875680019765, "L"]
+   ]
+  }
+ }
+}

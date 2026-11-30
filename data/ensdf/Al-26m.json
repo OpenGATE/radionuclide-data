@@ -1,0 +1,55 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Al-26m",
+  "Z": 13,
+  "A": 26,
+  "level_keV": 228.305,
+  "half_life_s": 6.346,
+  "half_life_unc_s": 0.0008,
+  "name_in_source": "26al level 228.305 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, M.S. Basunia and A.M. Hurst",
+  "evaluation_date": "2016-02-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=26al&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Mg-26"
+  }
+ ],
+ "emissions": {
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [0.046, null, 4.580586E-7, 1.832284665582114E-7, "L"],
+    [1.254, null, 0.000014353423769833393, 4.481319296406746E-7, "KA1"],
+    [1.254, null, 0.00000722120749860318, 2.2829293732213524E-7, "KA2"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [0.058, null, 0.0015264039414, 0.000004526352695643289, "L"],
+    [1.162, null, 0.000707788531262992, 0.000005514371381097433, "KLL"],
+    [1.208, null, 0.0007320586, 6.786E-7, "K"],
+    [1.227, null, 0.00002406481006294173, 0.000005665411432935249, "KLX"],
+    [1.293, null, 2.0525867406626768E-7, 8.494967715743996E-8, "KXY"]
+   ]
+  },
+  "beta+": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV", "log_ft", "log_ft_unc"],
+   "data": [
+    [1439.58, null, 0.999176, 0.000009, 0, 3.48281, 0.00006]
+   ]
+  }
+ }
+}

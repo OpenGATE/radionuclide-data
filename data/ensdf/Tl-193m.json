@@ -1,0 +1,69 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Tl-193m",
+  "Z": 81,
+  "A": 193,
+  "level_keV": 365.2,
+  "half_life_s": 126.6,
+  "half_life_unc_s": 9,
+  "name_in_source": "193tl level 365.2+X keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, M. Shamsuzzoha Basunia",
+  "evaluation_date": "2017-03-31",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=193tl&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 0.75,
+   "fraction_unc": null,
+   "daughter": "Tl-193"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [13, null, null, null, "365.0+X", 365.0, "[E3]", null, null],
+    [365, null, 0.677, 0.012, 365.0, 0.0, "M1+E2", 0.106, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [12.148, null, 0.011, 0.011, "L"],
+    [70.832, null, 0.007, 0.007, "KA2"],
+    [72.874, null, 0.013, 0.013, "KA1"],
+    [82.629, null, 0.004, 0.004, "KpB1"],
+    [83.631, null, 0.006, 0.006, "KB"],
+    [84.866, null, 0.0013, 0.0013, "KpB2"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [279.464, null, 0.05325, null, "K"],
+    [349.65, null, 0.014175, null, "L"],
+    [361.29, null, 0.00345, null, "M"],
+    [364.148, null, 0.00087, null, "N"],
+    [364.861, null, 0.000162, null, "O"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [10.277, null, 0.018, 0.018, "L"],
+    [33.238, null, 0.0003, 0.0003, "KLX"],
+    [42.719, null, 0.001, 0.001, "K"],
+    [57.524, null, 0.0006, 0.0006, "KLL"],
+    [81.777, null, 0.00005, 0.00005, "KXY"]
+   ]
+  }
+ }
+}

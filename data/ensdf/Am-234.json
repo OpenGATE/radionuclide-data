@@ -1,0 +1,43 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Am-234",
+  "Z": 95,
+  "A": 234,
+  "level_keV": 0,
+  "half_life_s": 139.2,
+  "half_life_unc_s": 4.8,
+  "name_in_source": "234am level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, S. Ota",
+  "evaluation_date": "2023-12-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=234am&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 0.9996,
+   "fraction_unc": null,
+   "daughter": "Pu-234"
+  },
+  {
+   "mode": "A",
+   "fraction": 0.0004,
+   "fraction_unc": null,
+   "daughter": "Np-230"
+  }
+ ],
+ "emissions": {
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [6460, null, 0.00039, 0.00012, 0.0]
+   ]
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Sr-82",
+  "Z": 38,
+  "A": 82,
+  "level_keV": 0,
+  "half_life_s": 2190240,
+  "half_life_unc_s": 2592,
+  "name_in_source": "82sr level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, J. K. TULI and E. BROWNE",
+  "evaluation_date": "2019-03-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=82sr&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Rb-82"
+  }
+ ],
+ "emissions": {
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [1.767, null, 0.0256558425, 0.0006556084373279655, "L"],
+    [13.336, null, 0.16799639646701237, 0.0013475756296871824, "KA2"],
+    [13.396, null, 0.3233809364138833, 0.0020753229548809013, "KA1"],
+    [15.021, null, 0.07872604580564889, 0.000868504949355742, "KpB1"],
+    [15.07, null, 0.08785826711910417, 0.0009166699903232162, "KB"],
+    [15.187, null, 0.009132221313455271, 0.00033062745924842325, "KpB2"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [1.603, null, 1.0568691575, 0.0037305776406103136, "L"],
+    [11.328, null, 0.2015571223021583, 0.002525778309502146, "KLL"],
+    [13.101, null, 0.07215744978417267, 0.0010877761194069369, "KLX"],
+    [13.125, null, 0.2801644, 0.003456253422421452, "K"],
+    [14.868, null, 0.006449827913669065, 0.00014545708608611457, "KXY"]
+   ]
+  }
+ }
+}

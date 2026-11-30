@@ -1,0 +1,58 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ir-190m",
+  "Z": 77,
+  "A": 190,
+  "level_keV": 26.1,
+  "half_life_s": 4032,
+  "half_life_unc_s": 10.8,
+  "name_in_source": "190ir level 26.1 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, Balraj Singh and {+1} and Jun Chen{+2}",
+  "evaluation_date": "2020-10-15",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=190ir&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Ir-190"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [26.1, 0.1, 0.00000101, 3E-8, 26.1, 0.0, "M3", 9.9E+5, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [10.728, null, 0.22521081, 0.013057730656656998, "L"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [12.678, null, 0.70599, 0.02911667735164849, "L"],
+    [22.925, null, 0.22826, 0.009795575531840893, "M"],
+    [25.407, null, 0.057772, 0.00242749768280013, "N"],
+    [26.001, null, 0.008888, 0.0004018768468075761, "O"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [9.136, null, 0.48077919, 0.021849508362931194, "L"]
+   ]
+  }
+ }
+}

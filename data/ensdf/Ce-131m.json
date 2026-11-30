@@ -1,0 +1,43 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ce-131m",
+  "Z": 58,
+  "A": 131,
+  "level_keV": 63.09,
+  "half_life_s": 324,
+  "half_life_unc_s": 24,
+  "name_in_source": "131ce level 63.09 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, YU. KHAZOV and I. MITROPOLSKY and A. RODIONOV",
+  "evaluation_date": "2006-07-17",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=131ce&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "La-131"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [26.2, 0.05, null, null, 26.18, 0.0, "M1(+E2)", null, null],
+    [204.3, 0.2, null, null, 230.43, 26.18, "(E2)", null, null],
+    [230.43, 0.05, null, null, 230.43, 0.0, "(M1 E2)", null, null],
+    [436.85, 0.12, null, null, 463.00, 26.18, null, null, null],
+    [462.9, 0.2, null, null, 463.00, 0.0, null, null, null],
+    [568.95, 0.1, null, null, 595.11, 26.18, null, null, null],
+    [595, 0.2, null, null, 595.11, 0.0, null, null, null]
+   ]
+  }
+ }
+}

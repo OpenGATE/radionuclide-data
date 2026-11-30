@@ -1,0 +1,52 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Nd-140",
+  "Z": 60,
+  "A": 140,
+  "level_keV": 0,
+  "half_life_s": 291168,
+  "half_life_unc_s": 1728,
+  "name_in_source": "140nd level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, N. NICA",
+  "evaluation_date": "2018-11-20",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=140nd&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Pr-140"
+  }
+ ],
+ "emissions": {
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [5.637, null, 0.1127979468, 0.004303851215021338, "L"],
+    [35.551, null, 0.2144728293757042, 0.001537086214519086, "KA2"],
+    [36.027, null, 0.3916596591959536, 0.0021637386294479927, "KA1"],
+    [40.857, null, 0.11915136260218336, 0.0014411178199536032, "KpB1"],
+    [41.266, null, 0.14965411142834231, 0.0017091907547213467, "KB"],
+    [41.766, null, 0.03050274882615894, 0.000700737249751419, "KpB2"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [4.88, null, 0.7417319532, 0.005461390045276079, "L"],
+    [29.188, null, 0.04573209003215434, 0.0021347652208616286, "KLL"],
+    [34.834, null, 0.022591652475884243, 0.0010790792200947802, "KLX"],
+    [35.132, null, 0.0711134, 0.003311220439656653, "K"],
+    [40.462, null, 0.002789657491961415, 0.00014131198019416025, "KXY"]
+   ]
+  }
+ }
+}

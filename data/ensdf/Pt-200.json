@@ -1,0 +1,68 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Pt-200",
+  "Z": 78,
+  "A": 200,
+  "level_keV": 0,
+  "half_life_s": 45360,
+  "half_life_unc_s": 1080,
+  "name_in_source": "200pt level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, F.G. KONDEV",
+  "evaluation_date": "2023-08-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=200pt&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Au-200"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [27.48, 0.1, 0.00038, null, 103.65, 76.22, null, null, null],
+    [43.67, 0.04, 0.0078, null, 103.65, 59.98, null, null, null],
+    [60, 0.04, 0.0224, null, 59.98, 0, null, null, null],
+    [76.2, 0.05, 0.13, null, 76.22, 0, null, null, null],
+    [86.4, 0.14, 0.00028, null, 390.22, 303.69, null, null, null],
+    [97.52, 0.09, 0.00122, null, 390.22, 292.71, null, null, null],
+    [103.6, 0.09, 0.01, null, 103.65, 0, null, null, null],
+    [135.94, 0.15, 0.032, null, 239.55, 103.65, null, null, null],
+    [137.68, 0.16, 0.00224, null, 303.69, 166.00, null, null, null],
+    [140.09, 0.21, 0.0007, null, 243.67, 103.65, null, null, null],
+    [146.54, 0.17, 0.0047, null, 390.22, 243.67, null, null, null],
+    [150.61, 0.18, 0.0024, null, 390.22, 239.55, null, null, null],
+    [164.95, 0.35, 0.00061, null, 468.71, 303.69, null, null, null],
+    [166, 0.2, 0.005, null, 166.00, 0, null, null, null],
+    [167.37, 0.21, 0.0036, null, 243.67, 76.22, null, null, null],
+    [179.4, 0.19, 0.00045, null, 239.55, 59.98, null, null, null],
+    [183.38, 0.15, 0.00058, null, 243.67, 59.98, null, null, null],
+    [189.38, 0.4, 0.00111, null, 292.71, 103.65, null, null, null],
+    [200, 0.06, 0.0065, null, 303.69, 103.65, null, null, null],
+    [227.45, 0.05, 0.0207, null, 303.69, 76.22, null, null, null],
+    [232.8, 0.08, 0.00088, null, 292.71, 59.98, null, null, null],
+    [239.56, 0.16, 0.00077, null, 239.55, 0, null, null, null],
+    [243.71, 0.05, 0.024, null, 303.69, 59.98, null, null, null],
+    [243.71, 0.05, 0.00053, null, 243.67, 0, null, null, null],
+    [286.69, 0.21, 0.00033, null, 390.22, 103.65, null, null, null],
+    [292.66, 0.06, 0.0027, null, 292.71, 0, null, null, null],
+    [303.7, 0.05, 0.00159, null, 303.69, 0, null, null, null],
+    [313.97, 0.07, 0.00123, null, 390.22, 76.22, null, null, null],
+    [330.28, 0.05, 0.0106, null, 390.22, 59.98, null, null, null],
+    [390.2, 0.06, 0.0029, null, 390.22, 0, null, null, null],
+    [408.68, 0.22, 0.000215, null, 468.71, 59.98, null, null, null],
+    [468.72, 0.06, 0.0025, null, 468.71, 0, null, null, null]
+   ]
+  }
+ }
+}

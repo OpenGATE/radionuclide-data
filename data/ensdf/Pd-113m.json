@@ -1,0 +1,68 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Pd-113m",
+  "Z": 46,
+  "A": 113,
+  "level_keV": 81.1,
+  "half_life_s": 0.3,
+  "half_life_unc_s": 0.1,
+  "name_in_source": "113pd level 81.1 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, Jean Blachot",
+  "evaluation_date": "2009-05-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=113pd&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Pd-113"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [81.1, 0.3, 0.069, 0.004, 81.3, 0.0, "M2", 8.55, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [3.053, null, 0.024206028, 0.0034993101795219933, "L"],
+    [21.02, null, 0.08740100604330626, 0.015435415335020952, "KA2"],
+    [21.177, null, 0.16512564905215616, 0.02915150967641852, "KA1"],
+    [23.904, null, 0.04530371359362185, 0.008008390140328839, "KpB1"],
+    [24.07, null, 0.05300534490453757, 0.009367077981466426, "KB"],
+    [24.297, null, 0.007701631310915714, 0.0013801421292468832, "KpB2"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [56.743, null, 0.3726, 0.06574929657418397, "K"],
+    [77.489, null, 0.08832, 0.005522617133207769, "L"],
+    [80.423, null, 0.01725, 0.0010823104914949315, "M"],
+    [81.007, null, 0.0028635, 0.0001772354648483198, "N+"],
+    [81.007, null, 0.0028635, 0.0001772354648483198, "N"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [2.71, null, 0.427398972, 0.06091338579387091, "L"],
+    [17.566, null, 0.04581147540983607, 0.008148770478611193, "KLL"],
+    [20.619, null, 0.019240819672131149, 0.0034273857471396274, "KLX"],
+    [20.713, null, 0.067068, 0.01192834943150141, "K"],
+    [23.647, null, 0.002015704918032787, 0.000359977113012694, "KXY"]
+   ]
+  }
+ }
+}

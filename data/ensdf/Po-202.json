@@ -1,0 +1,71 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Po-202",
+  "Z": 84,
+  "A": 202,
+  "level_keV": 0,
+  "half_life_s": 2670,
+  "half_life_unc_s": 24,
+  "name_in_source": "202po level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, F.G. KONDEV",
+  "evaluation_date": "2023-09-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=202po&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 0.9808,
+   "fraction_unc": 0.0007,
+   "daughter": "Bi-202"
+  },
+  {
+   "mode": "A",
+   "fraction": 0.0192,
+   "fraction_unc": 0.0007,
+   "daughter": "Pb-198"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [41.3, 0.09, 0.027, 0.003, 41.30, 0.0, "M1", 25.4, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [12.904, null, 0.2048058, 0.02445634824518984, "L"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [24.904, null, 0.5238, 0.05876095642516381, "L"],
+    [37.293, null, 0.12312, 0.013809942070841572, "M"],
+    [40.354, null, 0.038745, 0.0043495592880198797, "N+"],
+    [40.354, null, 0.031536, 0.003537543215283737, "N"],
+    [41.133, null, 0.006453, 0.0007250882704884971, "O"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [10.872, null, 0.3189942, 0.03675369735808902, "L"]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [5588.1, 1.7, 0.0192, 0.0006999999999999999, 0.0]
+   ]
+  }
+ }
+}

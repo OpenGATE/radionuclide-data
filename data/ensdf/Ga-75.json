@@ -1,0 +1,69 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ga-75",
+  "Z": 31,
+  "A": 75,
+  "level_keV": 0,
+  "half_life_s": 126,
+  "half_life_unc_s": 2,
+  "name_in_source": "75ga level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, ALEXANDRU NEGRET and BALRAJ SINGH",
+  "evaluation_date": "2013-06-30",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=75ga&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Ge-75"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [124.3, 0.2, null, null, 885.19, 761.10, null, null, null],
+    [139.3, 0.2, null, null, 139.48, 0, "E3", 1.549, null],
+    [177, 0.2, null, null, 316.66, 139.48, "(E1+M2)", 0.06, null],
+    [203.9, 0.2, null, null, 457.08, 252.86, "(M1+E2)", 0.032, null],
+    [252.8, 0.2, null, null, 252.86, 0, "(M1+E2)", 0.015, null],
+    [310.4, 0.2, null, null, 885.19, 574.34, null, null, null],
+    [316.8, 0.2, null, null, 316.66, 0, null, null, null],
+    [321.6, 0.2, null, null, 574.34, 252.86, null, null, null],
+    [428.3, 0.2, null, null, 885.19, 457.08, null, null, null],
+    [444.8, 0.2, null, null, 584.3, 139.48, "(M1+E2)", 0.0026, null],
+    [457.1, 0.2, null, null, 457.08, 0, "(E2)", 0.00312, null],
+    [568.5, 0.2, null, null, 885.19, 316.66, null, null, null],
+    [574.7, 0.2, null, null, 574.34, 0, "(M1+E2)", 0.0013, null],
+    [584.1, 0.2, null, null, 584.3, 0, null, null, null],
+    [632.2, 0.2, null, null, 885.19, 252.86, null, null, null],
+    [647.5, 0.2, null, null, 1222.93, 574.34, null, null, null],
+    [761.3, 0.2, null, null, 761.10, 0, null, null, null],
+    [783.2, 0.2, null, null, 1240.05, 457.08, null, null, null],
+    [885.4, 0.2, null, null, 885.19, 0, null, null, null],
+    [927.2, 0.2, null, null, 1501.10, 574.34, null, null, null],
+    [987.5, 0.2, null, null, 1240.05, 252.86, null, null, null],
+    [1043.3, 0.2, null, null, 1501.10, 457.08, null, null, null],
+    [1174.6, 0.2, null, null, 1427.24, 252.86, null, null, null],
+    [1222.5, 0.2, null, null, 1222.93, 0, null, null, null],
+    [1222.5, 0.2, null, null, 1796.38, 574.34, null, null, null],
+    [1239.5, 0.2, null, null, 1240.05, 0, null, null, null],
+    [1248.5, 0.2, null, null, 1501.10, 252.86, null, null, null],
+    [1427, 0.2, null, null, 1427.24, 0, null, null, null],
+    [1501.1, 0.2, null, null, 1501.10, 0, null, null, null],
+    [1543, 0.2, null, null, 1796.38, 252.86, null, null, null],
+    [1796.4, 0.2, null, null, 1796.38, 0, null, null, null],
+    [2089.7, 0.2, null, null, 2664.08, 574.34, null, null, null],
+    [2103.7, 0.2, null, null, 2103.73, 0, null, null, null]
+   ]
+  }
+ }
+}

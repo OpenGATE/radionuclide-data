@@ -1,0 +1,59 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Tb-156m",
+  "Z": 65,
+  "A": 156,
+  "level_keV": 49.63,
+  "half_life_s": 87840,
+  "half_life_unc_s": 3600,
+  "name_in_source": "156tb level 49.63+X keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, C. W. REICH",
+  "evaluation_date": "2012-03-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=156tb&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Tb-156"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [49.63, 0.01, 0.741, 0.003, 49.630, 0.0, "E1", 0.350, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [7.118, null, 0.03790215, 0.0017277253956911093, "L"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [40.919, null, 0.203775, 0.003076673690855109, "L"],
+    [47.665, null, 0.0446082, 0.0006909211025869741, "M"],
+    [49.232, null, 0.01143363, 0.000169464699864013, "N+"],
+    [49.232, null, 0.0100035, 0.000146499399657473, "N"],
+    [49.582, null, 0.00137826, 0.00002291962696031504, "O"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [6.133, null, 0.16587285, 0.0029882492250339493, "L"]
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Pb-191m",
+  "Z": 82,
+  "A": 191,
+  "level_keV": 55,
+  "half_life_s": 130.8,
+  "half_life_unc_s": 4.8,
+  "name_in_source": "191pb level 55 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, M.S. Basunia",
+  "evaluation_date": "2023-12-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=191pb&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Tl-191"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [313, 0.2, null, null, 1170.80, 857.70, null, null, null],
+    [325, 0.2, null, null, 1009.23, 684.25, null, null, null],
+    [341.2, 0.2, null, null, 341.20, 0.0, null, null, null],
+    [387.1, 0.2, null, null, 684.25, 297, null, null, null],
+    [404, 0.2, null, null, 745.3, 341.20, null, null, null],
+    [404, 0.2, null, null, 1701.8, 1297.8, null, null, null],
+    [471.3, 0.2, null, null, 1216.6, 745.3, null, null, null],
+    [560.6, 0.2, null, null, 857.70, 297, null, null, null],
+    [613.5, 0.2, null, null, 1297.75, 684.25, null, null, null],
+    [705.7, 0.2, null, null, 1390.13, 684.25, null, null, null],
+    [712.2, 0.2, null, null, 1009.23, 297, null, null, null],
+    [873.9, 0.2, null, null, 1170.80, 297, null, null, null],
+    [875.5, 0.2, null, null, 1216.6, 341.20, null, null, null],
+    [1093.3, 0.2, null, null, 1390.13, 297, null, null, null]
+   ]
+  }
+ }
+}

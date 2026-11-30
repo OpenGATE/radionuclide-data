@@ -1,0 +1,72 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Cm-246",
+  "Z": 96,
+  "A": 246,
+  "level_keV": 0,
+  "half_life_s": 148506893636.42996,
+  "half_life_unc_s": 1262277038.98368,
+  "name_in_source": "246cm level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, M.J. Martin and C.D. Nesaraja",
+  "evaluation_date": "2021-12-31",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=246cm&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 0.9997385,
+   "fraction_unc": 7E-7,
+   "daughter": "Pu-242"
+  },
+  {
+   "mode": "SF",
+   "fraction": 0.0002615,
+   "fraction_unc": 7E-7,
+   "daughter": null
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [44.545, 0.009, 0.000279, 0.000007, 44.545, 0.0, "E2", 748, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [17.604, null, 0.078929937, 0.003801904648334174, "L"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [21.436, null, 0.151497, 0.004407882144522469, "L"],
+    [38.609, null, 0.0422685, 0.0012115853498619071, "M"],
+    [42.982, null, 0.0116064, 0.0003358871834411072, "N"],
+    [44.189, null, 0.00272862, 0.00007881912965771697, "O"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [14.537, null, 0.072567063, 0.003693026280034438, "L"]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [5242, 3, 0.0001999477, 0.00001999477000049013, 146],
+    [5342.6, 1, 0.2089453465, 0.003998954002676161, 44.545],
+    [5385.7, 1, 0.7905932058, 0.0021994247696610955, 0.0]
+   ]
+  }
+ }
+}

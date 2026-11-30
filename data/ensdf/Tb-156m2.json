@@ -1,0 +1,75 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Tb-156m2",
+  "Z": 65,
+  "A": 156,
+  "level_keV": 88.4,
+  "half_life_s": 19080,
+  "half_life_unc_s": 720,
+  "name_in_source": "156tb level 88.4 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, C. W. REICH",
+  "evaluation_date": "2012-03-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=156tb&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Tb-156"
+  },
+  {
+   "mode": "B+EC",
+   "fraction": 0.00,
+   "fraction_unc": null,
+   "daughter": "Gd-156"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [88.4, null, 0.0115, 0.00, 88.4, 0.0, "E3", 86.2, null]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [7.118, null, 0.07, 0.07, "L"],
+    [43.743, null, 0.008, 0.008, "KA2"],
+    [44.481, null, 0.014, 0.014, "KA1"],
+    [50.494, null, 0.005, 0.005, "KpB1"],
+    [51.04, null, 0.006, 0.006, "KB"],
+    [51.699, null, 0.0012, 0.0012, "KpB2"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [36.401, null, 0.059915, null, "K"],
+    [79.689, null, 0.7084, null, "L"],
+    [86.435, null, 0.178595, null, "M"],
+    [88.002, null, 0.04025, null, "N"],
+    [88.002, null, 0.04531, null, "N+"],
+    [88.352, null, 0.00506, null, "O"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [6.133, null, 0.31, 0.31, "L"],
+    [35.77, null, 0.0012, 0.0012, "KLL"],
+    [42.899, null, 0.0006, 0.0006, "KLX"],
+    [43.26, null, 0.0019, 0.0019, "K"],
+    [50.006, null, 0.00008, 0.00008, "KXY"]
+   ]
+  }
+ }
+}

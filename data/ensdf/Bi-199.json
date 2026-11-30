@@ -1,0 +1,72 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Bi-199",
+  "Z": 83,
+  "A": 199,
+  "level_keV": 0,
+  "half_life_s": 1620,
+  "half_life_unc_s": 60,
+  "name_in_source": "199bi level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, BALRAJ SINGH",
+  "evaluation_date": "2006-10-15",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=199bi&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Pb-199"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [237.9, 0.7, null, null, "1743.1+X", 1505.8, "M1+E2", 0.5, null],
+    [253.3, 0.7, null, null, "1305.6+X", 1052.8, "M1+E2", 0.707, null],
+    [284.3, 0.7, null, null, "1337.1+X", 1052.8, "M1+E2", 0.515, null],
+    [294, 0.7, null, null, "1799.6+X", 1505.8, "M1", 0.470, null],
+    [391.3, 0.7, null, null, "1337.1+X", 945.9, null, null, null],
+    [425.3, 0.5, null, null, "425.1+X", "0+X", "M4", 4.0, null],
+    [462.6, 0.7, null, null, "1799.6+X", 1337.1, "E2+M1", 0.0359, null],
+    [480.4, 0.7, null, null, "1743.1+X", 1262.6, null, null, null],
+    [483.3, 0.7, null, null, "1505.8+X", 1022.7, null, null, null],
+    [533.1, 0.5, null, null, "1799.6+X", 1266.7, null, null, null],
+    [560.1, 0.7, null, null, "1505.8+X", 945.9, "M1+E2", 0.084, null],
+    [563.2, 0.7, null, null, "2068.9+X", 1505.8, "M1 E2", 0.0826, null],
+    [720.3, 0.5, null, null, "1743.1+X", 1022.7, null, null, null],
+    [797, 0.7, null, null, "1743.1+X", 945.9, null, null, null],
+    [802.1, 0.7, null, null, "2068.9+X", 1266.7, null, null, null],
+    [806.4, 0.7, null, null, "2068.9+X", 1262.6, null, null, null],
+    [820.5, 0.7, null, null, "2083.1+X", 1262.6, null, null, null],
+    [837.4, 0.5, null, null, "1262.6+X", 425.1, "E2+M1", 0.0096, null],
+    [841.7, 0.5, null, null, "1266.7+X", 425.1, "E2+M1", 0.0095, null],
+    [926.4, 0.5, null, null, "945.9+X", 19.1, "M1+E2", 0.015, null],
+    [946, 0.5, null, null, "945.9+X", "0+X", "E2", 0.0075, null],
+    [1022.8, 0.5, null, null, "1022.7+X", "0+X", "M1 E2", 0.012, null],
+    [1034, 0.5, null, null, "1052.8+X", 19.1, "E2 M1", null, null],
+    [1052.8, 0.5, null, null, "1052.8+X", "0+X", "E2 M1", null, null],
+    [1085.8, 0.7, null, null, "2108.4+X", 1022.7, null, null, null],
+    [1137, 0.5, null, null, "2083.1+X", 945.9, "M1 E2", 0.009, null],
+    [1162.4, 0.7, null, null, "2108.4+X", 945.9, null, null, null],
+    [1240.3, 0.7, null, null, "2186.2+X", 945.9, null, null, null],
+    [1305.6, 0.5, null, null, "1305.6+X", "0+X", "M1+E2", 0.007, null],
+    [1374.3, 0.7, null, null, "1799.6+X", 425.1, null, null, null],
+    [1505.9, 0.5, null, null, "1505.8+X", "0+X", null, null, null],
+    [1643.8, 0.7, null, null, "2068.9+X", 425.1, null, null, null],
+    [1658.3, 0.7, null, null, "2083.1+X", 425.1, null, null, null],
+    [1683.2, 0.7, null, null, "2108.4+X", 425.1, null, null, null],
+    [1780.8, 0.7, null, null, "1799.6+X", 19.1, null, null, null],
+    [1799, 0.7, null, null, "1799.6+X", "0+X", null, null, null]
+   ]
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "As-79m",
+  "Z": 33,
+  "A": 79,
+  "level_keV": 772.81,
+  "half_life_s": 0.00000121,
+  "half_life_unc_s": 1E-8,
+  "name_in_source": "79as level 772.81 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, BALRAJ SINGH",
+  "evaluation_date": "2016-05-31",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=79as&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "As-79"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [231, null, null, null, 231, 0, null, null, null],
+    [542, null, null, null, 772.81, 231, "[M2]", null, null]
+   ]
+  }
+ }
+}

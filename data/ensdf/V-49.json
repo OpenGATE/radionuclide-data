@@ -1,0 +1,51 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "V-49",
+  "Z": 23,
+  "A": 49,
+  "level_keV": 0,
+  "half_life_s": 28512000,
+  "half_life_unc_s": 1296000,
+  "name_in_source": "49v level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, T. W. Burrows{+a}",
+  "evaluation_date": "2008-07-14",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=49v&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Ti-49"
+  }
+ ],
+ "emissions": {
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [0.477, null, 0.004780615764, 0.0009532521868110978, "L"],
+    [4.505, null, 0.05996050400707057, 0.0013659941243941615, "KA2"],
+    [4.511, null, 0.11812550040794045, 0.0026274434003486546, "KA1"],
+    [4.947, null, 0.02359639558498896, 0.00061375242968793445, "KB"],
+    [4.947, null, 0.02359639558498896, 0.00061375242968793445, "KpB1"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
+   "data": [
+    [0.442, null, 1.484507784236, 0.004548660803047435, "L"],
+    [3.944, null, 0.5385292374863558, 0.003868761016882647, "KLL"],
+    [4.381, null, 0.6907176, 0.004462, "K"],
+    [4.422, null, 0.1427102479338843, 0.002385644421451157, "KLX"],
+    [4.884, null, 0.009478114579759862, 0.00027774036331051764, "KXY"]
+   ]
+  }
+ }
+}

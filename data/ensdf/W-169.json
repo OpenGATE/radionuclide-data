@@ -1,0 +1,60 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "W-169",
+  "Z": 74,
+  "A": 169,
+  "level_keV": 0,
+  "half_life_s": 75,
+  "half_life_unc_s": 6,
+  "name_in_source": "169w level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, M. Shamsuzzoha Basunia",
+  "evaluation_date": "2025-10-01",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=169w&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Ta-169"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [11.2, 0.4, null, null, 192.19, 180.91, "[E1]", null, null],
+    [11.4, null, null, null, 11.4, 0.0, "[E2]", null, null],
+    [16.1, null, null, null, 27.5, 11.4, "[M1]", 159.2, null],
+    [96.6, 0.2, null, null, 96.64, 0.0, "(M1)", 4.82, null],
+    [107.5, 0.3, null, null, 299.76, 192.2, "[E2]", 2.79, null],
+    [120.1, 0.3, null, null, 469.34, 349.2, "[E2]", 1.828, null],
+    [123.4, 0.4, null, null, 220.18, 96.64, "E1", 0.2123, null],
+    [136, 0.3, null, null, 135.96, 0.0, "M1", 1.812, null],
+    [138.5, 0.3, null, null, 358.72, 220.2, null, null, null],
+    [148.6, 0.4, null, null, 245.2, 96.64, "[M1]", 1.410, null],
+    [153.4, 0.3, null, null, 180.91, 27.5, "[M1+E2]", 1.02, null],
+    [162.4, 0.4, null, null, 298.4, 135.96, "(M1)", 1.097, null],
+    [164.7, 0.3, null, null, 192.19, 27.5, "[E1]", 0.1002, null],
+    [168.3, 0.4, null, null, 349.23, 180.91, "[E1]", 0.0947, null],
+    [169.5, 0.3, null, null, 180.91, 11.4, "[E2]", 0.524, null],
+    [169.5, 0.3, null, null, 469.34, 299.8, "[M1]", 0.973, null],
+    [197.3, 0.3, null, null, 556.03, 358.72, null, null, null],
+    [222.8, 0.3, null, null, 358.72, 135.96, null, null, null],
+    [262, 0.4, null, null, 358.72, 96.64, null, null, null],
+    [277.3, 0.4, null, null, 469.34, 192.2, "[M1]", 0.250, null],
+    [358.8, 0.4, null, null, 358.72, 0.0, null, null, null],
+    [420.1, 0.4, null, null, 556.03, 135.96, null, null, null],
+    [575.6, 0.4, null, null, 795.8, 220.2, null, null, null],
+    [699.3, 0.5, null, null, 795.8, 96.64, null, null, null]
+   ]
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Bi-194m",
+  "Z": 83,
+  "A": 194,
+  "level_keV": 145,
+  "half_life_s": 125,
+  "half_life_unc_s": 2,
+  "name_in_source": "194bi level 145 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, Jun Chen and Balraj Singh",
+  "evaluation_date": "2021-09-03",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=194bi&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "Pb-194"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [46.8, 0.4, null, null, 2628.7, 2581.4, "[E2]", 221, null],
+    [166.2, 0.2, null, null, 2407.5, 2241.3, "E2", 0.831, null],
+    [173.9, 0.2, null, null, 2581.4, 2407.5, "E1", 0.1102, null],
+    [178.5, 0.2, null, null, 2419.8, 2241.3, "(M1+E2)", 1.61, null],
+    [196.1, 0.2, null, null, 2437.4, 2241.3, "(E1)", 0.0819, null],
+    [231.9, 0.2, null, null, 1540.09, 1308.24, "[E2]", 0.259, null],
+    [261.1, 0.2, null, null, 2502.4, 2241.3, "(M1)", 0.624, null],
+    [280.3, 0.2, null, null, 1820.4, 1540.09, "E1", 0.0346, null],
+    [302.5, 0.2, null, null, 2437.4, 2134.8, "E2", 0.1127, null],
+    [304.8, 0.2, null, null, 2933.6, 2628.7, "E1", 0.0285, null],
+    [343.2, 0.2, null, null, 1308.24, 965.04, "(E0+M1+E2)", 0.72, null],
+    [352.3, 0.2, null, null, 2933.6, 2581.4, "E1", 0.0204, null],
+    [377.5, 0.3, null, null, 1308.24, 930.7, null, null, null],
+    [421, 0.2, null, null, 2241.3, 1820.4, "E2", 0.0451, null],
+    [478.7, 0.2, null, null, 2299.1, 1820.4, null, null, null],
+    [493.2, 0.2, null, null, 2930.6, 2437.4, null, null, null],
+    [575, 0.2, null, null, 1540.09, 965.04, "E2", 0.0212, null],
+    [594.7, 0.2, null, null, 2134.8, 1540.09, "E2", 0.0196, null],
+    [664.2, 0.2, null, null, 2799.0, 2134.8, null, null, null],
+    [671.8, 0.2, null, null, 2913.1, 2241.3, "(Q)", null, null],
+    [787.9, 0.2, null, null, 2608.3, 1820.4, null, null, null],
+    [930.6, 0.4, null, null, 930.7, 0.0, "E0", null, null],
+    [965, 0.2, null, null, 965.04, 0.0, "E2", 0.00714, null],
+    [1308.3, 0.2, null, null, 1308.24, 0.0, "(E2)", 0.00400, null]
+   ]
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ce-131",
+  "Z": 58,
+  "A": 131,
+  "level_keV": 0,
+  "half_life_s": 618,
+  "half_life_unc_s": 18,
+  "name_in_source": "131ce level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, YU. KHAZOV and I. MITROPOLSKY and A. RODIONOV",
+  "evaluation_date": "2006-07-17",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=131ce&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.00,
+   "fraction_unc": null,
+   "daughter": "La-131"
+  },
+  {
+   "mode": "B+",
+   "fraction": 0.11,
+   "fraction_unc": 0.03,
+   "daughter": null
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_start_keV", "level_end_keV", "multipolarity", "conversion_coeff", "conversion_coeff_unc"],
+   "data": [
+    [26.2, 0.05, null, null, 26.21, 0.0, "M1(+E2)", 8.6, null],
+    [119.18, 0.05, null, null, 145.39, 26.21, "M1", 0.657, null],
+    [145.41, 0.05, null, null, 145.39, 0.0, "(M1 E2)", 0.45, null],
+    [147.67, 0.21, null, null, 588.04, 440.45, "D E2", null, null],
+    [155.2, 0.02, null, null, 743.24, 588.04, null, null, null],
+    [169.42, 0.05, null, null, 195.65, 26.21, "M1 E2", 0.28, null],
+    [186.74, 0.17, null, null, 416.81, 231.23, null, null, null],
+    [195.6, 0.06, null, null, 195.65, 0.0, "[E2]", 0.192, null],
+    [202, null, null, null, 946.11, 743.24, null, null, null],
+    [205, 0.2, null, null, 231.23, 26.21, null, null, null],
+    [226.1, 0.3, null, null, 421.53, 195.65, null, null, null],
+    [231, 0.3, null, null, 671.46, 440.45, "M1", 0.107, null],
+    [231.2, 0.3, null, null, 231.23, 0.0, null, null, null],
+    [244.84, 0.09, null, null, 440.45, 195.65, null, null, null],
+    [257, 0.2, null, null, 671.46, 416.81, null, null, null],
+    [264.2, 0.2, null, null, 459.88, 195.65, null, null, null],
+    [271.46, 0.19, null, null, 416.81, 145.39, null, null, null],
+    [276.1, 0.2, null, null, 421.53, 145.39, null, null, null],
+    [302.9, 0.21, null, null, 743.24, 440.45, null, null, null],
+    [353.2, 0.3, null, null, 1024.41, 671.46, null, null, null],
+    [390.3, 0.3, null, null, 416.81, 26.21, null, null, null],
+    [392.35, 0.03, null, null, 588.04, 195.65, "(M1 E2)", null, null],
+    [395.31, 0.08, null, null, 421.53, 26.21, null, null, null],
+    [414.24, 0.07, null, null, 440.45, 26.21, null, null, null],
+    [421.53, 0.13, null, null, 421.53, 0.0, null, null, null],
+    [433.7, 0.12, null, null, 459.88, 26.21, null, null, null],
+    [440.4, 0.4, null, null, 671.46, 231.23, null, null, null],
+    [442.75, 0.1, null, null, 588.04, 145.39, null, null, null],
+    [459.8, 0.3, null, null, 459.88, 0.0, null, null, null],
+    [470.6, 0.2, null, null, 911.15, 440.45, null, null, null],
+    [475.83, 0.14, null, null, 671.46, 195.65, null, null, null],
+    [489.7, 0.3, null, null, 911.15, 421.53, null, null, null],
+    [547.7, 0.4, null, null, 743.24, 195.65, null, null, null],
+    [562.2, 0.2, null, null, 588.04, 26.21, null, null, null],
+    [564.2, null, null, null, 1024.41, 459.88, null, null, null],
+    [584.02, 0.26, null, null, 1024.41, 440.45, null, null, null],
+    [588.4, 0.2, null, null, 588.04, 0.0, null, null, null],
+    [598.44, 0.18, null, null, 743.24, 145.39, null, null, null],
+    [602.85, 0.1, null, null, 1024.41, 421.53, null, null, null],
+    [607.6, 0.19, null, null, 1024.41, 416.81, null, null, null],
+    [715.7, null, null, null, 911.15, 195.65, null, null, null],
+    [742.2, 0.24, null, null, 743.24, 0.0, null, null, null],
+    [750.6, 0.2, null, null, 946.11, 195.65, null, null, null],
+    [792.7, 0.5, null, null, 1024.41, 231.23, null, null, null],
+    [800.7, 0.3, null, null, 946.11, 145.39, null, null, null],
+    [835.8, 0.1, null, null, 1781.91, 946.11, null, null, null],
+    [885.7, 0.7, null, null, 1910.05, 1024.41, null, null, null],
+    [911.3, 0.5, null, null, 911.15, 0.0, null, null, null],
+    [1166.5, 0.6, null, null, 1910.05, 743.24, null, null, null],
+    [1186.7, 0.5, null, null, 1774.53, 588.04, null, null, null],
+    [1238.5, 0.5, null, null, 1910.05, 671.46, null, null, null],
+    [1357.6, 0.2, null, null, 1774.53, 416.81, null, null, null],
+    [1449.4, 0.2, null, null, 1889.95, 440.45, null, null, null],
+    [1469.66, 0.16, null, null, 1910.05, 440.45, null, null, null],
+    [1488.4, 0.4, null, null, 1910.05, 421.53, null, null, null],
+    [1694.2, 0.2, null, null, 1889.95, 195.65, null, null, null],
+    [1714.2, 0.4, null, null, 1910.05, 195.65, null, null, null],
+    [1748.8, 0.5, null, null, 1774.53, 26.21, null, null, null],
+    [1774.5, null, null, null, 1774.53, 0.0, null, null, null],
+    [1864.1, 0.3, null, null, 1889.95, 26.21, null, null, null],
+    [1883.8, 0.4, null, null, 1910.05, 26.21, null, null, null]
+   ]
+  }
+ }
+}

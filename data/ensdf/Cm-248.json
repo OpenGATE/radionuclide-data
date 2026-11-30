@@ -1,0 +1,46 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Cm-248",
+  "Z": 96,
+  "A": 248,
+  "level_keV": 0,
+  "half_life_s": 10981810239158.016,
+  "half_life_unc_s": 189341555847.552,
+  "name_in_source": "248cm level 0 keV"
+ },
+ "source": {
+  "database": "ensdf",
+  "evaluation": "ENSDF, C.D. Nesaraja",
+  "evaluation_date": "2017-08-31",
+  "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=248cm&rad_types=g",
+  "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "beta-", "beta+", "ce", "auger", "alpha", "spectra:beta-", "spectra:beta+"]
+ },
+ "decay_modes": [
+  {
+   "mode": "A",
+   "fraction": 0.9161,
+   "fraction_unc": 0.0016,
+   "daughter": "Pu-244"
+  },
+  {
+   "mode": "SF",
+   "fraction": 0.0839,
+   "fraction_unc": 0.0016,
+   "daughter": null
+  }
+ ],
+ "emissions": {
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "level_end_keV"],
+   "data": [
+    [4775.8, 1.5, 0.00009161, 1.6E-7, 307.6],
+    [4930.97, 0.5, 0.000696236, 0.00010993872511540236, 149.9],
+    [5034.89, 0.25, 0.16517283, 0.001764333941888553, 44.2],
+    [5078.41, 0.25, 0.75019429, 0.003977981897608384, 0.0]
+   ]
+  }
+ }
+}
