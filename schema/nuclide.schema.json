@@ -115,8 +115,7 @@
       "properties": {
         "beta-": {"$ref": "#/$defs/spectrum"},
         "beta+": {"$ref": "#/$defs/spectrum"},
-        "beta": {"$ref": "#/$defs/spectrum", "description": "beta- and beta+ together (ICRP 107, nuclides with both)"},
-        "neutron": {"$ref": "#/$defs/spectrum"}
+        "beta": {"$ref": "#/$defs/spectrum", "description": "beta- and beta+ together (ICRP 107, nuclides with both)"}
       }
     }
   }

@@ -14,7 +14,7 @@ DATA_PATH = Path(__file__).resolve().parent.parent / "data"
 DATABASES = ["ensdf", "ddep", "icrp107"]
 EMISSIONS = ["gamma", "X", "annihilation", "beta-", "beta+", "ce", "auger", "alpha",
              "alpha_recoil", "fission_fragment", "neutron"]
-SPECTRA = ["beta-", "beta+", "beta", "neutron"]
+SPECTRA = ["beta-", "beta+", "beta"]
 # other names accepted for the emission types
 ALIASES = {"x": "X", "xray": "X", "x-ray": "X", "e-": "beta-", "e+": "beta+",
            "ie": "ce", "conversion": "ce", "alpha recoil": "alpha_recoil",
