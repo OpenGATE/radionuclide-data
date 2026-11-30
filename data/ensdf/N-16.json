@@ -12,7 +12,7 @@
  "source": {
   "database": "ensdf",
   "evaluation": "ENSDF, J.H. KELLEY and D.R. TILLEY and H.R. WELLER AND C.M. CHEVES",
-  "evaluation_date": "31-DEC-1992",
+  "evaluation_date": "1992-12-31",
   "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=16n&rad_types=g",
   "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
   "extraction_date": "2026-11-30",

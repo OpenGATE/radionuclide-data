@@ -91,7 +91,7 @@ def iso_date(s):
     """'30-Aug-2019' -> '2019-08-30'"""
     try:
         d, m, y = s.strip().split("-")
-        return datetime.date(int(y), MONTHS[m], int(d)).isoformat()
+        return datetime.date(int(y), MONTHS[m.capitalize()], int(d)).isoformat()
     except (ValueError, KeyError):
         return text(s)
 

@@ -12,7 +12,7 @@
  "source": {
   "database": "ensdf",
   "evaluation": "ENSDF, T.D. Johnson and Y.J. Chen and S. Enkhbold and G. Khalil and B. Yang",
-  "evaluation_date": "28-FEB-2013",
+  "evaluation_date": "2013-02-28",
   "url": "https://nds.iaea.org/relnsd/v1/data?fields=decay_rads&nuclides=211fr&rad_types=g",
   "raw": "raw/ensdf/decay_rads_*.csv.gz, raw/ensdf/bin_beta_*.csv.gz",
   "extraction_date": "2026-11-30",
