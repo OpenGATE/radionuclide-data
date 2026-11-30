@@ -1,0 +1,54 @@
+name: CI
+
+# Build the wheel and run the tests on the installed wheel.
+# A tag v* (e.g. v0.1.0) also publishes the wheel to PyPI (trusted publishing:
+# PyPI project radionuclide-data, publisher OpenGATE/radionuclide-data,
+# workflow main.yml, environment pypi).
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build_and_test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build
+        run: |
+          pip install build pytest
+          python -m build
+          ls -l dist
+      - name: Check that the tag is the package version
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: |
+          v=$(grep -m1 '^version' pyproject.toml | cut -d'"' -f2)
+          test "v$v" = "${GITHUB_REF_NAME}"
+      - name: Tests on the installed wheel
+        run: |
+          pip install dist/*.whl
+          cd tests && python -m pytest -q .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/
+
+  publish:
+    needs: build_and_test
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1
