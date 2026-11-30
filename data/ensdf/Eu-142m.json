@@ -4,7 +4,7 @@
   "name": "Eu-142m",
   "Z": 63,
   "A": 142,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 73.38,
   "half_life_unc_s": 0.48,
   "name_in_source": "142eu level 0+X keV"

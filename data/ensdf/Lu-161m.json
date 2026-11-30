@@ -4,7 +4,7 @@
   "name": "Lu-161m",
   "Z": 71,
   "A": 161,
-  "level_keV": 166.5,
+  "level_keV": null,
   "half_life_s": 0.0073,
   "half_life_unc_s": 0.0004,
   "name_in_source": "161lu level 166.5+X keV"

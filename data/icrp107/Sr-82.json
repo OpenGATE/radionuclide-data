@@ -1,0 +1,85 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Sr-82",
+  "Z": 38,
+  "A": 82,
+  "level_keV": 0,
+  "half_life_s": 2191104.00,
+  "half_life_unc_s": null,
+  "name_in_source": "Sr-82"
+ },
+ "source": {
+  "database": "icrp107",
+  "evaluation": "ICRP Publication 107 (2008), A. Endo and K.F. Eckerman",
+  "evaluation_date": "2008",
+  "url": "https://journals.sagepub.com/doi/suppl/10.1177/ANIB_38_3/suppl_file/P107JAICRP_38_3_Nuclear_Decay_Data_suppl_data.zip",
+  "raw": "raw/icrp107/ICRP-07.NDX, ICRP-07.RAD.gz, ICRP-07.BET.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "beta-", "beta+", "ce", "auger", "alpha", "alpha_recoil", "fission_fragment", "neutron", "spectra:beta-", "spectra:beta+", "spectra:beta"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 1.0000,
+   "fraction_unc": null,
+   "daughter": "Rb-82"
+  }
+ ],
+ "emissions": {
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.0152761, null, 9.00246, null, "X"],
+    [0.0166827, null, 0.00000309063, null, "X"],
+    [0.0620000, null, 7.38522E-10, null, "X"],
+    [0.136054, null, 0.000282051, null, "X"],
+    [0.180900, null, 0.00000331878, null, "X"],
+    [0.242900, null, 0.0000195245, null, "X"],
+    [1.49192, null, 0.00306725, null, "X"],
+    [1.55392, null, 0.00113693, null, "X"],
+    [1.55841, null, 0.0000108374, null, "X"],
+    [1.56780, null, 0.0000103246, null, "X"],
+    [1.62981, null, 0.00000848724, null, "X"],
+    [1.68590, null, 0.00140947, null, "X"],
+    [1.68753, null, 0.0133345, null, "X"],
+    [1.74790, null, 0.00692881, null, "X"],
+    [1.76838, null, 0.000120571, null, "X"],
+    [1.78437, null, 1.79329E-7, null, "X"],
+    [1.78535, null, 1.71391E-7, null, "X"],
+    [1.80131, null, 0.000282763, null, "X"],
+    [1.81071, null, 0.000500287, null, "X"],
+    [1.83038, null, 0.0000612905, null, "X"],
+    [1.84735, null, 1.71658E-7, null, "X"],
+    [1.92881, null, 0.00000178774, null, "X"],
+    [1.93043, null, 0.00000266057, null, "X"],
+    [2.02727, null, 0.0000315126, null, "X"],
+    [2.02825, null, 0.0000559278, null, "X"],
+    [13.2919, null, 0.167391, null, "X"],
+    [13.3539, null, 0.322028, null, "X"],
+    [14.9123, null, 0.0240000, null, "X"],
+    [14.9217, null, 0.0467838, null, "X"],
+    [15.0398, null, 0.0000770985, null, "X"],
+    [15.0414, null, 0.000110251, null, "X"],
+    [15.1383, null, 0.00261486, null, "X"],
+    [15.1392, null, 0.00503912, null, "X"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.0126043, null, 2.63976, null, "AE"],
+    [0.0650274, null, 2.64413, null, "AE"],
+    [0.0735295, null, 1.06749, null, "AE"],
+    [0.0923238, null, 0.0471172, null, "AE"],
+    [0.107514, null, 0.224733, null, "AE"],
+    [1.49002, null, 0.993430, null, "AE"],
+    [1.61204, null, 0.0805505, null, "AE"],
+    [1.79201, null, 0.00261404, null, "AE"],
+    [11.4024, null, 0.213375, null, "AE"],
+    [13.0522, null, 0.0700262, null, "AE"],
+    [14.7045, null, 0.00561117, null, "AE"]
+   ]
+  }
+ }
+}

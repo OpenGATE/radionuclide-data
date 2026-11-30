@@ -4,7 +4,7 @@
   "name": "Rh-94m",
   "Z": 45,
   "A": 94,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 25.8,
   "half_life_unc_s": 0.2,
   "name_in_source": "94rh level 0+X keV"

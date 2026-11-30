@@ -4,7 +4,7 @@
   "name": "Os-183m2",
   "Z": 76,
   "A": 183,
-  "level_keV": 4181.78,
+  "level_keV": null,
   "half_life_s": 3E-8,
   "half_life_unc_s": null,
   "name_in_source": "183os level 4181.78+X keV"

@@ -4,7 +4,7 @@
   "name": "Bi-198m2",
   "Z": 83,
   "A": 198,
-  "level_keV": 248.5,
+  "level_keV": null,
   "half_life_s": 7.7,
   "half_life_unc_s": 0.5,
   "name_in_source": "198bi level 248.5+X keV"

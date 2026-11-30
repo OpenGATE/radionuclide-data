@@ -4,7 +4,7 @@
   "name": "Ta-178m2",
   "Z": 73,
   "A": 178,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 558.6,
   "half_life_unc_s": 1.8,
   "name_in_source": "178ta level 0+Y keV"

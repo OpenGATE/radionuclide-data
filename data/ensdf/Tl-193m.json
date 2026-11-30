@@ -4,7 +4,7 @@
   "name": "Tl-193m",
   "Z": 81,
   "A": 193,
-  "level_keV": 365.2,
+  "level_keV": null,
   "half_life_s": 126.6,
   "half_life_unc_s": 9,
   "name_in_source": "193tl level 365.2+X keV"

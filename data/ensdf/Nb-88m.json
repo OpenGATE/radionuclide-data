@@ -4,7 +4,7 @@
   "name": "Nb-88m",
   "Z": 41,
   "A": 88,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 462,
   "half_life_unc_s": 6,
   "name_in_source": "88nb level 0+X keV"

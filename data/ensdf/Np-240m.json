@@ -4,7 +4,7 @@
   "name": "Np-240m",
   "Z": 93,
   "A": 240,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 433.2,
   "half_life_unc_s": 1.2,
   "name_in_source": "240np level 0+X keV"

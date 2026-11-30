@@ -4,7 +4,7 @@
   "name": "Tc-102m",
   "Z": 43,
   "A": 102,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 261,
   "half_life_unc_s": 4.2,
   "name_in_source": "102tc level 0+X keV"

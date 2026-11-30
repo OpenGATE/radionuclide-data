@@ -1,0 +1,104 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Sb-124m2",
+  "Z": 51,
+  "A": 124,
+  "level_keV": 36.844,
+  "half_life_s": 1212.0,
+  "half_life_unc_s": null,
+  "name_in_source": "Sb-124n"
+ },
+ "source": {
+  "database": "icrp107",
+  "evaluation": "ICRP Publication 107 (2008), A. Endo and K.F. Eckerman",
+  "evaluation_date": "2008",
+  "url": "https://journals.sagepub.com/doi/suppl/10.1177/ANIB_38_3/suppl_file/P107JAICRP_38_3_Nuclear_Decay_Data_suppl_data.zip",
+  "raw": "raw/icrp107/ICRP-07.NDX, ICRP-07.RAD.gz, ICRP-07.BET.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "beta-", "beta+", "ce", "auger", "alpha", "alpha_recoil", "fission_fragment", "neutron", "spectra:beta-", "spectra:beta+", "spectra:beta"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.0000,
+   "fraction_unc": null,
+   "daughter": "Sb-124m"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [25.9800, null, 0.0000310446, null, "G"]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.0122312, null, 11.3105, null, "X"],
+    [0.0693101, null, 0.0000621161, null, "X"],
+    [0.255500, null, 1.16569E-8, null, "X"],
+    [0.287700, null, 3.18093E-8, null, "X"],
+    [0.497593, null, 0.00285837, null, "X"],
+    [0.543200, null, 4.62863E-7, null, "X"],
+    [3.20153, null, 0.00341403, null, "X"],
+    [3.32135, null, 0.0000177571, null, "X"],
+    [3.36880, null, 0.0000166076, null, "X"],
+    [3.45701, null, 0.00119902, null, "X"],
+    [3.58271, null, 0.00316862, null, "X"],
+    [3.59265, null, 0.0280980, null, "X"],
+    [3.62430, null, 0.0000159153, null, "X"],
+    [3.83821, null, 0.0196172, null, "X"],
+    [3.86454, null, 0.0000184155, null, "X"],
+    [3.91201, null, 0.0000297353, null, "X"],
+    [3.97222, null, 0.000265078, null, "X"],
+    [4.01348, null, 0.00000123785, null, "X"],
+    [4.02238, null, 0.00000118322, null, "X"],
+    [4.08862, null, 0.000398938, null, "X"],
+    [4.08994, null, 0.00354649, null, "X"],
+    [4.11458, null, 0.0000299256, null, "X"],
+    [4.12277, null, 5.09337E-8, null, "X"],
+    [4.12348, null, 4.63303E-8, null, "X"],
+    [4.12591, null, 2.42801E-7, null, "X"],
+    [4.13585, null, 3.62376E-7, null, "X"],
+    [4.22772, null, 0.000151874, null, "X"],
+    [4.27787, null, 0.00000153464, null, "X"],
+    [4.34413, null, 0.00252337, null, "X"],
+    [4.37007, null, 0.0000144819, null, "X"],
+    [4.37898, null, 6.02734E-8, null, "X"],
+    [4.55667, null, 0.00000369620, null, "X"],
+    [4.56559, null, 0.00000608168, null, "X"],
+    [4.63183, null, 2.59369E-8, null, "X"],
+    [4.63316, null, 3.91698E-8, null, "X"],
+    [4.66597, null, 1.52593E-7, null, "X"],
+    [4.66668, null, 2.38738E-7, null, "X"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [21.3063, null, 0.00157479, null, "IE"],
+    [21.5940, null, 0.318934, null, "IE"],
+    [21.8495, null, 0.459468, null, "IE"],
+    [25.2183, null, 0.182222, null, "IE"],
+    [25.9800, null, 0.0377702, null, "IE"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.0168831, null, 5.57086, null, "AE"],
+    [0.0275224, null, 1.84575, null, "AE"],
+    [0.124795, null, 0.619576, null, "AE"],
+    [0.179632, null, 0.0556476, null, "AE"],
+    [0.421445, null, 1.45560, null, "AE"],
+    [0.500366, null, 0.0436222, null, "AE"],
+    [0.631999, null, 0.000101944, null, "AE"],
+    [2.94736, null, 0.556961, null, "AE"],
+    [3.49810, null, 0.150213, null, "AE"],
+    [4.06709, null, 0.0102632, null, "AE"]
+   ]
+  }
+ }
+}

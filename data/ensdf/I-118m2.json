@@ -4,7 +4,7 @@
   "name": "I-118m2",
   "Z": 53,
   "A": 118,
-  "level_keV": 104,
+  "level_keV": null,
   "half_life_s": 510,
   "half_life_unc_s": 30,
   "name_in_source": "118i level 104+X keV"

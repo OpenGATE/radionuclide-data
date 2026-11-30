@@ -4,7 +4,7 @@
   "name": "Au-190m",
   "Z": 79,
   "A": 190,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 0.125,
   "half_life_unc_s": 0.02,
   "name_in_source": "190au level 0+X keV"

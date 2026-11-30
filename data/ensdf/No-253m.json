@@ -4,7 +4,7 @@
   "name": "No-253m",
   "Z": 102,
   "A": 253,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 0.000706,
   "half_life_unc_s": 0.000024,
   "name_in_source": "253no level 0+X keV"

@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ca-41",
+  "Z": 20,
+  "A": 41,
+  "level_keV": 0,
+  "half_life_s": 3218806460160.0,
+  "half_life_unc_s": null,
+  "name_in_source": "Ca-41"
+ },
+ "source": {
+  "database": "icrp107",
+  "evaluation": "ICRP Publication 107 (2008), A. Endo and K.F. Eckerman",
+  "evaluation_date": "2008",
+  "url": "https://journals.sagepub.com/doi/suppl/10.1177/ANIB_38_3/suppl_file/P107JAICRP_38_3_Nuclear_Decay_Data_suppl_data.zip",
+  "raw": "raw/icrp107/ICRP-07.NDX, ICRP-07.RAD.gz, ICRP-07.BET.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "beta-", "beta+", "ce", "auger", "alpha", "alpha_recoil", "fission_fragment", "neutron", "spectra:beta-", "spectra:beta+", "spectra:beta"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 1.0000,
+   "fraction_unc": null,
+   "daughter": "K-41"
+  }
+ ],
+ "emissions": {
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.00301000, null, 2.19287E-12, null, "X"],
+    [0.0262293, null, 3.72972, null, "X"],
+    [0.0695099, null, 0.0000441142, null, "X"],
+    [0.0725200, null, 0.000124606, null, "X"],
+    [0.258140, null, 0.000822403, null, "X"],
+    [0.261151, null, 0.000447425, null, "X"],
+    [0.274890, null, 2.33469E-7, null, "X"],
+    [0.275171, null, 2.29333E-7, null, "X"],
+    [0.278180, null, 2.57832E-7, null, "X"],
+    [0.294420, null, 0.0000200551, null, "X"],
+    [0.297431, null, 0.0000109215, null, "X"],
+    [0.347410, null, 0.0000584130, null, "X"],
+    [0.347690, null, 0.0000894266, null, "X"],
+    [3.28166, null, 0.0373706, null, "X"],
+    [3.28466, null, 0.0737877, null, "X"],
+    [3.55955, null, 0.00356868, null, "X"],
+    [3.55983, null, 0.00706175, null, "X"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.0405727, null, 0.368462, null, "AE"],
+    [0.249300, null, 1.58382, null, "AE"],
+    [0.274650, null, 0.0201318, null, "AE"],
+    [2.95325, null, 0.636220, null, "AE"],
+    [3.23898, null, 0.128216, null, "AE"],
+    [3.52775, null, 0.00652896, null, "AE"]
+   ]
+  }
+ }
+}

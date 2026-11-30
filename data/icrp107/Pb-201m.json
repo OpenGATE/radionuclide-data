@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Pb-201m",
+  "Z": 82,
+  "A": 201,
+  "level_keV": null,
+  "half_life_s": 61,
+  "half_life_unc_s": null,
+  "name_in_source": "Pb-201m"
+ },
+ "source": {
+  "database": "icrp107",
+  "evaluation": "ICRP Publication 107 (2008), A. Endo and K.F. Eckerman",
+  "evaluation_date": "2008",
+  "url": "https://journals.sagepub.com/doi/suppl/10.1177/ANIB_38_3/suppl_file/P107JAICRP_38_3_Nuclear_Decay_Data_suppl_data.zip",
+  "raw": "raw/icrp107/ICRP-07.NDX, ICRP-07.RAD.gz, ICRP-07.BET.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "beta-", "beta+", "ce", "auger", "alpha", "alpha_recoil", "fission_fragment", "neutron", "spectra:beta-", "spectra:beta+", "spectra:beta"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.0000,
+   "fraction_unc": null,
+   "daughter": "Pb-201"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [629.100, null, 0.542224, null, "G"]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.0266201, null, 5.68627, null, "X"],
+    [0.0735825, null, 0.00000440498, null, "X"],
+    [0.341166, null, 0.000455917, null, "X"],
+    [0.596000, null, 9.65484E-7, null, "X"],
+    [2.21100, null, 0.00000123894, null, "X"],
+    [2.37972, null, 0.0213865, null, "X"],
+    [2.80700, null, 0.000247351, null, "X"],
+    [9.21570, null, 0.00384918, null, "X"],
+    [9.49069, null, 0.0000404405, null, "X"],
+    [9.98539, null, 0.0000365577, null, "X"],
+    [10.4453, null, 0.00673347, null, "X"],
+    [10.5510, null, 0.0592760, null, "X"],
+    [11.4267, null, 0.000997242, null, "X"],
+    [12.1633, null, 0.000859839, null, "X"],
+    [12.1964, null, 0.0000409219, null, "X"],
+    [12.2840, null, 0.00000914426, null, "X"],
+    [12.2977, null, 0.00271767, null, "X"],
+    [12.4057, null, 0.00000937158, null, "X"],
+    [12.6048, null, 0.00126124, null, "X"],
+    [12.6275, null, 0.0114076, null, "X"],
+    [12.6563, null, 0.0366526, null, "X"],
+    [12.7924, null, 0.00296775, null, "X"],
+    [12.8870, null, 0.00000999055, null, "X"],
+    [12.8872, null, 0.000186746, null, "X"],
+    [12.8921, null, 0.0000557736, null, "X"],
+    [12.9291, null, 0.00000191365, null, "X"],
+    [12.9524, null, 0.00000198099, null, "X"],
+    [13.0112, null, 0.000153837, null, "X"],
+    [13.0140, null, 0.00136303, null, "X"],
+    [13.0249, null, 0.0000235855, null, "X"],
+    [13.0330, null, 4.70344E-8, null, "X"],
+    [13.0347, null, 3.85935E-8, null, "X"],
+    [13.2523, null, 0.0000981170, null, "X"],
+    [13.3580, null, 0.000146826, null, "X"],
+    [14.3743, null, 0.000257423, null, "X"],
+    [14.6167, null, 0.0000113624, null, "X"],
+    [14.8158, null, 0.00748451, null, "X"],
+    [15.0910, null, 0.000699394, null, "X"],
+    [15.0980, null, 0.0000315554, null, "X"],
+    [15.0981, null, 0.0000549092, null, "X"],
+    [15.1634, null, 0.00000228991, null, "X"],
+    [15.2127, null, 0.000832603, null, "X"],
+    [15.2222, null, 0.000926230, null, "X"],
+    [15.2359, null, 0.00000712585, null, "X"],
+    [15.2457, null, 4.76248E-8, null, "X"],
+    [15.4118, null, 0.0000150769, null, "X"],
+    [15.4345, null, 0.0000238555, null, "X"],
+    [15.7361, null, 0.000137004, null, "X"],
+    [15.7594, null, 0.000160238, null, "X"],
+    [15.8182, null, 0.00000175842, null, "X"],
+    [15.8210, null, 0.00000274715, null, "X"],
+    [15.8400, null, 0.00000371149, null, "X"],
+    [15.8417, null, 0.00000349804, null, "X"],
+    [73.0390, null, 0.0873910, null, "X"],
+    [75.2501, null, 0.146774, null, "X"],
+    [84.7407, null, 0.0163499, null, "X"],
+    [85.2354, null, 0.0316691, null, "X"],
+    [85.6955, null, 0.000445688, null, "X"],
+    [85.8009, null, 0.000539410, null, "X"],
+    [87.5343, null, 0.00389907, null, "X"],
+    [87.6558, null, 0.00766189, null, "X"],
+    [87.8547, null, 0.000118487, null, "X"],
+    [87.8775, null, 0.000143184, null, "X"],
+    [88.1791, null, 0.000906617, null, "X"],
+    [88.2024, null, 0.00175662, null, "X"],
+    [88.2612, null, 0.0000153510, null, "X"],
+    [88.2640, null, 0.0000179375, null, "X"],
+    [88.2829, null, 0.0000203629, null, "X"],
+    [88.2846, null, 0.0000312293, null, "X"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [540.810, null, 0.309723, null, "IE"],
+    [613.253, null, 0.0747017, null, "IE"],
+    [613.849, null, 0.0177777, null, "IE"],
+    [616.060, null, 0.0176974, null, "IE"],
+    [626.045, null, 0.0286258, null, "IE"],
+    [629.100, null, 0.00925123, null, "IE"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.0421721, null, 1.27860, null, "AE"],
+    [0.0823519, null, 1.84030, null, "AE"],
+    [0.108976, null, 0.00181450, null, "AE"],
+    [0.173840, null, 0.970149, null, "AE"],
+    [0.423115, null, 0.218038, null, "AE"],
+    [0.931292, null, 0.0758675, null, "AE"],
+    [1.91038, null, 0.516570, null, "AE"],
+    [2.17090, null, 0.0643844, null, "AE"],
+    [2.56103, null, 0.00326190, null, "AE"],
+    [8.04380, null, 0.150173, null, "AE"],
+    [10.4199, null, 0.0664234, null, "AE"],
+    [12.8240, null, 0.00703955, null, "AE"],
+    [58.7487, null, 0.00740150, null, "AE"],
+    [70.7077, null, 0.00404780, null, "AE"],
+    [82.6805, null, 0.000533733, null, "AE"]
+   ]
+  }
+ }
+}

@@ -4,7 +4,7 @@
   "name": "Bi-200m",
   "Z": 83,
   "A": 200,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 1860,
   "half_life_unc_s": 120,
   "name_in_source": "200bi level 0+X keV"

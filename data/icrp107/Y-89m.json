@@ -1,0 +1,109 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Y-89m",
+  "Z": 39,
+  "A": 89,
+  "level_keV": 908.97,
+  "half_life_s": 15.663,
+  "half_life_unc_s": null,
+  "name_in_source": "Y-89m"
+ },
+ "source": {
+  "database": "icrp107",
+  "evaluation": "ICRP Publication 107 (2008), A. Endo and K.F. Eckerman",
+  "evaluation_date": "2008",
+  "url": "https://journals.sagepub.com/doi/suppl/10.1177/ANIB_38_3/suppl_file/P107JAICRP_38_3_Nuclear_Decay_Data_suppl_data.zip",
+  "raw": "raw/icrp107/ICRP-07.NDX, ICRP-07.RAD.gz, ICRP-07.BET.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "beta-", "beta+", "ce", "auger", "alpha", "alpha_recoil", "fission_fragment", "neutron", "spectra:beta-", "spectra:beta+", "spectra:beta"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.0000,
+   "fraction_unc": null,
+   "daughter": "Y-89"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [908.960, null, 0.991600, null, "G"]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.00529808, null, 0.111662, null, "X"],
+    [0.0211586, null, 5.47548E-8, null, "X"],
+    [0.0782003, null, 8.53332E-12, null, "X"],
+    [0.162631, null, 0.00000370744, null, "X"],
+    [0.195200, null, 2.46098E-8, null, "X"],
+    [0.273399, null, 1.50770E-7, null, "X"],
+    [1.69571, null, 0.0000271631, null, "X"],
+    [1.76923, null, 1.05134E-7, null, "X"],
+    [1.77392, null, 0.00000880394, null, "X"],
+    [1.78158, null, 9.97572E-8, null, "X"],
+    [1.85978, null, 7.39064E-8, null, "X"],
+    [1.91276, null, 0.0000153614, null, "X"],
+    [1.91499, null, 0.000140124, null, "X"],
+    [1.99096, null, 0.0000700035, null, "X"],
+    [2.02814, null, 0.00000118365, null, "X"],
+    [2.04264, null, 0.00000257570, null, "X"],
+    [2.04779, null, 2.41076E-9, null, "X"],
+    [2.04936, null, 2.31131E-9, null, "X"],
+    [2.05498, null, 0.00000450988, null, "X"],
+    [2.07626, null, 8.23193E-8, null, "X"],
+    [2.07637, null, 7.28231E-7, null, "X"],
+    [2.10635, null, 5.59324E-7, null, "X"],
+    [2.12756, null, 2.16845E-9, null, "X"],
+    [2.15446, null, 3.78233E-7, null, "X"],
+    [2.18616, null, 1.85921E-8, null, "X"],
+    [2.18839, null, 2.76799E-8, null, "X"],
+    [2.32119, null, 3.51091E-7, null, "X"],
+    [2.32276, null, 6.19753E-7, null, "X"],
+    [2.34966, null, 8.73902E-11, null, "X"],
+    [2.34977, null, 1.29928E-10, null, "X"],
+    [14.8403, null, 0.00154019, null, "X"],
+    [14.9185, null, 0.00295110, null, "X"],
+    [16.6877, null, 0.000228664, null, "X"],
+    [16.7001, null, 0.000445532, null, "X"],
+    [16.8313, null, 8.78121E-7, null, "X"],
+    [16.8335, null, 0.00000125034, null, "X"],
+    [16.9663, null, 0.0000337098, null, "X"],
+    [16.9678, null, 0.0000648972, null, "X"],
+    [16.9948, null, 5.18151E-9, null, "X"],
+    [16.9949, null, 7.32136E-9, null, "X"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [891.960, null, 0.00744745, null, "IE"],
+    [906.605, null, 0.000837614, null, "IE"],
+    [906.800, null, 0.0000489144, null, "IE"],
+    [906.879, null, 0.0000282377, null, "IE"],
+    [908.660, null, 0.000160379, null, "IE"],
+    [908.960, null, 0.0000265785, null, "IE"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.0202946, null, 0.0621104, null, "AE"],
+    [0.0945678, null, 0.0190427, null, "AE"],
+    [0.0962151, null, 0.00849114, null, "AE"],
+    [0.100485, null, 0.00173614, null, "AE"],
+    [0.131701, null, 0.000700464, null, "AE"],
+    [1.66231, null, 0.00802007, null, "AE"],
+    [1.82703, null, 0.000802509, null, "AE"],
+    [2.04890, null, 0.0000301498, null, "AE"],
+    [12.6657, null, 0.00158432, null, "AE"],
+    [14.5497, null, 0.000550815, null, "AE"],
+    [16.4357, null, 0.0000460830, null, "AE"]
+   ]
+  }
+ }
+}

@@ -4,7 +4,7 @@
   "name": "Pb-199m",
   "Z": 82,
   "A": 199,
-  "level_keV": 424.8,
+  "level_keV": null,
   "half_life_s": 732,
   "half_life_unc_s": 18,
   "name_in_source": "199pb level 424.8+X keV"

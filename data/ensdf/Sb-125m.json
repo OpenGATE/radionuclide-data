@@ -4,7 +4,7 @@
   "name": "Sb-125m",
   "Z": 51,
   "A": 125,
-  "level_keV": 1971.25,
+  "level_keV": null,
   "half_life_s": 0.000025,
   "half_life_unc_s": 0.000004,
   "name_in_source": "125sb level 1971.25+X keV"

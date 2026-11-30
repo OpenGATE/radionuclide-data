@@ -4,7 +4,7 @@
   "name": "Ir-194m2",
   "Z": 77,
   "A": 194,
-  "level_keV": 190,
+  "level_keV": null,
   "half_life_s": 14774400,
   "half_life_unc_s": 950400,
   "name_in_source": "194ir level 190+X keV"

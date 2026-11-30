@@ -1,0 +1,66 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Pr-142m",
+  "Z": 59,
+  "A": 142,
+  "level_keV": null,
+  "half_life_s": 876.0,
+  "half_life_unc_s": null,
+  "name_in_source": "Pr-142m"
+ },
+ "source": {
+  "database": "icrp107",
+  "evaluation": "ICRP Publication 107 (2008), A. Endo and K.F. Eckerman",
+  "evaluation_date": "2008",
+  "url": "https://journals.sagepub.com/doi/suppl/10.1177/ANIB_38_3/suppl_file/P107JAICRP_38_3_Nuclear_Decay_Data_suppl_data.zip",
+  "raw": "raw/icrp107/ICRP-07.NDX, ICRP-07.RAD.gz, ICRP-07.BET.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "beta-", "beta+", "ce", "auger", "alpha", "alpha_recoil", "fission_fragment", "neutron", "spectra:beta-", "spectra:beta+", "spectra:beta"]
+ },
+ "decay_modes": [
+  {
+   "mode": "IT",
+   "fraction": 1.0000,
+   "fraction_unc": null,
+   "daughter": "Pr-142"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [3.68300, null, 7.89342E-11, null, "G"]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.0153125, null, 6.68477, null, "X"],
+    [0.0183560, null, 9.05991E-9, null, "X"],
+    [0.126101, null, 0.000144128, null, "X"],
+    [0.862848, null, 0.00497751, null, "X"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [2.45460, null, 0.787278, null, "IE"],
+    [3.68300, null, 0.212722, null, "IE"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.0129601, null, 0.794606, null, "AE"],
+    [0.0335200, null, 0.00645242, null, "AE"],
+    [0.0708445, null, 0.711290, null, "AE"],
+    [0.0867442, null, 2.58458, null, "AE"],
+    [0.130894, null, 0.579540, null, "AE"],
+    [0.684331, null, 0.724624, null, "AE"],
+    [0.856900, null, 0.0564330, null, "AE"],
+    [1.06296, null, 0.00143338, null, "AE"]
+   ]
+  }
+ }
+}

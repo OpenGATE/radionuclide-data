@@ -4,7 +4,7 @@
   "name": "Bk-246m",
   "Z": 97,
   "A": 246,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 155520,
   "half_life_unc_s": 1728,
   "name_in_source": "246bk level 0+X keV"

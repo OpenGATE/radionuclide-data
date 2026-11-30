@@ -4,7 +4,7 @@
   "name": "Hg-187m",
   "Z": 80,
   "A": 187,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 144,
   "half_life_unc_s": 18,
   "name_in_source": "187hg level 0+X keV"

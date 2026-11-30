@@ -38,3 +38,37 @@ with a browser, then:
   same).
 - The current files come from a copy of the ICRP 107 CD (DECDATA), dated
   August 2008.
+
+## Conversion
+
+`python scripts/icrp107_to_json.py [--nuclides Lu-177 Ir-192n]` writes
+`data/icrp107/<name>.json` (format: readme 004). Run the ENSDF
+conversion first (names and levels of the isomers).
+
+- `ICRP-07.NDX`, fixed-width columns: name (7), half-life (8), unit (2),
+  modes (8), pointers, then up to four daughters (name, pointer,
+  branching). Spontaneous fission is a daughter called `SF`. The mode of
+  each daughter comes from the change of Z and A.
+- `ICRP-07.RAD`: per nuclide a header `name half-life n`, then n rows
+  `code yield energy(MeV) label`. Codes: 1 gamma (G; PG and DG: prompt
+  and delayed fission gammas), 2 X, 3 annihilation (AQ), 4 beta+, 5 beta-
+  (B-; DB: delayed fission betas), 6 conversion electrons (IE), 7 Auger
+  (AE), 8 alpha, 9 alpha recoil (AR), 10 fission fragments, 11 neutrons.
+  The label is kept in the column `type`. Beta rows give the mean energy.
+- `ICRP-07.BET`: per nuclide `name n`, then n points `E (MeV) dN/dE
+  (1/MeV per decay)`, fixed width (above 10 MeV the energy fills the
+  space: `10.000001.711E-03`). One spectrum per nuclide: for a nuclide
+  with both beta- and beta+ it is their sum (Cu-64: 0.565 = 0.390 +
+  0.174), stored as `beta`.
+- No uncertainties (null). MeV -> keV and 1/MeV -> 1/keV by shifting the
+  decimal point.
+- Half-life units ms, us, s, m, h, d, y, with 1 y = 365.2422 d as in
+  ENSDF (the ICRP 107 documents do not say; Geant4 uses 365 d).
+- Isomers: ICRP writes m, n (`Ir-192n`). An isomer takes the name and
+  level of the ENSDF isomer of the same nuclide with the closest
+  half-life (factor 1.3 at most): `Ir-192n` -> `Ir-192m2` (168.14 keV),
+  `Bi-212n` -> `Bi-212m2`. Without a match (7 isomers, e.g. `Y-84m`,
+  which is the ground state in ENSDF, or `Ag-109m`, absent from the IAEA
+  API) the name is m, m2, m3 for m, n, p and the level is null.
+- The branching fractions of a few nuclides sum to less than 1 in ICRP
+  107 (At-219 0.97, U-228 0.975, Es-250 0.985): kept as given.

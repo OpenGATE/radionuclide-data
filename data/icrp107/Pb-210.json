@@ -1,0 +1,155 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Pb-210",
+  "Z": 82,
+  "A": 210,
+  "level_keV": 0,
+  "half_life_s": 700563758.976000,
+  "half_life_unc_s": null,
+  "name_in_source": "Pb-210"
+ },
+ "source": {
+  "database": "icrp107",
+  "evaluation": "ICRP Publication 107 (2008), A. Endo and K.F. Eckerman",
+  "evaluation_date": "2008",
+  "url": "https://journals.sagepub.com/doi/suppl/10.1177/ANIB_38_3/suppl_file/P107JAICRP_38_3_Nuclear_Decay_Data_suppl_data.zip",
+  "raw": "raw/icrp107/ICRP-07.NDX, ICRP-07.RAD.gz, ICRP-07.BET.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "beta-", "beta+", "ce", "auger", "alpha", "alpha_recoil", "fission_fragment", "neutron", "spectra:beta-", "spectra:beta+", "spectra:beta"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B-",
+   "fraction": 1.0000,
+   "fraction_unc": null,
+   "daughter": "Bi-210"
+  },
+  {
+   "mode": "A",
+   "fraction": 1.9000E-8,
+   "fraction_unc": null,
+   "daughter": "Hg-206"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [46.5390, null, 0.0425000, null, "G"]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.0324738, null, 11.7867, null, "X"],
+    [0.0792209, null, 0.0000119868, null, "X"],
+    [0.359052, null, 0.00100837, null, "X"],
+    [0.608000, null, 0.00000654864, null, "X"],
+    [2.34300, null, 0.00000106544, null, "X"],
+    [2.46022, null, 0.0465188, null, "X"],
+    [2.95100, null, 0.00184268, null, "X"],
+    [9.45110, null, 0.00656621, null, "X"],
+    [9.73226, null, 0.0000709420, null, "X"],
+    [10.2580, null, 0.0000641005, null, "X"],
+    [10.7270, null, 0.0114842, null, "X"],
+    [10.8390, null, 0.101131, null, "X"],
+    [11.7941, null, 0.000768220, null, "X"],
+    [12.5016, null, 0.00149548, null, "X"],
+    [12.6011, null, 0.0000323188, null, "X"],
+    [12.6256, null, 0.0000160325, null, "X"],
+    [12.6833, null, 0.0191863, null, "X"],
+    [12.7558, null, 0.0000165352, null, "X"],
+    [12.9601, null, 0.00216917, null, "X"],
+    [12.9844, null, 0.0196372, null, "X"],
+    [13.0700, null, 0.0281626, null, "X"],
+    [13.2091, null, 0.0205435, null, "X"],
+    [13.2511, null, 0.0000181524, null, "X"],
+    [13.2569, null, 0.000101255, null, "X"],
+    [13.2581, null, 0.000328138, null, "X"],
+    [13.3019, null, 0.00000336328, null, "X"],
+    [13.3275, null, 0.00000352044, null, "X"],
+    [13.3896, null, 0.000283800, null, "X"],
+    [13.3928, null, 0.00252856, null, "X"],
+    [13.4073, null, 0.0000454827, null, "X"],
+    [13.4164, null, 1.49011E-7, null, "X"],
+    [13.4187, null, 1.28598E-7, null, "X"],
+    [13.6780, null, 0.000710804, null, "X"],
+    [13.7900, null, 0.00106329, null, "X"],
+    [14.8446, null, 0.000199308, null, "X"],
+    [15.0988, null, 0.00000905219, null, "X"],
+    [15.3031, null, 0.00581506, null, "X"],
+    [15.5766, null, 0.00496559, null, "X"],
+    [15.5941, null, 0.0000256910, null, "X"],
+    [15.6011, null, 0.0000433297, null, "X"],
+    [15.6706, null, 0.00000183707, null, "X"],
+    [15.7068, null, 0.00582071, null, "X"],
+    [15.7326, null, 0.000772704, null, "X"],
+    [15.7503, null, 0.00000612012, null, "X"],
+    [15.7617, null, 7.17233E-8, null, "X"],
+    [15.9111, null, 0.000110388, null, "X"],
+    [15.9354, null, 0.000174909, null, "X"],
+    [16.2529, null, 0.000999871, null, "X"],
+    [16.2786, null, 0.00115638, null, "X"],
+    [16.3406, null, 0.0000138019, null, "X"],
+    [16.3438, null, 0.0000216900, null, "X"],
+    [16.3674, null, 0.0000476817, null, "X"],
+    [16.3697, null, 0.0000462513, null, "X"]
+   ]
+  },
+  "beta-": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [4.16160, null, 0.840000, null, "B-"],
+    [16.1591, null, 0.160000, null, "B-"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [30.1630, null, 0.554406, null, "IE"],
+    [30.7710, null, 0.0550245, null, "IE"],
+    [33.1140, null, 0.00479905, null, "IE"],
+    [43.3721, null, 0.144867, null, "IE"],
+    [46.5390, null, 0.0472788, null, "IE"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.0407016, null, 2.76469, null, "AE"],
+    [0.0905287, null, 3.74073, null, "AE"],
+    [0.118275, null, 0.00568737, null, "AE"],
+    [0.174238, null, 1.97661, null, "AE"],
+    [0.443381, null, 0.492796, null, "AE"],
+    [0.842482, null, 0.425738, null, "AE"],
+    [1.95868, null, 1.05227, null, "AE"],
+    [2.23468, null, 0.137645, null, "AE"],
+    [2.64473, null, 0.00703631, null, "AE"],
+    [8.33944, null, 0.251868, null, "AE"],
+    [10.8220, null, 0.113453, null, "AE"],
+    [13.3497, null, 0.0122474, null, "AE"]
+   ]
+  },
+  "alpha": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [3719.73, null, 1.90000E-8, null, "A"]
+   ]
+  },
+  "alpha_recoil": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [72.2746, null, 1.90000E-8, null, "AR"]
+   ]
+  }
+ },
+ "spectra": {
+  "beta-": {
+   "binning": "points",
+   "energy_keV": [0.00, 0.10, 0.11, 0.12, 0.13, 0.14, 0.15, 0.16, 0.18, 0.20, 0.22, 0.24, 0.26, 0.28, 0.30, 0.32, 0.36, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 1.00, 1.10, 1.20, 1.30, 1.40, 1.50, 1.60, 1.80, 2.00, 2.20, 2.40, 2.60, 2.80, 3.00, 3.20, 3.60, 4.00, 4.50, 5.00, 5.50, 6.00, 6.50, 7.00, 7.50, 8.00, 8.50, 9.00, 10.00, 11.00, 12.00, 13.00, 14.00, 15.00, 16.00, 18.00, 20.00, 22.00, 24.00, 26.00, 28.00, 30.00, 32.00, 36.00, 40.00, 45.00, 50.00, 55.00, 60.00, 63.10],
+   "dn_de": [0.1582, 0.1564, 0.1563, 0.1561, 0.1559, 0.1557, 0.1555, 0.1554, 0.1550, 0.1546, 0.1543, 0.1539, 0.1536, 0.1532, 0.1529, 0.1525, 0.1518, 0.1511, 0.1502, 0.1493, 0.1484, 0.1475, 0.1467, 0.1458, 0.1449, 0.1441, 0.1432, 0.1423, 0.1406, 0.1389, 0.1372, 0.1355, 0.1339, 0.1322, 0.1305, 0.1273, 0.1240, 0.1208, 0.1177, 0.1146, 0.1115, 0.1085, 0.1055, 0.09967, 0.09400, 0.08715, 0.08056, 0.07424, 0.06819, 0.06240, 0.05689, 0.05164, 0.04666, 0.04195, 0.03751, 0.02946, 0.02250, 0.01665, 0.01191, 0.008277, 0.005773, 0.004398, 0.003893, 0.003576, 0.003271, 0.002977, 0.002696, 0.002427, 0.002170, 0.001927, 0.001479, 0.001087, 0.0006765, 0.0003593, 0.0001392, 0.00002067, 0.000000],
+   "normalisation": 1.00112
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ar-37",
+  "Z": 18,
+  "A": 37,
+  "level_keV": 0,
+  "half_life_s": 3027456.00,
+  "half_life_unc_s": null,
+  "name_in_source": "Ar-37"
+ },
+ "source": {
+  "database": "icrp107",
+  "evaluation": "ICRP Publication 107 (2008), A. Endo and K.F. Eckerman",
+  "evaluation_date": "2008",
+  "url": "https://journals.sagepub.com/doi/suppl/10.1177/ANIB_38_3/suppl_file/P107JAICRP_38_3_Nuclear_Decay_Data_suppl_data.zip",
+  "raw": "raw/icrp107/ICRP-07.NDX, ICRP-07.RAD.gz, ICRP-07.BET.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "beta-", "beta+", "ce", "auger", "alpha", "alpha_recoil", "fission_fragment", "neutron", "spectra:beta-", "spectra:beta+", "spectra:beta"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 1.0000,
+   "fraction_unc": null,
+   "daughter": "Cl-37"
+  }
+ ],
+ "emissions": {
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.00178000, null, 4.02224E-13, null, "X"],
+    [0.0148818, null, 3.88764, null, "X"],
+    [0.0585700, null, 0.0000552929, null, "X"],
+    [0.0603499, null, 0.000141619, null, "X"],
+    [0.182860, null, 0.000372946, null, "X"],
+    [0.184640, null, 0.000202090, null, "X"],
+    [0.195280, null, 5.14810E-8, null, "X"],
+    [0.195410, null, 5.06112E-8, null, "X"],
+    [0.197191, null, 5.62461E-8, null, "X"],
+    [0.255630, null, 0.0000241504, null, "X"],
+    [0.255760, null, 0.0000390779, null, "X"],
+    [2.59542, null, 0.0269429, null, "X"],
+    [2.59720, null, 0.0532931, null, "X"],
+    [2.79248, null, 0.00171705, null, "X"],
+    [2.79262, null, 0.00339866, null, "X"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.0405815, null, 0.402825, null, "AE"],
+    [0.180166, null, 1.68198, null, "AE"],
+    [2.36258, null, 0.703298, null, "AE"],
+    [2.56578, null, 0.106953, null, "AE"],
+    [2.77191, null, 0.00407585, null, "AE"]
+   ]
+  }
+ }
+}

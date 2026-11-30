@@ -1,0 +1,93 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ni-59",
+  "Z": 28,
+  "A": 59,
+  "level_keV": 0,
+  "half_life_s": 3187249534080.0,
+  "half_life_unc_s": null,
+  "name_in_source": "Ni-59"
+ },
+ "source": {
+  "database": "icrp107",
+  "evaluation": "ICRP Publication 107 (2008), A. Endo and K.F. Eckerman",
+  "evaluation_date": "2008",
+  "url": "https://journals.sagepub.com/doi/suppl/10.1177/ANIB_38_3/suppl_file/P107JAICRP_38_3_Nuclear_Decay_Data_suppl_data.zip",
+  "raw": "raw/icrp107/ICRP-07.NDX, ICRP-07.RAD.gz, ICRP-07.BET.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "beta-", "beta+", "ce", "auger", "alpha", "alpha_recoil", "fission_fragment", "neutron", "spectra:beta-", "spectra:beta+", "spectra:beta"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.0000,
+   "fraction_unc": null,
+   "daughter": "Co-59"
+  }
+ ],
+ "emissions": {
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.0135365, null, 5.41297, null, "X"],
+    [0.0152500, null, 1.28734E-10, null, "X"],
+    [0.0532537, null, 0.0000191107, null, "X"],
+    [0.115410, null, 0.00000780021, null, "X"],
+    [0.130660, null, 0.0000321687, null, "X"],
+    [0.682598, null, 0.00361036, null, "X"],
+    [0.697849, null, 0.00192488, null, "X"],
+    [0.718119, null, 0.00000512190, null, "X"],
+    [0.720029, null, 0.00000498263, null, "X"],
+    [0.735280, null, 0.00000511784, null, "X"],
+    [0.778359, null, 0.000158571, null, "X"],
+    [0.778570, null, 0.00174175, null, "X"],
+    [0.784479, null, 0.0000776379, null, "X"],
+    [0.793612, null, 0.000952184, null, "X"],
+    [0.799732, null, 0.0000423053, null, "X"],
+    [0.848779, null, 0.000185456, null, "X"],
+    [0.850688, null, 0.000276772, null, "X"],
+    [0.909020, null, 6.22533E-7, null, "X"],
+    [0.909230, null, 8.26322E-7, null, "X"],
+    [6.87316, null, 0.0983826, null, "X"],
+    [6.88840, null, 0.192369, null, "X"],
+    [7.60650, null, 0.0119436, null, "X"],
+    [7.60846, null, 0.0234528, null, "X"],
+    [7.66677, null, 0.00000787849, null, "X"],
+    [7.66698, null, 0.0000114765, null, "X"]
+   ]
+  },
+  "annihilation": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [511.000, null, 0.0000304000, null, "AQ"]
+   ]
+  },
+  "beta+": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [26.9018, null, 0.0000152000, null, "B+"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.0438318, null, 2.21901, null, "AE"],
+    [0.0749251, null, 0.261325, null, "AE"],
+    [0.698258, null, 1.35837, null, "AE"],
+    [0.745014, null, 0.0158717, null, "AE"],
+    [6.03079, null, 0.442024, null, "AE"],
+    [6.77509, null, 0.109388, null, "AE"],
+    [7.52354, null, 0.00699848, null, "AE"]
+   ]
+  }
+ },
+ "spectra": {
+  "beta+": {
+   "binning": "points",
+   "energy_keV": [0.00, 0.10, 0.11, 0.12, 0.13, 0.14, 0.15, 0.16, 0.18, 0.20, 0.22, 0.24, 0.26, 0.28, 0.30, 0.32, 0.36, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 1.00, 1.10, 1.20, 1.30, 1.40, 1.50, 1.60, 1.80, 2.00, 2.20, 2.40, 2.60, 2.80, 3.00, 3.20, 3.60, 4.00, 4.50, 5.00, 5.50, 6.00, 6.50, 7.00, 7.50, 8.00, 8.50, 9.00, 10.00, 11.00, 12.00, 13.00, 14.00, 15.00, 16.00, 18.00, 20.00, 22.00, 24.00, 26.00, 28.00, 30.00, 32.00, 36.00, 40.00, 45.00, 50.00, 50.50],
+   "dn_de": [0.000000, 2.049E-32, 3.768E-31, 4.778E-30, 4.492E-29, 3.307E-28, 1.987E-27, 1.007E-26, 1.704E-25, 1.867E-24, 1.464E-23, 8.833E-23, 4.319E-22, 1.779E-21, 6.366E-21, 2.026E-20, 1.550E-19, 8.910E-19, 5.920E-18, 3.095E-17, 1.347E-16, 5.062E-16, 1.679E-15, 4.999E-15, 1.351E-14, 3.349E-14, 7.675E-14, 1.639E-13, 6.212E-13, 1.913E-12, 4.975E-12, 1.129E-11, 2.292E-11, 4.246E-11, 7.297E-11, 1.805E-10, 3.734E-10, 6.788E-10, 1.120E-9, 1.718E-9, 2.486E-9, 3.437E-9, 4.579E-9, 7.456E-9, 1.114E-8, 1.689E-8, 2.388E-8, 3.207E-8, 4.142E-8, 5.187E-8, 6.335E-8, 7.579E-8, 8.914E-8, 1.033E-7, 1.183E-7, 1.501E-7, 1.841E-7, 2.196E-7, 2.561E-7, 2.930E-7, 3.298E-7, 3.658E-7, 4.337E-7, 4.933E-7, 5.413E-7, 5.755E-7, 5.939E-7, 5.957E-7, 5.806E-7, 5.489E-7, 4.420E-7, 2.948E-7, 1.056E-7, 1.108E-9, 0.000000],
+   "normalisation": 0.0000152307
+  }
+ }
+}

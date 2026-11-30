@@ -4,7 +4,7 @@
   "name": "La-134m",
   "Z": 57,
   "A": 134,
-  "level_keV": 336.44,
+  "level_keV": null,
   "half_life_s": 0.000029,
   "half_life_unc_s": 0.000004,
   "name_in_source": "134la level 336.44+X keV"

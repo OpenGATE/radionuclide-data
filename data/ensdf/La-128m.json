@@ -4,7 +4,7 @@
   "name": "La-128m",
   "Z": 57,
   "A": 128,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 84,
   "half_life_unc_s": null,
   "name_in_source": "128la level 0+X keV"

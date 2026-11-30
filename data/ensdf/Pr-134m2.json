@@ -4,7 +4,7 @@
   "name": "Pr-134m2",
   "Z": 59,
   "A": 134,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 660,
   "half_life_unc_s": null,
   "name_in_source": "134pr level 0+Y keV"

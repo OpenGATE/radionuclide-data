@@ -4,7 +4,7 @@
   "name": "Ho-154m",
   "Z": 67,
   "A": 154,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 186,
   "half_life_unc_s": 8.4,
   "name_in_source": "154ho level 0+X keV"

@@ -4,7 +4,7 @@
   "name": "Ho-156m2",
   "Z": 67,
   "A": 156,
-  "level_keV": 52.37,
+  "level_keV": null,
   "half_life_s": 456,
   "half_life_unc_s": 18,
   "name_in_source": "156ho level 52.37+X keV"

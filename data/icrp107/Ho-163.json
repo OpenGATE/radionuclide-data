@@ -1,0 +1,53 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Ho-163",
+  "Z": 67,
+  "A": 163,
+  "level_keV": 0,
+  "half_life_s": 144215152185.6000,
+  "half_life_unc_s": null,
+  "name_in_source": "Ho-163"
+ },
+ "source": {
+  "database": "icrp107",
+  "evaluation": "ICRP Publication 107 (2008), A. Endo and K.F. Eckerman",
+  "evaluation_date": "2008",
+  "url": "https://journals.sagepub.com/doi/suppl/10.1177/ANIB_38_3/suppl_file/P107JAICRP_38_3_Nuclear_Decay_Data_suppl_data.zip",
+  "raw": "raw/icrp107/ICRP-07.NDX, ICRP-07.RAD.gz, ICRP-07.BET.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "beta-", "beta+", "ce", "auger", "alpha", "alpha_recoil", "fission_fragment", "neutron", "spectra:beta-", "spectra:beta+", "spectra:beta"]
+ },
+ "decay_modes": [
+  {
+   "mode": "EC",
+   "fraction": 1.0000,
+   "fraction_unc": null,
+   "daughter": "Dy-163"
+  }
+ ],
+ "emissions": {
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.0153440, null, 4.20532, null, "X"],
+    [0.0245617, null, 1.80242E-7, null, "X"],
+    [0.189995, null, 0.000372487, null, "X"],
+    [1.29602, null, 0.00169574, null, "X"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.0181686, null, 0.476658, null, "AE"],
+    [0.0429700, null, 0.00370992, null, "AE"],
+    [0.122217, null, 2.19129, null, "AE"],
+    [0.221478, null, 0.204896, null, "AE"],
+    [0.258280, null, 0.166997, null, "AE"],
+    [1.08025, null, 0.130228, null, "AE"],
+    [1.32999, null, 0.00878186, null, "AE"],
+    [1.53871, null, 0.000438138, null, "AE"]
+   ]
+  }
+ }
+}

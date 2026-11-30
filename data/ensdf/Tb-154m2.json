@@ -4,7 +4,7 @@
   "name": "Tb-154m2",
   "Z": 65,
   "A": 154,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 81720,
   "half_life_unc_s": 1800,
   "name_in_source": "154tb level 0+Y keV"

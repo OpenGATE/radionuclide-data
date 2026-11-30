@@ -4,7 +4,7 @@
   "name": "Tb-146m2",
   "Z": 65,
   "A": 146,
-  "level_keV": 779.57,
+  "level_keV": null,
   "half_life_s": 0.0012,
   "half_life_unc_s": 0.00003,
   "name_in_source": "146tb level 779.57+X keV"

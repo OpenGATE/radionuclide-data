@@ -19,7 +19,9 @@ is `schema/nuclide.schema.json` (version 1).
   isomers by increasing energy (`Tc-99m`, `Ir-192m2`). ICRP 107 writes the
   second isomer `n` (`Ir-192n`): stored as `m2`, the original name in
   `nuclide.name_in_source`. `nuclide.level_keV` gives the level, to match
-  the states between sources.
+  the states between sources; it is null when unknown (ENSDF levels
+  above a level of unknown energy, `0+X`; ICRP 107 isomers without an
+  ENSDF match).
 
 ## Content
 
@@ -34,7 +36,8 @@ is `schema/nuclide.schema.json` (version 1).
 - `emissions`: one table per type: `gamma`, `X`, `annihilation`,
   `beta-`, `beta+`, `ce` (conversion electrons), `auger`, `alpha`,
   `alpha_recoil`, `fission_fragment`, `neutron`.
-- `spectra`: binned spectra (`beta-`, `beta+`, `neutron`).
+- `spectra`: `beta-`, `beta+`, and `beta` (beta- and beta+ together:
+  ICRP 107 for the nuclides with both, e.g. Cu-64).
 
 ### Tables
 

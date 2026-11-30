@@ -4,7 +4,7 @@
   "name": "Es-256m",
   "Z": 99,
   "A": 256,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 27360,
   "half_life_unc_s": null,
   "name_in_source": "256es level 0+X keV"

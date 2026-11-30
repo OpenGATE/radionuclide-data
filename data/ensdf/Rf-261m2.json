@@ -4,7 +4,7 @@
   "name": "Rf-261m2",
   "Z": 104,
   "A": 261,
-  "level_keV": 234,
+  "level_keV": null,
   "half_life_s": 1.9,
   "half_life_unc_s": 0.4,
   "name_in_source": "261rf level 234+X keV"

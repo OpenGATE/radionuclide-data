@@ -4,7 +4,7 @@
   "name": "No-253m2",
   "Z": 102,
   "A": 253,
-  "level_keV": 1440,
+  "level_keV": null,
   "half_life_s": 0.000627,
   "half_life_unc_s": 0.000005,
   "name_in_source": "253no level 1440+X keV"

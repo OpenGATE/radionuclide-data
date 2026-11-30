@@ -4,7 +4,7 @@
   "name": "Sb-120m",
   "Z": 51,
   "A": 120,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 497664,
   "half_life_unc_s": 1728,
   "name_in_source": "120sb level 0+X keV"

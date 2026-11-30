@@ -4,7 +4,7 @@
   "name": "Ir-186m",
   "Z": 77,
   "A": 186,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 6840,
   "half_life_unc_s": 180,
   "name_in_source": "186ir level 0+X keV"

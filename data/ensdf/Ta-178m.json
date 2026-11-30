@@ -4,7 +4,7 @@
   "name": "Ta-178m",
   "Z": 73,
   "A": 178,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 8496,
   "half_life_unc_s": 288,
   "name_in_source": "178ta level 0+X keV"

@@ -4,7 +4,7 @@
   "name": "Pm-136m2",
   "Z": 61,
   "A": 136,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 107,
   "half_life_unc_s": 6,
   "name_in_source": "136pm level 0+Y keV"

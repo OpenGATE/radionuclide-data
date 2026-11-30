@@ -4,7 +4,7 @@
   "name": "Sb-128m",
   "Z": 51,
   "A": 128,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 624.6,
   "half_life_unc_s": 10.8,
   "name_in_source": "128sb level 0+X keV"

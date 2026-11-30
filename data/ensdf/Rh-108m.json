@@ -4,7 +4,7 @@
   "name": "Rh-108m",
   "Z": 45,
   "A": 108,
-  "level_keV": 0,
+  "level_keV": null,
   "half_life_s": 360,
   "half_life_unc_s": 18,
   "name_in_source": "108rh level 0+X keV"

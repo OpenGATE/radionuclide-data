@@ -276,7 +276,8 @@ def build(key, name, p, gs, gcol):
     obj = {
         "schema_version": 1,
         "nuclide": {
-            "name": name, "Z": z, "A": z + n, "level_keV": level,
+            # a level above one of unknown energy ('0+X') has no known energy: null
+            "name": name, "Z": z, "A": z + n, "level_keV": None if shift else level,
             "half_life_s": info.get("half_life_s"), "half_life_unc_s": info.get("half_life_unc_s"),
             "name_in_source": f"{z + n}{(info.get('symbol') or '').lower()} level {level_txt} keV",
         },

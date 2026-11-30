@@ -1,0 +1,120 @@
+{
+ "schema_version": 1,
+ "nuclide": {
+  "name": "Mn-54",
+  "Z": 25,
+  "A": 54,
+  "level_keV": 0,
+  "half_life_s": 26967168.00,
+  "half_life_unc_s": null,
+  "name_in_source": "Mn-54"
+ },
+ "source": {
+  "database": "icrp107",
+  "evaluation": "ICRP Publication 107 (2008), A. Endo and K.F. Eckerman",
+  "evaluation_date": "2008",
+  "url": "https://journals.sagepub.com/doi/suppl/10.1177/ANIB_38_3/suppl_file/P107JAICRP_38_3_Nuclear_Decay_Data_suppl_data.zip",
+  "raw": "raw/icrp107/ICRP-07.NDX, ICRP-07.RAD.gz, ICRP-07.BET.gz",
+  "extraction_date": "2026-11-30",
+  "provides": ["gamma", "X", "annihilation", "beta-", "beta+", "ce", "auger", "alpha", "alpha_recoil", "fission_fragment", "neutron", "spectra:beta-", "spectra:beta+", "spectra:beta"]
+ },
+ "decay_modes": [
+  {
+   "mode": "B+EC",
+   "fraction": 1.0000,
+   "fraction_unc": null,
+   "daughter": "Cr-54"
+  },
+  {
+   "mode": "B-",
+   "fraction": 0.0000029000,
+   "fraction_unc": null,
+   "daughter": "Fe-54"
+  }
+ ],
+ "emissions": {
+  "gamma": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [834.848, null, 0.999755, null, "G"]
+   ]
+  },
+  "X": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.00639125, null, 6.42247, null, "X"],
+    [0.00893001, null, 4.23028E-11, null, "X"],
+    [0.0346100, null, 0.00000518989, null, "X"],
+    [0.0975997, null, 0.0000146194, null, "X"],
+    [0.106530, null, 0.0000518000, null, "X"],
+    [0.501618, null, 0.00270100, null, "X"],
+    [0.510549, null, 0.00147631, null, "X"],
+    [0.529557, null, 0.00000227296, null, "X"],
+    [0.530610, null, 0.00000222307, null, "X"],
+    [0.539541, null, 0.00000241799, null, "X"],
+    [0.574351, null, 0.0000383183, null, "X"],
+    [0.574439, null, 0.000439337, null, "X"],
+    [0.574850, null, 0.0000507672, null, "X"],
+    [0.583279, null, 0.000252848, null, "X"],
+    [0.583781, null, 0.0000277541, null, "X"],
+    [0.636088, null, 0.000151316, null, "X"],
+    [0.637138, null, 0.000220914, null, "X"],
+    [0.680880, null, 3.14718E-7, null, "X"],
+    [0.680970, null, 4.48104E-7, null, "X"],
+    [5.36786, null, 0.0733798, null, "X"],
+    [5.37679, null, 0.144039, null, "X"],
+    [5.90635, null, 0.00843660, null, "X"],
+    [5.90738, null, 0.0166184, null, "X"],
+    [5.95114, null, 0.00000224416, null, "X"],
+    [5.95124, null, 0.00000328395, null, "X"]
+   ]
+  },
+  "annihilation": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [511.000, null, 1.12000E-8, null, "AQ"]
+   ]
+  },
+  "beta+": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [181.956, null, 5.59998E-9, null, "B+"]
+   ]
+  },
+  "beta-": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [290.179, null, 0.00000290000, null, "B-"]
+   ]
+  },
+  "ce": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [828.890, null, 0.000223968, null, "IE"],
+    [834.161, null, 0.0000203967, null, "IE"],
+    [834.258, null, 1.88831E-7, null, "IE"],
+    [834.267, null, 2.21195E-7, null, "IE"]
+   ]
+  },
+  "auger": {
+   "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "type"],
+   "data": [
+    [0.0361088, null, 3.01617, null, "AE"],
+    [0.0610580, null, 0.293945, null, "AE"],
+    [0.500653, null, 1.45499, null, "AE"],
+    [0.544257, null, 0.0109631, null, "AE"],
+    [4.74513, null, 0.519053, null, "AE"],
+    [5.29315, null, 0.119741, null, "AE"],
+    [5.84468, null, 0.00736160, null, "AE"]
+   ]
+  }
+ },
+ "spectra": {
+  "beta": {
+   "binning": "points",
+   "energy_keV": [0.00, 0.10, 0.11, 0.12, 0.13, 0.14, 0.15, 0.16, 0.18, 0.20, 0.22, 0.24, 0.26, 0.28, 0.30, 0.32, 0.36, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 1.00, 1.10, 1.20, 1.30, 1.40, 1.50, 1.60, 1.80, 2.00, 2.20, 2.40, 2.60, 2.80, 3.00, 3.20, 3.60, 4.00, 4.50, 5.00, 5.50, 6.00, 6.50, 7.00, 7.50, 8.00, 8.50, 9.00, 10.00, 11.00, 12.00, 13.00, 14.00, 15.00, 16.00, 18.00, 20.00, 22.00, 24.00, 26.00, 28.00, 30.00, 32.00, 36.00, 40.00, 45.00, 50.00, 55.00, 60.00, 65.00, 70.00, 75.00, 80.00, 85.00, 90.00, 100.00, 110.00, 120.00, 130.00, 140.00, 150.00, 160.00, 180.00, 200.00, 220.00, 240.00, 260.00, 280.00, 300.00, 320.00, 360.00, 400.00, 450.00, 500.00, 550.00, 600.00, 650.00, 697.10],
+   "dn_de": [3.951E-9, 3.949E-9, 3.949E-9, 3.948E-9, 3.948E-9, 3.948E-9, 3.948E-9, 3.947E-9, 3.947E-9, 3.946E-9, 3.946E-9, 3.945E-9, 3.945E-9, 3.944E-9, 3.944E-9, 3.943E-9, 3.942E-9, 3.941E-9, 3.940E-9, 3.939E-9, 3.937E-9, 3.936E-9, 3.935E-9, 3.934E-9, 3.932E-9, 3.931E-9, 3.930E-9, 3.928E-9, 3.926E-9, 3.923E-9, 3.921E-9, 3.918E-9, 3.916E-9, 3.913E-9, 3.911E-9, 3.905E-9, 3.900E-9, 3.895E-9, 3.890E-9, 3.885E-9, 3.880E-9, 3.875E-9, 3.870E-9, 3.872E-9, 3.874E-9, 3.877E-9, 3.879E-9, 3.882E-9, 3.884E-9, 3.886E-9, 3.889E-9, 3.891E-9, 3.894E-9, 3.897E-9, 3.899E-9, 3.905E-9, 3.911E-9, 3.918E-9, 3.925E-9, 3.932E-9, 3.940E-9, 3.948E-9, 3.965E-9, 3.983E-9, 4.003E-9, 4.023E-9, 4.044E-9, 4.065E-9, 4.087E-9, 4.109E-9, 4.155E-9, 4.201E-9, 4.259E-9, 4.318E-9, 4.377E-9, 4.435E-9, 4.493E-9, 4.550E-9, 4.606E-9, 4.662E-9, 4.716E-9, 4.769E-9, 4.873E-9, 4.972E-9, 5.066E-9, 5.155E-9, 5.238E-9, 5.316E-9, 5.389E-9, 5.516E-9, 5.619E-9, 5.698E-9, 5.752E-9, 5.780E-9, 5.783E-9, 5.760E-9, 5.710E-9, 5.536E-9, 5.249E-9, 4.700E-9, 3.910E-9, 2.874E-9, 1.663E-9, 5.217E-10, 0.000000],
+   "normalisation": 0.0000029053
+  }
+ }
+}

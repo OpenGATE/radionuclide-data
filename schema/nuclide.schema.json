@@ -54,7 +54,7 @@
         "name": {"type": "string", "pattern": "^[A-Z][a-z]?-[0-9]+(m[0-9]?)?$", "description": "e.g. Lu-177, Tc-99m, Ir-192m2"},
         "Z": {"type": "integer"},
         "A": {"type": "integer"},
-        "level_keV": {"type": "number", "description": "0 for the ground state"},
+        "level_keV": {"type": ["number", "null"], "description": "0 for the ground state; null if the source does not give it and no ENSDF state matches"},
         "half_life_s": {"$ref": "#/$defs/num"},
         "half_life_unc_s": {"$ref": "#/$defs/num"},
         "name_in_source": {"type": "string"}
@@ -115,6 +115,7 @@
       "properties": {
         "beta-": {"$ref": "#/$defs/spectrum"},
         "beta+": {"$ref": "#/$defs/spectrum"},
+        "beta": {"$ref": "#/$defs/spectrum", "description": "beta- and beta+ together (ICRP 107, nuclides with both)"},
         "neutron": {"$ref": "#/$defs/spectrum"}
       }
     }
