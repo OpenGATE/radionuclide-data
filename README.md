@@ -25,3 +25,10 @@ g = rd.lines("Lu177", "gamma", ["ddep", "ensdf"])  # DDEP, else ENSDF
 See [readme 005](docs/readme_005_api.md).
 
 Documentation: [docs/readme_000_overview.md](docs/readme_000_overview.md).
+
+## License
+
+The code is under the LGPL-3.0 (`LICENSE.md`), like opengate. The data keep
+the terms of their source: ENSDF and DDEP are public; ICRP 107 may be used
+and distributed for educational, research and not-for-profit purposes, with
+`raw/icrp107/LICENSE.TXT` (readme 003).
