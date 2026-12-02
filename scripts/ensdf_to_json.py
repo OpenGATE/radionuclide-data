@@ -249,8 +249,39 @@ def trapezoid(e, d):
     return Decimal(f"{s:.6g}")
 
 
+def drop_totals(name, p):
+    """
+    The IAEA tables give the K shell X-rays and Auger electrons twice: the
+    components (X: KpB1, KpB2; Auger: KLL, KLX, KXY) and their sum (X: KB;
+    Auger: K). The ce lines of the N shell may be given as N, O... and as
+    their sum N+, at the same energy. The sums are dropped, so that the
+    intensities can be added (readme 001). A sum is kept (with a warning) if
+    it does not match its components within 15 %.
+    """
+    for kind, total, comps in (("X", "KB", ("KpB1", "KpB2")), ("auger", "K", ("KLL", "KLX", "KXY"))):
+        rows = p.tables.get(kind, [])
+        tot = [r for r in rows if r[4] == total]
+        com = [r for r in rows if r[4] in comps]
+        if not tot or not com:
+            continue
+        st = sum(r[2] or 0 for r in tot)
+        sc = sum(r[2] or 0 for r in com)
+        if st > 0 and abs(float(sc / st) - 1) > 0.15:
+            warnings[f"{kind} {total} kept: sum of the components / {total} = {float(sc / st):.2f} ({name})"] += 1
+            continue
+        p.tables[kind] = [r for r in rows if r[4] != total]
+        warnings[f"{kind} {total} dropped (sum of {'+'.join(comps)})"] += 1
+    rows = p.tables.get("ce", [])
+    n_energies = {r[0] for r in rows if r[4] == "N" and r[0] is not None}
+    keep = [r for r in rows if not (r[4] == "N+" and r[0] in n_energies)]
+    if len(keep) < len(rows):
+        warnings["ce N+ dropped (N at the same energy)"] += len(rows) - len(keep)
+        p.tables["ce"] = keep
+
+
 def build(key, name, p, gs, gcol):
     z, n, level, shift = key
+    drop_totals(name, p)
     modes = []
     for m, (f, fu, dau) in p.modes.items():
         modes.append({"mode": MODES.get(m, "other"), "fraction": f, "fraction_unc": fu, "daughter": dau})
