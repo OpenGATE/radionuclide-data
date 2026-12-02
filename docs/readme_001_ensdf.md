@@ -48,6 +48,13 @@ Documentation of the API: https://www-nds.iaea.org/relnsd/vcharthtml/api_v0_guid
 - Levels above a level of unknown energy are kept as text (`X+102.89`).
 - The X-ray and Auger intensities are computed by IAEA and come with many
   digits (0.030365354846606): kept as given.
+- The IAEA tables give some lines twice: the components and their sum.
+  X-rays: `KB` = `KpB1` + `KpB2`; Auger: `K` = `KLL` + `KLX` + `KXY`; ce:
+  `N+` (N, O and higher shells) next to `N`, `O`... at the same energy as
+  `N`. The sums are dropped when the components are there, so that the
+  intensities of a table can be added (Lu177: the Kβ X-rays were counted
+  twice, 0.0115 per decay). A sum that differs from its components by more
+  than 15 % is kept, with a warning (none in the current download).
 - Beta spectra: values at points (keV, 1/keV per decay of the parent);
   `normalisation` = integral (trapezoid). It matches the sum of the beta
   intensities of the lines within 1 % for most beta- spectra, less well

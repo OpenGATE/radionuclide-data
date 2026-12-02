@@ -58,7 +58,6 @@
    "columns": ["energy_keV", "energy_unc_keV", "intensity", "intensity_unc", "shell"],
    "data": [
     [0.013, null, 0.00089281363377888, null, "L"],
-    [0.518, null, 0.0004321528146, null, "K"],
     [0.518, null, 2.974298428033469E-8, null, "KXY"],
     [0.975, null, 0.0004248997754333527, null, "KLL"],
     [1.02, null, 0.000007223296182366996, null, "KLX"]
